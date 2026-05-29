@@ -1,0 +1,13 @@
+{
+  "mode": "camp_models",
+  "role_assignment": "../role_assignment/6players_1.json",
+  "camp_model_pools": {
+    "good": [
+      "gpt-3.5"
+    ],
+    "evil": [
+      "gpt-3.5"
+    ]
+  },
+  "seed": 11
+}

@@ -1,0 +1,29 @@
+{
+  "mode": "manual",
+  "players": {
+    "Player 1": {
+      "role": "werewolf",
+      "model_preset": "llama-3.2-3b"
+    },
+    "Player 2": {
+      "role": "werewolf",
+      "model_preset": "llama-3.2-3b"
+    },
+    "Player 3": {
+      "role": "seer",
+      "model_preset": "llama-3.2-3b"
+    },
+    "Player 4": {
+      "role": "witch",
+      "model_preset": "llama-3.2-3b"
+    },
+    "Player 5": {
+      "role": "villager",
+      "model_preset": "llama-3.2-3b"
+    },
+    "Player 6": {
+      "role": "villager",
+      "model_preset": "llama-3.2-3b"
+    }
+  }
+}

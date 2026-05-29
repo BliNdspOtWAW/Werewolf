@@ -1,0 +1,63 @@
+{
+  "experiment_id": "pilot_6p_three_regimes_parallel_v1",
+  "base_args": {
+    "environment_config": "./examples/werewolf.json",
+    "role_config": "./config/role_config/6players.json",
+    "model_config": "./config/model_config/model_config.json",
+    "agent_mode": "baseline",
+    "message_window": 20,
+    "max_tokens": 100,
+    "temperature": 0.3,
+    "use_api_server": 1,
+  },
+  "output_roots": {
+    "logs": "./logs/experiments",
+    "eval": "./artifacts/eval",
+    "exps": "./memory/exps/experiments"
+  },
+  "schedule": {
+    "start_game_number": 5200,
+    "repeats": 1,
+    "max_workers": 2,
+    "timeout_sec": 7200,
+    "resume": true,
+    "fail_fast": false
+  },
+  "suites": [
+    {
+      "name": "selfplay_pilot",
+      "type": "mirror_self_play",
+      "models": [
+        "gemini-3-pro"
+      ],
+      "role_templates": [
+        "./config/role_assignment/6players_1.json"
+      ],
+      "repeats": 1
+    },
+    {
+      "name": "crossplay_pilot",
+      "type": "cross_play",
+      "role_templates": [
+        "./config/role_assignment/6players_2.json"
+      ],
+      "rotation_offsets": [
+        0
+      ],
+      "variants": [
+        {
+          "name": "mix_pilot_a",
+          "models": [
+            "gpt-5.2",
+            "claude-sonnet-4.5",
+            "gemini-3-pro",
+            "gpt-5.2",
+            "claude-sonnet-4.5",
+            "gemini-3-pro"
+          ]
+        }
+      ],
+      "repeats": 1
+    }
+  ]
+}

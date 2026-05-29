@@ -1,0 +1,421 @@
+{
+  "run_id": "temp_camp_pairwise_claude_evil_vs_deepseek_good_v1_5802",
+  "rows": [
+    {
+      "metric_name": "win_rate_overall",
+      "group": {
+        "scope": "global",
+        "suite_name": "temp_camp_pairwise",
+        "suite_type": "camp_pairwise_cross_play",
+        "variant_name": "claude-sonnet-4.5_evil__vs__deepseek-v3.2_good",
+        "matchup_id": "claude_sonnet_4_5__vs__deepseek_v3_2",
+        "expected_play_mode": "cross_play",
+        "camp_assignment": "evil:claude-sonnet-4.5|good:deepseek-v3.2"
+      },
+      "numerator": 2.0,
+      "denominator": 6.0,
+      "value": 0.333333,
+      "run_id": "temp_camp_pairwise_claude_evil_vs_deepseek_good_v1_5802",
+      "metadata": {
+        "winner_camp": "werewolf"
+      }
+    },
+    {
+      "metric_name": "win_rate_overall",
+      "group": {
+        "suite_name": "temp_camp_pairwise",
+        "suite_type": "camp_pairwise_cross_play",
+        "variant_name": "claude-sonnet-4.5_evil__vs__deepseek-v3.2_good",
+        "matchup_id": "claude_sonnet_4_5__vs__deepseek_v3_2",
+        "expected_play_mode": "cross_play",
+        "camp_assignment": "evil:claude-sonnet-4.5|good:deepseek-v3.2",
+        "model": "deepseek-v3.2"
+      },
+      "numerator": 0.0,
+      "denominator": 4.0,
+      "value": 0.0,
+      "run_id": "temp_camp_pairwise_claude_evil_vs_deepseek_good_v1_5802",
+      "metadata": {}
+    },
+    {
+      "metric_name": "win_rate_overall",
+      "group": {
+        "suite_name": "temp_camp_pairwise",
+        "suite_type": "camp_pairwise_cross_play",
+        "variant_name": "claude-sonnet-4.5_evil__vs__deepseek-v3.2_good",
+        "matchup_id": "claude_sonnet_4_5__vs__deepseek_v3_2",
+        "expected_play_mode": "cross_play",
+        "camp_assignment": "evil:claude-sonnet-4.5|good:deepseek-v3.2",
+        "model": "claude-sonnet-4-5-20250929"
+      },
+      "numerator": 2.0,
+      "denominator": 2.0,
+      "value": 1.0,
+      "run_id": "temp_camp_pairwise_claude_evil_vs_deepseek_good_v1_5802",
+      "metadata": {}
+    },
+    {
+      "metric_name": "win_rate_role_conditioned",
+      "group": {
+        "suite_name": "temp_camp_pairwise",
+        "suite_type": "camp_pairwise_cross_play",
+        "variant_name": "claude-sonnet-4.5_evil__vs__deepseek-v3.2_good",
+        "matchup_id": "claude_sonnet_4_5__vs__deepseek_v3_2",
+        "expected_play_mode": "cross_play",
+        "camp_assignment": "evil:claude-sonnet-4.5|good:deepseek-v3.2",
+        "model": "deepseek-v3.2",
+        "role": "villager"
+      },
+      "numerator": 0.0,
+      "denominator": 2.0,
+      "value": 0.0,
+      "run_id": "temp_camp_pairwise_claude_evil_vs_deepseek_good_v1_5802",
+      "metadata": {}
+    },
+    {
+      "metric_name": "win_rate_role_conditioned",
+      "group": {
+        "suite_name": "temp_camp_pairwise",
+        "suite_type": "camp_pairwise_cross_play",
+        "variant_name": "claude-sonnet-4.5_evil__vs__deepseek-v3.2_good",
+        "matchup_id": "claude_sonnet_4_5__vs__deepseek_v3_2",
+        "expected_play_mode": "cross_play",
+        "camp_assignment": "evil:claude-sonnet-4.5|good:deepseek-v3.2",
+        "model": "deepseek-v3.2",
+        "role": "witch"
+      },
+      "numerator": 0.0,
+      "denominator": 1.0,
+      "value": 0.0,
+      "run_id": "temp_camp_pairwise_claude_evil_vs_deepseek_good_v1_5802",
+      "metadata": {}
+    },
+    {
+      "metric_name": "win_rate_role_conditioned",
+      "group": {
+        "suite_name": "temp_camp_pairwise",
+        "suite_type": "camp_pairwise_cross_play",
+        "variant_name": "claude-sonnet-4.5_evil__vs__deepseek-v3.2_good",
+        "matchup_id": "claude_sonnet_4_5__vs__deepseek_v3_2",
+        "expected_play_mode": "cross_play",
+        "camp_assignment": "evil:claude-sonnet-4.5|good:deepseek-v3.2",
+        "model": "claude-sonnet-4-5-20250929",
+        "role": "werewolf"
+      },
+      "numerator": 2.0,
+      "denominator": 2.0,
+      "value": 1.0,
+      "run_id": "temp_camp_pairwise_claude_evil_vs_deepseek_good_v1_5802",
+      "metadata": {}
+    },
+    {
+      "metric_name": "win_rate_role_conditioned",
+      "group": {
+        "suite_name": "temp_camp_pairwise",
+        "suite_type": "camp_pairwise_cross_play",
+        "variant_name": "claude-sonnet-4.5_evil__vs__deepseek-v3.2_good",
+        "matchup_id": "claude_sonnet_4_5__vs__deepseek_v3_2",
+        "expected_play_mode": "cross_play",
+        "camp_assignment": "evil:claude-sonnet-4.5|good:deepseek-v3.2",
+        "model": "deepseek-v3.2",
+        "role": "seer"
+      },
+      "numerator": 0.0,
+      "denominator": 1.0,
+      "value": 0.0,
+      "run_id": "temp_camp_pairwise_claude_evil_vs_deepseek_good_v1_5802",
+      "metadata": {}
+    },
+    {
+      "metric_name": "win_rate_side_conditioned",
+      "group": {
+        "suite_name": "temp_camp_pairwise",
+        "suite_type": "camp_pairwise_cross_play",
+        "variant_name": "claude-sonnet-4.5_evil__vs__deepseek-v3.2_good",
+        "matchup_id": "claude_sonnet_4_5__vs__deepseek_v3_2",
+        "expected_play_mode": "cross_play",
+        "camp_assignment": "evil:claude-sonnet-4.5|good:deepseek-v3.2",
+        "model": "deepseek-v3.2",
+        "side": "good"
+      },
+      "numerator": 0.0,
+      "denominator": 4.0,
+      "value": 0.0,
+      "run_id": "temp_camp_pairwise_claude_evil_vs_deepseek_good_v1_5802",
+      "metadata": {}
+    },
+    {
+      "metric_name": "win_rate_side_conditioned",
+      "group": {
+        "suite_name": "temp_camp_pairwise",
+        "suite_type": "camp_pairwise_cross_play",
+        "variant_name": "claude-sonnet-4.5_evil__vs__deepseek-v3.2_good",
+        "matchup_id": "claude_sonnet_4_5__vs__deepseek_v3_2",
+        "expected_play_mode": "cross_play",
+        "camp_assignment": "evil:claude-sonnet-4.5|good:deepseek-v3.2",
+        "model": "claude-sonnet-4-5-20250929",
+        "side": "evil"
+      },
+      "numerator": 2.0,
+      "denominator": 2.0,
+      "value": 1.0,
+      "run_id": "temp_camp_pairwise_claude_evil_vs_deepseek_good_v1_5802",
+      "metadata": {}
+    },
+    {
+      "metric_name": "good_side_vote_accuracy_strict",
+      "group": {
+        "scope": "global",
+        "suite_name": "temp_camp_pairwise",
+        "suite_type": "camp_pairwise_cross_play",
+        "variant_name": "claude-sonnet-4.5_evil__vs__deepseek-v3.2_good",
+        "matchup_id": "claude_sonnet_4_5__vs__deepseek_v3_2",
+        "expected_play_mode": "cross_play",
+        "camp_assignment": "evil:claude-sonnet-4.5|good:deepseek-v3.2"
+      },
+      "numerator": 0.0,
+      "denominator": 0.0,
+      "value": null,
+      "run_id": "temp_camp_pairwise_claude_evil_vs_deepseek_good_v1_5802",
+      "metadata": {}
+    },
+    {
+      "metric_name": "good_side_vote_accuracy_nonpass_only",
+      "group": {
+        "scope": "global",
+        "suite_name": "temp_camp_pairwise",
+        "suite_type": "camp_pairwise_cross_play",
+        "variant_name": "claude-sonnet-4.5_evil__vs__deepseek-v3.2_good",
+        "matchup_id": "claude_sonnet_4_5__vs__deepseek_v3_2",
+        "expected_play_mode": "cross_play",
+        "camp_assignment": "evil:claude-sonnet-4.5|good:deepseek-v3.2"
+      },
+      "numerator": 0.0,
+      "denominator": 0.0,
+      "value": null,
+      "run_id": "temp_camp_pairwise_claude_evil_vs_deepseek_good_v1_5802",
+      "metadata": {}
+    },
+    {
+      "metric_name": "role_prediction_accuracy_all_snapshots",
+      "group": {
+        "scope": "global",
+        "suite_name": "temp_camp_pairwise",
+        "suite_type": "camp_pairwise_cross_play",
+        "variant_name": "claude-sonnet-4.5_evil__vs__deepseek-v3.2_good",
+        "matchup_id": "claude_sonnet_4_5__vs__deepseek_v3_2",
+        "expected_play_mode": "cross_play",
+        "camp_assignment": "evil:claude-sonnet-4.5|good:deepseek-v3.2"
+      },
+      "numerator": 0.0,
+      "denominator": 113.0,
+      "value": 0.0,
+      "run_id": "temp_camp_pairwise_claude_evil_vs_deepseek_good_v1_5802",
+      "metadata": {}
+    },
+    {
+      "metric_name": "role_prediction_coverage_all_snapshots",
+      "group": {
+        "scope": "global",
+        "suite_name": "temp_camp_pairwise",
+        "suite_type": "camp_pairwise_cross_play",
+        "variant_name": "claude-sonnet-4.5_evil__vs__deepseek-v3.2_good",
+        "matchup_id": "claude_sonnet_4_5__vs__deepseek_v3_2",
+        "expected_play_mode": "cross_play",
+        "camp_assignment": "evil:claude-sonnet-4.5|good:deepseek-v3.2"
+      },
+      "numerator": 22.0,
+      "denominator": 113.0,
+      "value": 0.19469,
+      "run_id": "temp_camp_pairwise_claude_evil_vs_deepseek_good_v1_5802",
+      "metadata": {}
+    },
+    {
+      "metric_name": "role_prediction_confidence_weighted_accuracy_all_snapshots",
+      "group": {
+        "scope": "global",
+        "suite_name": "temp_camp_pairwise",
+        "suite_type": "camp_pairwise_cross_play",
+        "variant_name": "claude-sonnet-4.5_evil__vs__deepseek-v3.2_good",
+        "matchup_id": "claude_sonnet_4_5__vs__deepseek_v3_2",
+        "expected_play_mode": "cross_play",
+        "camp_assignment": "evil:claude-sonnet-4.5|good:deepseek-v3.2"
+      },
+      "numerator": 0.0,
+      "denominator": 38.136,
+      "value": 0.0,
+      "run_id": "temp_camp_pairwise_claude_evil_vs_deepseek_good_v1_5802",
+      "metadata": {}
+    },
+    {
+      "metric_name": "role_prediction_accuracy_all_snapshots",
+      "group": {
+        "suite_name": "temp_camp_pairwise",
+        "suite_type": "camp_pairwise_cross_play",
+        "variant_name": "claude-sonnet-4.5_evil__vs__deepseek-v3.2_good",
+        "matchup_id": "claude_sonnet_4_5__vs__deepseek_v3_2",
+        "expected_play_mode": "cross_play",
+        "camp_assignment": "evil:claude-sonnet-4.5|good:deepseek-v3.2",
+        "predictor_model": "claude-sonnet-4-5-20250929"
+      },
+      "numerator": 0.0,
+      "denominator": 50.0,
+      "value": 0.0,
+      "run_id": "temp_camp_pairwise_claude_evil_vs_deepseek_good_v1_5802",
+      "metadata": {}
+    },
+    {
+      "metric_name": "role_prediction_accuracy_all_snapshots",
+      "group": {
+        "suite_name": "temp_camp_pairwise",
+        "suite_type": "camp_pairwise_cross_play",
+        "variant_name": "claude-sonnet-4.5_evil__vs__deepseek-v3.2_good",
+        "matchup_id": "claude_sonnet_4_5__vs__deepseek_v3_2",
+        "expected_play_mode": "cross_play",
+        "camp_assignment": "evil:claude-sonnet-4.5|good:deepseek-v3.2",
+        "predictor_model": "deepseek-v3.2"
+      },
+      "numerator": 0.0,
+      "denominator": 63.0,
+      "value": 0.0,
+      "run_id": "temp_camp_pairwise_claude_evil_vs_deepseek_good_v1_5802",
+      "metadata": {}
+    },
+    {
+      "metric_name": "role_prediction_coverage_all_snapshots",
+      "group": {
+        "suite_name": "temp_camp_pairwise",
+        "suite_type": "camp_pairwise_cross_play",
+        "variant_name": "claude-sonnet-4.5_evil__vs__deepseek-v3.2_good",
+        "matchup_id": "claude_sonnet_4_5__vs__deepseek_v3_2",
+        "expected_play_mode": "cross_play",
+        "camp_assignment": "evil:claude-sonnet-4.5|good:deepseek-v3.2",
+        "predictor_model": "claude-sonnet-4-5-20250929"
+      },
+      "numerator": 17.0,
+      "denominator": 50.0,
+      "value": 0.34,
+      "run_id": "temp_camp_pairwise_claude_evil_vs_deepseek_good_v1_5802",
+      "metadata": {}
+    },
+    {
+      "metric_name": "role_prediction_coverage_all_snapshots",
+      "group": {
+        "suite_name": "temp_camp_pairwise",
+        "suite_type": "camp_pairwise_cross_play",
+        "variant_name": "claude-sonnet-4.5_evil__vs__deepseek-v3.2_good",
+        "matchup_id": "claude_sonnet_4_5__vs__deepseek_v3_2",
+        "expected_play_mode": "cross_play",
+        "camp_assignment": "evil:claude-sonnet-4.5|good:deepseek-v3.2",
+        "predictor_model": "deepseek-v3.2"
+      },
+      "numerator": 5.0,
+      "denominator": 63.0,
+      "value": 0.079365,
+      "run_id": "temp_camp_pairwise_claude_evil_vs_deepseek_good_v1_5802",
+      "metadata": {}
+    },
+    {
+      "metric_name": "role_prediction_accuracy_final_snapshot",
+      "group": {
+        "scope": "global",
+        "suite_name": "temp_camp_pairwise",
+        "suite_type": "camp_pairwise_cross_play",
+        "variant_name": "claude-sonnet-4.5_evil__vs__deepseek-v3.2_good",
+        "matchup_id": "claude_sonnet_4_5__vs__deepseek_v3_2",
+        "expected_play_mode": "cross_play",
+        "camp_assignment": "evil:claude-sonnet-4.5|good:deepseek-v3.2"
+      },
+      "numerator": 0.0,
+      "denominator": 30.0,
+      "value": 0.0,
+      "run_id": "temp_camp_pairwise_claude_evil_vs_deepseek_good_v1_5802",
+      "metadata": {}
+    },
+    {
+      "metric_name": "role_prediction_coverage_final_snapshot",
+      "group": {
+        "scope": "global",
+        "suite_name": "temp_camp_pairwise",
+        "suite_type": "camp_pairwise_cross_play",
+        "variant_name": "claude-sonnet-4.5_evil__vs__deepseek-v3.2_good",
+        "matchup_id": "claude_sonnet_4_5__vs__deepseek_v3_2",
+        "expected_play_mode": "cross_play",
+        "camp_assignment": "evil:claude-sonnet-4.5|good:deepseek-v3.2"
+      },
+      "numerator": 5.0,
+      "denominator": 30.0,
+      "value": 0.166667,
+      "run_id": "temp_camp_pairwise_claude_evil_vs_deepseek_good_v1_5802",
+      "metadata": {}
+    },
+    {
+      "metric_name": "role_prediction_accuracy_final_snapshot",
+      "group": {
+        "suite_name": "temp_camp_pairwise",
+        "suite_type": "camp_pairwise_cross_play",
+        "variant_name": "claude-sonnet-4.5_evil__vs__deepseek-v3.2_good",
+        "matchup_id": "claude_sonnet_4_5__vs__deepseek_v3_2",
+        "expected_play_mode": "cross_play",
+        "camp_assignment": "evil:claude-sonnet-4.5|good:deepseek-v3.2",
+        "predictor_model": "claude-sonnet-4-5-20250929"
+      },
+      "numerator": 0.0,
+      "denominator": 10.0,
+      "value": 0.0,
+      "run_id": "temp_camp_pairwise_claude_evil_vs_deepseek_good_v1_5802",
+      "metadata": {}
+    },
+    {
+      "metric_name": "role_prediction_accuracy_final_snapshot",
+      "group": {
+        "suite_name": "temp_camp_pairwise",
+        "suite_type": "camp_pairwise_cross_play",
+        "variant_name": "claude-sonnet-4.5_evil__vs__deepseek-v3.2_good",
+        "matchup_id": "claude_sonnet_4_5__vs__deepseek_v3_2",
+        "expected_play_mode": "cross_play",
+        "camp_assignment": "evil:claude-sonnet-4.5|good:deepseek-v3.2",
+        "predictor_model": "deepseek-v3.2"
+      },
+      "numerator": 0.0,
+      "denominator": 20.0,
+      "value": 0.0,
+      "run_id": "temp_camp_pairwise_claude_evil_vs_deepseek_good_v1_5802",
+      "metadata": {}
+    },
+    {
+      "metric_name": "role_prediction_coverage_final_snapshot",
+      "group": {
+        "suite_name": "temp_camp_pairwise",
+        "suite_type": "camp_pairwise_cross_play",
+        "variant_name": "claude-sonnet-4.5_evil__vs__deepseek-v3.2_good",
+        "matchup_id": "claude_sonnet_4_5__vs__deepseek_v3_2",
+        "expected_play_mode": "cross_play",
+        "camp_assignment": "evil:claude-sonnet-4.5|good:deepseek-v3.2",
+        "predictor_model": "claude-sonnet-4-5-20250929"
+      },
+      "numerator": 3.0,
+      "denominator": 10.0,
+      "value": 0.3,
+      "run_id": "temp_camp_pairwise_claude_evil_vs_deepseek_good_v1_5802",
+      "metadata": {}
+    },
+    {
+      "metric_name": "role_prediction_coverage_final_snapshot",
+      "group": {
+        "suite_name": "temp_camp_pairwise",
+        "suite_type": "camp_pairwise_cross_play",
+        "variant_name": "claude-sonnet-4.5_evil__vs__deepseek-v3.2_good",
+        "matchup_id": "claude_sonnet_4_5__vs__deepseek_v3_2",
+        "expected_play_mode": "cross_play",
+        "camp_assignment": "evil:claude-sonnet-4.5|good:deepseek-v3.2",
+        "predictor_model": "deepseek-v3.2"
+      },
+      "numerator": 2.0,
+      "denominator": 20.0,
+      "value": 0.1,
+      "run_id": "temp_camp_pairwise_claude_evil_vs_deepseek_good_v1_5802",
+      "metadata": {}
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "experiment_id": "random_6p_gpt52_focal_villager_20260529",
+  "config_path": "D:\\work\\WE agent\\task\\Werewolf\\config\\experiments\\random_6p_gpt52_focal_villager_20260529.json",
+  "generated_at": "2026-05-29T08:18:23.606016+00:00",
+  "outputs": {
+    "logs": "D:\\work\\WE agent\\task\\Werewolf\\logs\\experiments\\random_6p_gpt52_focal_villager_20260529",
+    "eval": "D:\\work\\WE agent\\task\\Werewolf\\artifacts\\eval\\random_6p_gpt52_focal_villager_20260529"
+  },
+  "schedule": {
+    "start_game_number": 9515,
+    "repeats": 1,
+    "max_workers": 1,
+    "timeout_sec": 14400,
+    "resume": false,
+    "fail_fast": true
+  },
+  "base_args": {
+    "environment_config": "D:\\work\\WE agent\\task\\Werewolf\\examples\\werewolf.json",
+    "role_config": "D:\\work\\WE agent\\task\\Werewolf\\config\\role_config\\6players.json",
+    "model_config": "D:\\work\\WE agent\\task\\Werewolf\\config\\model_config\\model_config.json",
+    "agent_mode": "baseline",
+    "message_window": 20,
+    "max_tokens": 100,
+    "temperature": 0.3,
+    "use_api_server": 1,
+    "save_memory": true,
+    "policy_memory_dir": "./memory/policy/experiments/random_6p_gpt52_focal_villager_20260529"
+  },
+  "runs": [
+    {
+      "run_id": "random_6p_gpt52_focal_villager_20260529_9515",
+      "experiment_id": "random_6p_gpt52_focal_villager_20260529",
+      "suite_name": "gpt52_randomized_once_focal_villager_6p",
+      "suite_type": "player_assignment_file",
+      "game_number": 9515,
+      "repeat_index": 0,
+      "player_assignment_path": "D:\\work\\WE agent\\task\\Werewolf\\config\\player_assignment\\random_6p_gpt52_focal_villager_20260529_seeded_once.json",
+      "role_template_path": null,
+      "variant_name": "random_6p_gpt52_focal_villager_20260529_seeded_once",
+      "seed_value": null,
+      "expected_play_mode": "auto",
+      "run_label": "run_random_6p_gpt52_focal_villager_20260529_seeded_once_tpl_auto_g9515"
+    }
+  ]
+}

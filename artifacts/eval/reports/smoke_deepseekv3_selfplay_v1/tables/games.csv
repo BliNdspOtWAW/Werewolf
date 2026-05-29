@@ -1,0 +1,2 @@
+experiment_id,run_id,game_id,agent_mode,play_mode,player_assignment_mode,role_template_id,suite_name,suite_type,variant_name,matchup_id,expected_play_mode,camp_assignment,winner_camp,last_turn,alive_players,num_players,num_votes,num_night_actions,num_role_predictions
+smoke_deepseekv3_selfplay_v1,smoke_deepseekv3_selfplay_v1_5320,5320,baseline,mirror_self_play,manual,6players_1,selfplay_deepseekv3_smoke,mirror_self_play,deepseek-v3.2,,mirror_self_play,,werewolf,2,"[""Player 2"", ""Player 5"", ""Player 6""]",6,6,12,101

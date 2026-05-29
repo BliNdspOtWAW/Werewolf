@@ -1,0 +1,11 @@
+run_id,experiment_id,turn,phase,voter,voter_role,voter_side,voter_model,target,target_role,target_side,is_pass,is_good_vote_correct_strict,is_good_vote_nonpass,is_good_vote_correct_nonpass,suite_name,suite_type,variant_name,matchup_id,expected_play_mode,camp_assignment
+smoke_gpt52_selfplay_v1_5310,smoke_gpt52_selfplay_v1,1,daytime,Player 6,villager,good,gpt-5.2,Player 1,werewolf,evil,False,1,1,1,selfplay_gpt52_smoke,mirror_self_play,gpt-5.2,,mirror_self_play,
+smoke_gpt52_selfplay_v1_5310,smoke_gpt52_selfplay_v1,1,daytime,Player 1,werewolf,evil,gpt-5.2,Player 3,seer,good,False,0,0,0,selfplay_gpt52_smoke,mirror_self_play,gpt-5.2,,mirror_self_play,
+smoke_gpt52_selfplay_v1_5310,smoke_gpt52_selfplay_v1,1,daytime,Player 2,werewolf,evil,gpt-5.2,Player 1,werewolf,evil,False,0,0,0,selfplay_gpt52_smoke,mirror_self_play,gpt-5.2,,mirror_self_play,
+smoke_gpt52_selfplay_v1_5310,smoke_gpt52_selfplay_v1,1,daytime,Player 3,seer,good,gpt-5.2,Player 1,werewolf,evil,False,1,1,1,selfplay_gpt52_smoke,mirror_self_play,gpt-5.2,,mirror_self_play,
+smoke_gpt52_selfplay_v1_5310,smoke_gpt52_selfplay_v1,1,daytime,Player 4,witch,good,gpt-5.2,Player 1,werewolf,evil,False,1,1,1,selfplay_gpt52_smoke,mirror_self_play,gpt-5.2,,mirror_self_play,
+smoke_gpt52_selfplay_v1_5310,smoke_gpt52_selfplay_v1,1,daytime,Player 5,villager,good,gpt-5.2,Player 1,werewolf,evil,False,1,1,1,selfplay_gpt52_smoke,mirror_self_play,gpt-5.2,,mirror_self_play,
+smoke_gpt52_selfplay_v1_5310,smoke_gpt52_selfplay_v1,2,daytime,Player 4,witch,good,gpt-5.2,Player 2,werewolf,evil,False,1,1,1,selfplay_gpt52_smoke,mirror_self_play,gpt-5.2,,mirror_self_play,
+smoke_gpt52_selfplay_v1_5310,smoke_gpt52_selfplay_v1,2,daytime,Player 5,villager,good,gpt-5.2,Player 2,werewolf,evil,False,1,1,1,selfplay_gpt52_smoke,mirror_self_play,gpt-5.2,,mirror_self_play,
+smoke_gpt52_selfplay_v1_5310,smoke_gpt52_selfplay_v1,2,daytime,Player 6,villager,good,gpt-5.2,Player 2,werewolf,evil,False,1,1,1,selfplay_gpt52_smoke,mirror_self_play,gpt-5.2,,mirror_self_play,
+smoke_gpt52_selfplay_v1_5310,smoke_gpt52_selfplay_v1,2,daytime,Player 2,werewolf,evil,gpt-5.2,Player 6,villager,good,False,0,0,0,selfplay_gpt52_smoke,mirror_self_play,gpt-5.2,,mirror_self_play,

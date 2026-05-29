@@ -1,0 +1,12 @@
+run_id,experiment_id,turn,phase,actor,actor_role,actor_side,actor_model,action_type,target,target_role,target_side,suite_name,suite_type,variant_name,matchup_id,expected_play_mode,camp_assignment,living_werewolves,result,used_antidote,poison_success,source
+smoke_gpt52_selfplay_v1_5310,smoke_gpt52_selfplay_v1,1,night,Player 1,werewolf,evil,gpt-5.2,werewolf_vote_cast,Player 5,villager,good,selfplay_gpt52_smoke,mirror_self_play,gpt-5.2,,mirror_self_play,,,,,,
+smoke_gpt52_selfplay_v1_5310,smoke_gpt52_selfplay_v1,1,night,Player 2,werewolf,evil,gpt-5.2,werewolf_vote_cast,Player 5,villager,good,selfplay_gpt52_smoke,mirror_self_play,gpt-5.2,,mirror_self_play,,,,,,
+smoke_gpt52_selfplay_v1_5310,smoke_gpt52_selfplay_v1,1,night,Moderator,,,,werewolf_target_resolved,Player 5,villager,good,selfplay_gpt52_smoke,mirror_self_play,gpt-5.2,,mirror_self_play,,2,,,,
+smoke_gpt52_selfplay_v1_5310,smoke_gpt52_selfplay_v1,1,night,Player 3,seer,good,gpt-5.2,seer_check,Player 1,werewolf,evil,selfplay_gpt52_smoke,mirror_self_play,gpt-5.2,,mirror_self_play,,,werewolf,,,
+smoke_gpt52_selfplay_v1_5310,smoke_gpt52_selfplay_v1,1,night,Player 4,witch,good,gpt-5.2,witch_save,Player 5,villager,good,selfplay_gpt52_smoke,mirror_self_play,gpt-5.2,,mirror_self_play,,,,True,,
+smoke_gpt52_selfplay_v1_5310,smoke_gpt52_selfplay_v1,1,night,Player 4,witch,good,gpt-5.2,witch_poison,pass,pass,none,selfplay_gpt52_smoke,mirror_self_play,gpt-5.2,,mirror_self_play,,,,,False,
+smoke_gpt52_selfplay_v1_5310,smoke_gpt52_selfplay_v1,2,night,Player 2,werewolf,evil,gpt-5.2,werewolf_vote_cast,Player 3,seer,good,selfplay_gpt52_smoke,mirror_self_play,gpt-5.2,,mirror_self_play,,,,,,
+smoke_gpt52_selfplay_v1_5310,smoke_gpt52_selfplay_v1,2,night,Moderator,,,,werewolf_target_resolved,Player 3,seer,good,selfplay_gpt52_smoke,mirror_self_play,gpt-5.2,,mirror_self_play,,1,,,,
+smoke_gpt52_selfplay_v1_5310,smoke_gpt52_selfplay_v1,2,night,Player 3,seer,good,gpt-5.2,seer_check,Player 6,villager,good,selfplay_gpt52_smoke,mirror_self_play,gpt-5.2,,mirror_self_play,,,not_werewolf,,,
+smoke_gpt52_selfplay_v1_5310,smoke_gpt52_selfplay_v1,2,night,Player 4,witch,good,gpt-5.2,witch_poison,pass,pass,none,selfplay_gpt52_smoke,mirror_self_play,gpt-5.2,,mirror_self_play,,,,,False,
+smoke_gpt52_selfplay_v1_5310,smoke_gpt52_selfplay_v1,2,night,Moderator,,,,night_death,Player 3,seer,good,selfplay_gpt52_smoke,mirror_self_play,gpt-5.2,,mirror_self_play,,,,,,resolved_night_actions

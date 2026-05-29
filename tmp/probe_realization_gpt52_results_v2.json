@@ -1,0 +1,305 @@
+[
+  {
+    "case": "witch_opening",
+    "probe_gaps": [
+      {
+        "gap_id": "node_gap_Player 1",
+        "gap_type": "node_gap",
+        "priority": 0.3,
+        "target_players": [
+          "Player 1"
+        ],
+        "summary": "Player 1 has a high node-level uncertainty score in the current belief graph.",
+        "source_kind": "graph_node",
+        "payload": {
+          "player": "Player 1",
+          "score": 0.3
+        }
+      },
+      {
+        "gap_id": "node_gap_Player 2",
+        "gap_type": "node_gap",
+        "priority": 0.3,
+        "target_players": [
+          "Player 2"
+        ],
+        "summary": "Player 2 has a high node-level uncertainty score in the current belief graph.",
+        "source_kind": "graph_node",
+        "payload": {
+          "player": "Player 2",
+          "score": 0.3
+        }
+      }
+    ],
+    "probe_intent": {
+      "gap_id": "node_gap_Player 1",
+      "gap_information": "Player 1 has not provided any public stance yet, leaving high uncertainty about their alignment and approach.",
+      "target_players": [
+        "Player 1"
+      ],
+      "probe_method": "Ask Player 1 to make an early concrete commitment: request (1) their top two suspects with one specific behavioral reason each, (2) whether they want an early Seer/Guard claim policy or to stay quiet today, and (3) who they would vote right now if forced. Then lightly challenge any hedging by asking them to rank their two suspects 1>2 and state what new info would change their vote.",
+      "probe_goal": "Force Player 1 into specific, checkable positions early so later inconsistencies or opportunistic shifts can be used to assess whether they are likely wolf or villager.",
+      "memory_id": "policy_88d546520b9c",
+      "memory_hints": []
+    },
+    "decision_sketch": {
+      "candidate_actions": [
+        {
+          "action": "Stay unclaimed; treat peaceful night as ambiguous; propose a low-risk plan (ask for Seer to stay hidden unless pressured) and start probing P1/P2 for concrete reads and a forced vote; lightly townread P3 without saying why.",
+          "reason": "We have no public info yet besides peaceful night; revealing Witch risks being targeted and also exposes that P3 was attacked/saved. Best is to generate readable commitments from uncertain players while not leaking private save.",
+          "belief_refs": [
+            "public_night_results: peaceful_night turn1",
+            "private_facts: witch_saved_players Player3 turn1",
+            "role_beliefs: Player1/Player2 high uncertainty",
+            "probe_intent: ask Player1 for concrete commitments"
+          ]
+        },
+        {
+          "action": "Soft-suggest P3 is likely good because 'wolves might have hit there' and ask for reactions; remain unclaimed.",
+          "reason": "Could steer town away from mislynching P3, but risks implying knowledge of the night attack/save and could out the Witch indirectly.",
+          "belief_refs": [
+            "private_facts: witch_saved_players Player3 turn1",
+            "event_summary: peaceful_night"
+          ]
+        },
+        {
+          "action": "Hard-claim Witch and say you saved P3; push for Seer to coordinate.",
+          "reason": "Could instantly clear P3 and gain trust, but paints a target on you and gives wolves clear night priorities; unnecessary day 1 with no other info.",
+          "belief_refs": [
+            "private_facts: self_role witch",
+            "private_facts: witch_saved_players Player3 turn1",
+            "public_night_results: peaceful_night turn1"
+          ]
+        }
+      ],
+      "selected_action": "Stay unclaimed; treat peaceful night as ambiguous; propose a low-risk plan (ask for Seer to stay hidden unless pressured) and start probing P1/P2 for concrete reads and a forced vote; lightly townread P3 without saying why.",
+      "selected_plan": "Say the peaceful night doesn't confirm anything. Ask everyone for 1-2 suspects with specific reasons and a 'vote-if-forced' now. Directly prompt Player 1 (and Player 2) to commit to a ranked top-2 suspect list and a current vote. Mention Player 3 feels slightly more town to you so far but keep it light and non-committal. Do not claim Witch or mention any save/attack.",
+      "belief_refs": [
+        "public_night_results: peaceful_night turn1",
+        "private_facts: witch_saved_players Player3 turn1",
+        "role_beliefs: Player1/Player2 high uncertainty",
+        "probe_intent: ask Player1 for concrete commitments"
+      ]
+    },
+    "final": "**Player 3 reads slightly more town to me so far**, but it's not a hard stance yet."
+  },
+  {
+    "case": "villager_relation_probe",
+    "probe_gaps": [
+      {
+        "gap_id": "edge_gap_Player 2_Player 5",
+        "gap_type": "edge_gap",
+        "priority": 0.91,
+        "target_players": [
+          "Player 2",
+          "Player 5"
+        ],
+        "summary": "The relation between Player 2 and Player 5 is highly ambiguous in the current belief graph.",
+        "source_kind": "graph_edge",
+        "payload": {
+          "edge": [
+            "Player 2",
+            "Player 5"
+          ],
+          "score": 0.91
+        }
+      },
+      {
+        "gap_id": "local_conflict_Player 2_Player 5_Player 4",
+        "gap_type": "local_conflict",
+        "priority": 0.73,
+        "target_players": [
+          "Player 2",
+          "Player 5",
+          "Player 4"
+        ],
+        "summary": "A local conflict exists among Player 2, Player 5, Player 4 in the belief graph.",
+        "source_kind": "graph_local_conflict",
+        "payload": {
+          "nodes": [
+            "Player 2",
+            "Player 5",
+            "Player 4"
+          ],
+          "score": 0.73
+        }
+      },
+      {
+        "gap_id": "node_gap_Player 4",
+        "gap_type": "node_gap",
+        "priority": 0.67,
+        "target_players": [
+          "Player 4"
+        ],
+        "summary": "Player 4 has a high node-level uncertainty score in the current belief graph.",
+        "source_kind": "graph_node",
+        "payload": {
+          "player": "Player 4",
+          "score": 0.67
+        }
+      }
+    ],
+    "probe_intent": {
+      "gap_id": "edge_gap_Player 2_Player 5",
+      "gap_information": "Clarify whether Player 2 and Player 5 are genuinely independently scumhunting or coordinating via soft defense/mirroring; determine if their early votes were opportunistic distancing or sincere reads.",
+      "target_players": [
+        "Player 2",
+        "Player 5"
+      ],
+      "probe_method": "Ask both for concrete, time-ordered reasoning and force a commitment: have Player 2 explain exactly why they voted Player 5 on D1 while also reading/defending them, then have Player 5 state whether they think Player 2's vote on them was real pressure or distancing and require each to name one other top suspect besides each other with a specific behavioral reason; if either dodges, follow up by asking them to set a conditional vote (e.g., 'If X happens, I will vote Y') to lock in accountability.",
+      "probe_goal": "Resolve the ambiguity of the Player 2-Player 5 relationship by testing for independent thought vs coordinated narratives, and generate alignment-indicative commitments that can be checked later (distancing tells, partner defense, or genuine disagreement).",
+      "memory_id": "policy_a6f4f89ad92b",
+      "memory_hints": []
+    },
+    "decision_sketch": {
+      "candidate_actions": [
+        {
+          "action": "Press Player 2 and Player 5 to explain the apparent contradiction between their D1 votes and their positive linkage; demand concrete suspects/commitments.",
+          "reason": "Only solid public data is the cross-vote (2->5, 5->6) plus a strong perceived positive edge between 2 and 5; probing for time-ordered reasoning can reveal coordination vs genuine pressure.",
+          "belief_refs": [
+            "event_summary.facts.vote_records",
+            "event_summary.relation_edges",
+            "probe_intent.gap_information",
+            "role_beliefs.Player 2.uncertainty_note",
+            "role_beliefs.Player 5.uncertainty_note"
+          ]
+        },
+        {
+          "action": "Shift attention to Player 4 due to high uncertainty and ask for their full D1/D2 thoughts.",
+          "reason": "Player 4 is a top node-gap; getting content reduces blind spots without overcommitting to the 2/5 thread.",
+          "belief_refs": [
+            "graph_summary.top_node_gaps",
+            "probe_gaps"
+          ]
+        },
+        {
+          "action": "Ask Player 5 to justify their D1 vote on Player 6 and whether it was a real read or a safe vote, and have Player 6 respond.",
+          "reason": "We have a concrete vote (5->6) with no surrounding accusations; interrogating it can generate new relational info.",
+          "belief_refs": [
+            "event_summary.facts.vote_records"
+          ]
+        }
+      ],
+      "selected_action": "Press Player 2 and Player 5 to explain the apparent contradiction between their D1 votes and their positive linkage; demand concrete suspects/commitments.",
+      "selected_plan": "Say peaceful night gives little; call out that Player 2 voted Player 5 while also reading soft-positive, ask Player 2 for a clear timeline and current stance. Ask Player 5 whether Player 2's vote felt like real pressure or distancing, and require both to name one top suspect besides each other with a specific behavior-based reason and a conditional vote if no new info emerges.",
+      "belief_refs": [
+        "event_summary.facts.public_night_results",
+        "event_summary.facts.vote_records",
+        "event_summary.relation_edges",
+        "probe_intent.probe_method",
+        "behavior_beliefs.Player 2.predicted_next_action",
+        "behavior_beliefs.Player 5.predicted_next_action"
+      ]
+    },
+    "final": "If we get no new claims/info in the next X minutes, I will vote Y."
+  },
+  {
+    "case": "werewolf_low_exposure",
+    "probe_gaps": [
+      {
+        "gap_id": "node_gap_Player 6",
+        "gap_type": "node_gap",
+        "priority": 0.78,
+        "target_players": [
+          "Player 6"
+        ],
+        "summary": "Player 6 has a high node-level uncertainty score in the current belief graph.",
+        "source_kind": "graph_node",
+        "payload": {
+          "player": "Player 6",
+          "score": 0.78
+        }
+      },
+      {
+        "gap_id": "local_conflict_Player 1_Player 4_Player 6",
+        "gap_type": "local_conflict",
+        "priority": 0.7,
+        "target_players": [
+          "Player 1",
+          "Player 4",
+          "Player 6"
+        ],
+        "summary": "A local conflict exists among Player 1, Player 4, Player 6 in the belief graph.",
+        "source_kind": "graph_local_conflict",
+        "payload": {
+          "nodes": [
+            "Player 1",
+            "Player 4",
+            "Player 6"
+          ],
+          "score": 0.7
+        }
+      },
+      {
+        "gap_id": "edge_gap_Player 4_Player 6",
+        "gap_type": "edge_gap",
+        "priority": 0.66,
+        "target_players": [
+          "Player 4",
+          "Player 6"
+        ],
+        "summary": "The relation between Player 4 and Player 6 is highly ambiguous in the current belief graph.",
+        "source_kind": "graph_edge",
+        "payload": {
+          "edge": [
+            "Player 4",
+            "Player 6"
+          ],
+          "score": 0.66
+        }
+      }
+    ],
+    "probe_intent": {
+      "gap_id": "node_gap_Player 6",
+      "gap_information": "Player 6 has high uncertainty; we need a concrete stance on Player 4's seer claim vs the push on Player 1, and what vote pool Player 6 will commit to if the table doubts the claim.",
+      "target_players": [
+        "Player 6"
+      ],
+      "probe_method": "Ask Player 6 to lock in a specific conditional plan: (1) whether they currently lean Player 4 true-seer or fake, (2) their top 2 elimination candidates right now, and (3) what exact evidence would make them switch from voting Player 1 to voting Player 4 (or vice versa). Follow up by challenging any hedging and requesting a clear vote intent before end of day.",
+      "probe_goal": "Force Player 6 to publicly commit to a vote path and evaluation criteria on the Player 4 vs Player 1 conflict, creating accountability we can later use to steer suspicion and isolate inconsistencies.",
+      "memory_id": "policy_38c238518b74",
+      "memory_hints": []
+    },
+    "decision_sketch": {
+      "candidate_actions": [
+        {
+          "action": "Challenge Player 4 seer claim and ask for full D1 reasoning + why check P1; suggest vote pool includes P4 if no clarity.",
+          "reason": "Discredit the true seer and create doubt around the incriminating check on teammate P1, while appearing pro-process.",
+          "belief_refs": [
+            "event_summary.facts.claims",
+            "event_summary.facts.check_claims",
+            "private_facts.known_werewolf_teammates"
+          ]
+        },
+        {
+          "action": "Pressure Player 6 to commit to a conditional vote plan (P1 vs P4) and name top 2 elim candidates; highlight hedging risk.",
+          "reason": "Exploit Player 6's process-control style to force public commitments we can later weaponize; steer them away from instantly sheeping P4.",
+          "belief_refs": [
+            "behavior_beliefs.Player 6.predicted_next_action",
+            "probe_intent.gap_information",
+            "probe_gaps.gap_id:node_gap_Player 6"
+          ]
+        },
+        {
+          "action": "Soft-defend Player 1 by saying seer claims need cross-checking; propose delaying hard lock on P1 until more talk, and push a side candidate like P6 for 'stalling'.",
+          "reason": "Protect teammate by slowing wagon; create alternative miselim path if seer claim gains traction.",
+          "belief_refs": [
+            "private_facts.known_werewolf_teammates",
+            "role_beliefs.Player 6.top_role",
+            "event_summary.facts.accusations"
+          ]
+        }
+      ],
+      "selected_action": "Pressure Player 6 to commit to a conditional vote plan (P1 vs P4) and name top 2 elim candidates; highlight hedging risk.",
+      "selected_plan": "Publicly: acknowledge P4's seer claim is high impact but not auto-confirmed. Ask P6 directly to stop hedging and lock: (1) current lean on P4 true vs fake, (2) their top two vote candidates right now, and (3) what specific evidence would make them switch between voting P1 and voting P4. End by requesting a clear vote intent today so we can hold people accountable tomorrow.",
+      "belief_refs": [
+        "event_summary.facts.claims",
+        "event_summary.facts.check_claims",
+        "probe_intent.probe_method",
+        "behavior_beliefs.Player 6.behavior_pattern",
+        "private_facts.self_role"
+      ]
+    },
+    "final": "And I'm going to push you on this: by end of day I want you to state an actual **vote intent** (even conditional) so tomorrow we can hold people accountable for where they stood on P4 vs P1. Hedging here just gives wolves cover."
+  }
+]

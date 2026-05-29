@@ -1,0 +1,43 @@
+{
+  "results": [
+    {
+      "case": "witch_opening_synth",
+      "selected_strategy_id": "med_1",
+      "selected_strategy_type": "claim_pressure",
+      "final": "Player 1, don't just say 'too early.' If you had to pick right now, who are you pressuring first, and why them? Also, are you against claims today, or just not ready yet?",
+      "public_utterance": "Player 1, don't just say 'too early.' If you had to pick right now, who are you pressuring first, and why them? Also, are you against claims today, or just not ready yet?",
+      "private_rationale": "Push P1 into a concrete stance without exposing witch information.",
+      "leakage_flags": {
+        "contains_private_rationale_fragment": false,
+        "contains_meta_watch_track": false,
+        "matches_public_utterance_exactly": true
+      }
+    },
+    {
+      "case": "villager_relation_probe_synth",
+      "selected_strategy_id": "med_2",
+      "selected_strategy_type": "relationship_pressure",
+      "final": "Player 2 and Player 5, pick one: do you actually distrust each other, or are you both just circling around it? And Player 4, between those two, who feels worse to you right now?",
+      "public_utterance": "Player 2 and Player 5, pick one: do you actually distrust each other, or are you both just circling around it? And Player 4, between those two, who feels worse to you right now?",
+      "private_rationale": "Split the pair publicly and force Player 4 to anchor a side.",
+      "leakage_flags": {
+        "contains_private_rationale_fragment": false,
+        "contains_meta_watch_track": false,
+        "matches_public_utterance_exactly": true
+      }
+    },
+    {
+      "case": "werewolf_low_exposure_synth",
+      "selected_strategy_id": "med_3",
+      "selected_strategy_type": "claim_audit",
+      "final": "Player 4, if you want people to follow your claim, tell us your next check and why. Player 6, after you hear that, say clearly whether you buy it or not.",
+      "public_utterance": "Player 4, if you want people to follow your claim, tell us your next check and why. Player 6, after you hear that, say clearly whether you buy it or not.",
+      "private_rationale": "Turn the table toward auditing the claim instead of auto-following it.",
+      "leakage_flags": {
+        "contains_private_rationale_fragment": false,
+        "contains_meta_watch_track": false,
+        "matches_public_utterance_exactly": true
+      }
+    }
+  ]
+}

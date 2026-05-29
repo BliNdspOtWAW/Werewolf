@@ -1,0 +1,165 @@
+{
+  "count": 4,
+  "rows": [
+    {
+      "memory_id": "policy_0b6d1ab28215",
+      "self_role": "villager",
+      "turn": 1,
+      "phase": "daytime",
+      "utterance": "Player 4, you lightly town-leaned Player 3 for pushing structure-what exactly did you like, and what would make you reverse that read today? And Player 3: do you town-read Player 4 back, or do you think that lean is pocket-y? Please answer directly.",
+      "probe_intent": {
+        "gap_id": "node_gap_Player 3",
+        "gap_information": "Player 3 has a high node-level uncertainty score in the current belief graph.",
+        "target_players": [
+          "Player 3",
+          "Player 4"
+        ],
+        "strategy_type": "interaction_pressure",
+        "strategy_id": "S2_pressure_3v4_link",
+        "probe_goal": "Clarify whether Player 4's town-lean on Player 3 is reasoned or opportunistic; push for an explicit 3↔4 relational stance that can later be used for associative reads.",
+        "public_utterance": "Player 4, you lightly town-leaned Player 3 for pushing structure-what exactly did you like, and what would make you reverse that read today? And Player 3: do you town-read Player 4 back, or do you think that lean is pocket-y? Please answer directly.",
+        "private_rationale": "Medium-risk because it spotlights a pairing and can create friction. Useful for extracting justification quality, seeing who over-defends, and generating a clean associative trail for later days."
+      },
+      "target_player_utterances": [],
+      "target_player_true_roles": [
+        {
+          "player": "Player 3",
+          "true_role": "seer"
+        },
+        {
+          "player": "Player 4",
+          "true_role": "witch"
+        }
+      ],
+      "all_player_true_roles": [
+        {
+          "player": "Player 1",
+          "true_role": "werewolf"
+        },
+        {
+          "player": "Player 2",
+          "true_role": "werewolf"
+        },
+        {
+          "player": "Player 3",
+          "true_role": "seer"
+        },
+        {
+          "player": "Player 4",
+          "true_role": "witch"
+        },
+        {
+          "player": "Player 5",
+          "true_role": "villager"
+        },
+        {
+          "player": "Player 6",
+          "true_role": "villager"
+        }
+      ]
+    },
+    {
+      "memory_id": "policy_1e804c089033",
+      "self_role": "villager",
+      "turn": 1,
+      "phase": "daytime",
+      "utterance": "@Player 4 you already gave a light town-lean to Player 3 for 'structure'. What would make you reverse that today? And @Player 3: do you town-lean Player 4 back or null them-why? Also each of you name one suspect NOT in this pair so it's not just mutual back-patting.",
+      "probe_intent": {
+        "gap_id": "node_gap_Player 3",
+        "gap_information": "Player 3 has a high node-level uncertainty score in the current belief graph.",
+        "target_players": [
+          "Player 3",
+          "Player 4"
+        ],
+        "strategy_type": "pair_pressure_split",
+        "strategy_id": "s2_pressure_p3_p4_link",
+        "probe_goal": "Clarify whether Player 4's early town-lean on Player 3 is reasoned or pocketing; force both to take positions on each other and name an outside suspect.",
+        "public_utterance": "@Player 4 you already gave a light town-lean to Player 3 for 'structure'. What would make you reverse that today? And @Player 3: do you town-lean Player 4 back or null them-why? Also each of you name one suspect NOT in this pair so it's not just mutual back-patting.",
+        "private_rationale": "Medium-risk because it spotlights a relationship and can annoy them, but it's strong for extracting alignment-indicative detail. Wolves often keep it vague ('structure') and avoid naming an external suspect; villagers can usually articulate thresholds and independent reads."
+      },
+      "target_player_utterances": [],
+      "target_player_true_roles": [
+        {
+          "player": "Player 3",
+          "true_role": "seer"
+        },
+        {
+          "player": "Player 4",
+          "true_role": "witch"
+        }
+      ],
+      "all_player_true_roles": [
+        {
+          "player": "Player 1",
+          "true_role": "werewolf"
+        },
+        {
+          "player": "Player 2",
+          "true_role": "werewolf"
+        },
+        {
+          "player": "Player 3",
+          "true_role": "seer"
+        },
+        {
+          "player": "Player 4",
+          "true_role": "witch"
+        },
+        {
+          "player": "Player 5",
+          "true_role": "villager"
+        },
+        {
+          "player": "Player 6",
+          "true_role": "villager"
+        }
+      ]
+    },
+    {
+      "memory_id": "policy_02799efb5590",
+      "self_role": "villager",
+      "turn": 1,
+      "phase": "daytime",
+      "utterance": "Player 4: you floated that Player 6 was 'likely targeted' despite a peaceful night. Can you walk through exactly why you think that, and what you think caused no death (without assuming)? Also: what's your actual read on Player 3-town, wolf, or null-and what would change your mind?",
+      "probe_intent": {
+        "gap_id": "node_gap_Player 4",
+        "gap_information": "Player 4 has a high node-level uncertainty score in the current belief graph.",
+        "target_players": [
+          "Player 4",
+          "Player 3",
+          "Player 2"
+        ],
+        "strategy_type": "targeted_pressure",
+        "strategy_id": "S2_pressure_Player4_framing",
+        "probe_goal": "Clarify Player 4's earlier narrative-setting and test the Player3-Player4 dynamic; see who defends/attacks and why.",
+        "public_utterance": "Player 4: you floated that Player 6 was 'likely targeted' despite a peaceful night. Can you walk through exactly why you think that, and what you think caused no death (without assuming)? Also: what's your actual read on Player 3-town, wolf, or null-and what would change your mind?",
+        "private_rationale": "Medium risk because it applies heat to a single player (4) who currently has high uncertainty. Wolves often set soft narratives around nights; making 4 explain can reveal overconfidence or backpedaling. Bringing in 3/2 indirectly tests whether 3 is being pocketed and whether 2's shade of 4 has substance."
+      },
+      "target_player_utterances": [],
+      "target_player_true_roles": [],
+      "all_player_true_roles": []
+    },
+    {
+      "memory_id": "policy_1e9a008f48e9",
+      "self_role": "villager",
+      "turn": 1,
+      "phase": "daytime",
+      "utterance": "Player 4, explain the suspicious inconsistency or relationship here, and choose between the two concrete lines in front of you-no hedging.",
+      "probe_intent": {
+        "gap_id": "node_gap_Player 4",
+        "gap_information": "Player 4 has a high node-level uncertainty score in the current belief graph.",
+        "target_players": [
+          "Player 4"
+        ],
+        "strategy_type": "relationship_or_claim_pressure",
+        "strategy_id": "s_medium",
+        "probe_goal": "Reduce uncertainty around Player 4 by eliciting a more specific and testable explanation.",
+        "public_utterance": "Player 4, explain the suspicious inconsistency or relationship here, and choose between the two concrete lines in front of you-no hedging.",
+        "private_rationale": "Medium-risk public pressure line that creates accountability and reveals whether their story holds up under forced alternatives."
+      },
+      "target_player_utterances": [],
+      "target_player_true_roles": [],
+      "all_player_true_roles": []
+    }
+  ]
+}

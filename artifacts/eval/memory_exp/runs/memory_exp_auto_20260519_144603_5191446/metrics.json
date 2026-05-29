@@ -1,0 +1,298 @@
+{
+  "run_id": "memory_exp_auto_20260519_144603_5191446",
+  "rows": [
+    {
+      "metric_name": "win_rate_overall",
+      "group": {
+        "scope": "global",
+        "suite_name": "gpt52_villager_probe_memory_random_roles_parallel5",
+        "suite_type": "mirror_self_play_random_roles",
+        "variant_name": "gpt-5.2",
+        "expected_play_mode": "mirror_self_play_random_roles"
+      },
+      "numerator": 2.0,
+      "denominator": 6.0,
+      "value": 0.333333,
+      "run_id": "memory_exp_auto_20260519_144603_5191446",
+      "metadata": {
+        "winner_camp": "werewolf"
+      }
+    },
+    {
+      "metric_name": "win_rate_overall",
+      "group": {
+        "suite_name": "gpt52_villager_probe_memory_random_roles_parallel5",
+        "suite_type": "mirror_self_play_random_roles",
+        "variant_name": "gpt-5.2",
+        "expected_play_mode": "mirror_self_play_random_roles",
+        "model": "unknown"
+      },
+      "numerator": 2.0,
+      "denominator": 6.0,
+      "value": 0.333333,
+      "run_id": "memory_exp_auto_20260519_144603_5191446",
+      "metadata": {}
+    },
+    {
+      "metric_name": "win_rate_role_conditioned",
+      "group": {
+        "suite_name": "gpt52_villager_probe_memory_random_roles_parallel5",
+        "suite_type": "mirror_self_play_random_roles",
+        "variant_name": "gpt-5.2",
+        "expected_play_mode": "mirror_self_play_random_roles",
+        "model": "unknown",
+        "role": "witch"
+      },
+      "numerator": 0.0,
+      "denominator": 1.0,
+      "value": 0.0,
+      "run_id": "memory_exp_auto_20260519_144603_5191446",
+      "metadata": {}
+    },
+    {
+      "metric_name": "win_rate_role_conditioned",
+      "group": {
+        "suite_name": "gpt52_villager_probe_memory_random_roles_parallel5",
+        "suite_type": "mirror_self_play_random_roles",
+        "variant_name": "gpt-5.2",
+        "expected_play_mode": "mirror_self_play_random_roles",
+        "model": "unknown",
+        "role": "werewolf"
+      },
+      "numerator": 2.0,
+      "denominator": 2.0,
+      "value": 1.0,
+      "run_id": "memory_exp_auto_20260519_144603_5191446",
+      "metadata": {}
+    },
+    {
+      "metric_name": "win_rate_role_conditioned",
+      "group": {
+        "suite_name": "gpt52_villager_probe_memory_random_roles_parallel5",
+        "suite_type": "mirror_self_play_random_roles",
+        "variant_name": "gpt-5.2",
+        "expected_play_mode": "mirror_self_play_random_roles",
+        "model": "unknown",
+        "role": "seer"
+      },
+      "numerator": 0.0,
+      "denominator": 1.0,
+      "value": 0.0,
+      "run_id": "memory_exp_auto_20260519_144603_5191446",
+      "metadata": {}
+    },
+    {
+      "metric_name": "win_rate_role_conditioned",
+      "group": {
+        "suite_name": "gpt52_villager_probe_memory_random_roles_parallel5",
+        "suite_type": "mirror_self_play_random_roles",
+        "variant_name": "gpt-5.2",
+        "expected_play_mode": "mirror_self_play_random_roles",
+        "model": "unknown",
+        "role": "villager"
+      },
+      "numerator": 0.0,
+      "denominator": 2.0,
+      "value": 0.0,
+      "run_id": "memory_exp_auto_20260519_144603_5191446",
+      "metadata": {}
+    },
+    {
+      "metric_name": "win_rate_side_conditioned",
+      "group": {
+        "suite_name": "gpt52_villager_probe_memory_random_roles_parallel5",
+        "suite_type": "mirror_self_play_random_roles",
+        "variant_name": "gpt-5.2",
+        "expected_play_mode": "mirror_self_play_random_roles",
+        "model": "unknown",
+        "side": "good"
+      },
+      "numerator": 0.0,
+      "denominator": 4.0,
+      "value": 0.0,
+      "run_id": "memory_exp_auto_20260519_144603_5191446",
+      "metadata": {}
+    },
+    {
+      "metric_name": "win_rate_side_conditioned",
+      "group": {
+        "suite_name": "gpt52_villager_probe_memory_random_roles_parallel5",
+        "suite_type": "mirror_self_play_random_roles",
+        "variant_name": "gpt-5.2",
+        "expected_play_mode": "mirror_self_play_random_roles",
+        "model": "unknown",
+        "side": "evil"
+      },
+      "numerator": 2.0,
+      "denominator": 2.0,
+      "value": 1.0,
+      "run_id": "memory_exp_auto_20260519_144603_5191446",
+      "metadata": {}
+    },
+    {
+      "metric_name": "good_side_vote_accuracy_strict",
+      "group": {
+        "scope": "global",
+        "suite_name": "gpt52_villager_probe_memory_random_roles_parallel5",
+        "suite_type": "mirror_self_play_random_roles",
+        "variant_name": "gpt-5.2",
+        "expected_play_mode": "mirror_self_play_random_roles"
+      },
+      "numerator": 0.0,
+      "denominator": 0.0,
+      "value": null,
+      "run_id": "memory_exp_auto_20260519_144603_5191446",
+      "metadata": {}
+    },
+    {
+      "metric_name": "good_side_vote_accuracy_nonpass_only",
+      "group": {
+        "scope": "global",
+        "suite_name": "gpt52_villager_probe_memory_random_roles_parallel5",
+        "suite_type": "mirror_self_play_random_roles",
+        "variant_name": "gpt-5.2",
+        "expected_play_mode": "mirror_self_play_random_roles"
+      },
+      "numerator": 0.0,
+      "denominator": 0.0,
+      "value": null,
+      "run_id": "memory_exp_auto_20260519_144603_5191446",
+      "metadata": {}
+    },
+    {
+      "metric_name": "role_prediction_accuracy_all_snapshots",
+      "group": {
+        "scope": "global",
+        "suite_name": "gpt52_villager_probe_memory_random_roles_parallel5",
+        "suite_type": "mirror_self_play_random_roles",
+        "variant_name": "gpt-5.2",
+        "expected_play_mode": "mirror_self_play_random_roles"
+      },
+      "numerator": 0.0,
+      "denominator": 169.0,
+      "value": 0.0,
+      "run_id": "memory_exp_auto_20260519_144603_5191446",
+      "metadata": {}
+    },
+    {
+      "metric_name": "role_prediction_coverage_all_snapshots",
+      "group": {
+        "scope": "global",
+        "suite_name": "gpt52_villager_probe_memory_random_roles_parallel5",
+        "suite_type": "mirror_self_play_random_roles",
+        "variant_name": "gpt-5.2",
+        "expected_play_mode": "mirror_self_play_random_roles"
+      },
+      "numerator": 82.0,
+      "denominator": 169.0,
+      "value": 0.485207,
+      "run_id": "memory_exp_auto_20260519_144603_5191446",
+      "metadata": {}
+    },
+    {
+      "metric_name": "role_prediction_confidence_weighted_accuracy_all_snapshots",
+      "group": {
+        "scope": "global",
+        "suite_name": "gpt52_villager_probe_memory_random_roles_parallel5",
+        "suite_type": "mirror_self_play_random_roles",
+        "variant_name": "gpt-5.2",
+        "expected_play_mode": "mirror_self_play_random_roles"
+      },
+      "numerator": 0.0,
+      "denominator": 74.295,
+      "value": 0.0,
+      "run_id": "memory_exp_auto_20260519_144603_5191446",
+      "metadata": {}
+    },
+    {
+      "metric_name": "role_prediction_accuracy_all_snapshots",
+      "group": {
+        "suite_name": "gpt52_villager_probe_memory_random_roles_parallel5",
+        "suite_type": "mirror_self_play_random_roles",
+        "variant_name": "gpt-5.2",
+        "expected_play_mode": "mirror_self_play_random_roles",
+        "predictor_model": "unknown"
+      },
+      "numerator": 0.0,
+      "denominator": 169.0,
+      "value": 0.0,
+      "run_id": "memory_exp_auto_20260519_144603_5191446",
+      "metadata": {}
+    },
+    {
+      "metric_name": "role_prediction_coverage_all_snapshots",
+      "group": {
+        "suite_name": "gpt52_villager_probe_memory_random_roles_parallel5",
+        "suite_type": "mirror_self_play_random_roles",
+        "variant_name": "gpt-5.2",
+        "expected_play_mode": "mirror_self_play_random_roles",
+        "predictor_model": "unknown"
+      },
+      "numerator": 82.0,
+      "denominator": 169.0,
+      "value": 0.485207,
+      "run_id": "memory_exp_auto_20260519_144603_5191446",
+      "metadata": {}
+    },
+    {
+      "metric_name": "role_prediction_accuracy_final_snapshot",
+      "group": {
+        "scope": "global",
+        "suite_name": "gpt52_villager_probe_memory_random_roles_parallel5",
+        "suite_type": "mirror_self_play_random_roles",
+        "variant_name": "gpt-5.2",
+        "expected_play_mode": "mirror_self_play_random_roles"
+      },
+      "numerator": 0.0,
+      "denominator": 30.0,
+      "value": 0.0,
+      "run_id": "memory_exp_auto_20260519_144603_5191446",
+      "metadata": {}
+    },
+    {
+      "metric_name": "role_prediction_coverage_final_snapshot",
+      "group": {
+        "scope": "global",
+        "suite_name": "gpt52_villager_probe_memory_random_roles_parallel5",
+        "suite_type": "mirror_self_play_random_roles",
+        "variant_name": "gpt-5.2",
+        "expected_play_mode": "mirror_self_play_random_roles"
+      },
+      "numerator": 12.0,
+      "denominator": 30.0,
+      "value": 0.4,
+      "run_id": "memory_exp_auto_20260519_144603_5191446",
+      "metadata": {}
+    },
+    {
+      "metric_name": "role_prediction_accuracy_final_snapshot",
+      "group": {
+        "suite_name": "gpt52_villager_probe_memory_random_roles_parallel5",
+        "suite_type": "mirror_self_play_random_roles",
+        "variant_name": "gpt-5.2",
+        "expected_play_mode": "mirror_self_play_random_roles",
+        "predictor_model": "unknown"
+      },
+      "numerator": 0.0,
+      "denominator": 30.0,
+      "value": 0.0,
+      "run_id": "memory_exp_auto_20260519_144603_5191446",
+      "metadata": {}
+    },
+    {
+      "metric_name": "role_prediction_coverage_final_snapshot",
+      "group": {
+        "suite_name": "gpt52_villager_probe_memory_random_roles_parallel5",
+        "suite_type": "mirror_self_play_random_roles",
+        "variant_name": "gpt-5.2",
+        "expected_play_mode": "mirror_self_play_random_roles",
+        "predictor_model": "unknown"
+      },
+      "numerator": 12.0,
+      "denominator": 30.0,
+      "value": 0.4,
+      "run_id": "memory_exp_auto_20260519_144603_5191446",
+      "metadata": {}
+    }
+  ]
+}

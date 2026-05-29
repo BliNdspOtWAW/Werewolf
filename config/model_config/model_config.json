@@ -1,0 +1,104 @@
+{
+  "gpt-5.1": {
+    "backend_type": "openai-chat",
+    "model": "gpt-5.1-2025-11-13",
+    "temperature": 0.3,
+    "max_tokens": 100
+  },
+  "gpt-3.5": {
+    "backend_type": "openai-chat",
+    "model": "gpt-3.5-turbo-0301",
+    "temperature": 0.3,
+    "max_tokens": 120
+  },
+  "gpt-4o-mini": {
+    "backend_type": "openai-chat",
+    "model": "gpt-4o-mini-2024-07-18",
+    "temperature": 0.3,
+    "max_tokens": 120
+  },
+  "gpt-5.2": {
+    "backend_type": "openai-chat",
+    "model": "gpt-5.2",
+    "temperature": 0.3,
+    "max_tokens": 100
+  },
+  "gpt-5.4": {
+    "backend_type": "openai-chat",
+    "model": "gpt-5.4",
+    "temperature": 0.3,
+    "max_tokens": 100
+  },
+  "claude-sonnet-4.5": {
+    "backend_type": "openai-chat",
+    "model": "claude-sonnet-4-5-20250929",
+    "temperature": 0.3,
+    "max_tokens": 100
+  },
+  "claude-opus-4.6": {
+    "backend_type": "openai-chat",
+    "model": "claude-opus-4-6-thinking",
+    "temperature": 0.3,
+    "max_tokens": 100
+  },
+  "gemini-2.5-pro": {
+    "backend_type": "openai-chat",
+    "model": "gemini-2.5-pro-thinking-128",
+    "temperature": 0.3,
+    "max_tokens": 100
+  },
+  "gemini-3-flash": {
+    "backend_type": "openai-chat",
+    "model": "gemini-3.1-flash-lite-preview-thinking-high",
+    "temperature": 0.3,
+    "max_tokens": 100
+  },
+  "gemini-3-pro": {
+    "backend_type": "openai-chat",
+    "model": "gemini-3-pro-preview",
+    "temperature": 0.3,
+    "max_tokens": 100
+  },
+  "gemini-3.1-pro": {
+    "backend_type": "openai-chat",
+    "model": "gemini-3.1-pro-preview",
+    "temperature": 0.3,
+    "max_tokens": 100
+  },
+  "deepseek-v3.2": {
+    "backend_type": "openai-chat",
+    "model": "deepseek-v3.2",
+    "temperature": 0.3,
+    "max_tokens": 100
+  },
+  "deepseek-r1": {
+    "backend_type": "openai-chat",
+    "model": "deepseek-r1",
+    "temperature": 0.3,
+    "max_tokens": 100
+  },
+  "llama-3.2-3b": {
+    "backend_type": "openai-chat",
+    "model": "llama-3.2-3b-instruct",
+    "temperature": 0.3,
+    "max_tokens": 100
+  },
+  "llama-3-8b": {
+    "backend_type": "openai-chat",
+    "model": "llama-3-8b-instruct",
+    "temperature": 0.3,
+    "max_tokens": 100
+  },
+  "llama-3-70b": {
+    "backend_type": "openai-chat",
+    "model": "llama-3.1-70b",
+    "temperature": 0.3,
+    "max_tokens": 100
+  },
+  "gemini-2.5-flash-lite": {
+    "backend_type":"openai-chat",
+    "model": "gemini-2.5-flash-lite",
+    "temperature": 0.3,
+    "max_tokens": 100
+  }
+}

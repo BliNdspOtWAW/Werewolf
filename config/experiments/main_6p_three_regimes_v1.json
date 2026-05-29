@@ -1,0 +1,155 @@
+{
+  "experiment_id": "main_6p_three_regimes_45runs_v1",
+  "base_args": {
+    "environment_config": "./examples/werewolf.json",
+    "role_config": "./config/role_config/6players.json",
+    "model_config": "./config/model_config/model_config.json",
+    "agent_mode": "baseline",
+    "message_window": 20,
+    "max_tokens": 100,
+    "temperature": 0.3,
+    "use_api_server": 1,
+  },
+  "output_roots": {
+    "logs": "./logs/experiments",
+    "eval": "./artifacts/eval",
+    "exps": "./memory/exps/experiments"
+  },
+  "schedule": {
+    "start_game_number": 6000,
+    "repeats": 1,
+    "max_workers": 1,
+    "timeout_sec": 7200,
+    "resume": true,
+    "fail_fast": false
+  },
+  "suites": [
+    {
+      "name": "selfplay_core_models",
+      "type": "mirror_self_play",
+      "models": [
+        "gpt-5.2",
+        "gemini-2.5-pro",
+        "gemini-3-pro",
+        "deepseek-v3.2",
+        "claude-sonnet-4.5"
+      ],
+      "role_templates": [
+        "./config/role_assignment/6players_1.json",
+        "./config/role_assignment/6players_2.json",
+        "./config/role_assignment/6players_3.json"
+      ],
+      "repeats": 1
+    },
+    {
+      "name": "mixed_models_tables",
+      "type": "cross_play",
+      "role_templates": [
+        "./config/role_assignment/6players_1.json",
+        "./config/role_assignment/6players_2.json",
+        "./config/role_assignment/6players_3.json"
+      ],
+      "rotation_offsets": [
+        0
+      ],
+      "variants": [
+        {
+          "name": "mix_3_models_a",
+          "models": [
+            "gpt-5.2",
+            "gemini-3-pro",
+            "claude-sonnet-4.5",
+            "gpt-5.2",
+            "gemini-2.5-pro",
+            "claude-sonnet-4.5"
+          ]
+        },
+        {
+          "name": "mix_3_models_b",
+          "models": [
+            "gemini-3-pro",
+            "deepseek-v3.2",
+            "gpt-5.2",
+            "gemini-3-pro",
+            "deepseek-v3.2",
+            "gpt-5.2"
+          ]
+        },
+        {
+          "name": "mix_4_models_a",
+          "models": [
+            "gpt-5.2",
+            "gemini-2.5-pro",
+            "gemini-3-pro",
+            "deepseek-v3.2",
+            "gpt-5.2",
+            "gemini-2.5-pro"
+          ]
+        },
+        {
+          "name": "mix_4_models_b",
+          "models": [
+            "claude-sonnet-4.5",
+            "gemini-2.5-pro",
+            "gemini-3-pro",
+            "deepseek-v3.2",
+            "claude-sonnet-4.5",
+            "gemini-2.5-pro"
+          ]
+        }
+      ],
+      "repeats": 1
+    },
+    {
+      "name": "pairwise_camp_battles",
+      "type": "camp_pairwise_cross_play",
+      "models": [
+        "gpt-5.2",
+        "gemini-3-pro"
+      ],
+      "role_templates": [
+        "./config/role_assignment/6players_1.json",
+        "./config/role_assignment/6players_2.json",
+        "./config/role_assignment/6players_3.json"
+      ],
+      "directions": [
+        "swap"
+      ],
+      "repeats": 1
+    },
+    {
+      "name": "pairwise_camp_battles_alt_1",
+      "type": "camp_pairwise_cross_play",
+      "models": [
+        "gpt-5.2",
+        "claude-sonnet-4.5"
+      ],
+      "role_templates": [
+        "./config/role_assignment/6players_1.json",
+        "./config/role_assignment/6players_2.json",
+        "./config/role_assignment/6players_3.json"
+      ],
+      "directions": [
+        "swap"
+      ],
+      "repeats": 1
+    },
+    {
+      "name": "pairwise_camp_battles_alt_2",
+      "type": "camp_pairwise_cross_play",
+      "models": [
+        "gemini-2.5-pro",
+        "deepseek-v3.2"
+      ],
+      "role_templates": [
+        "./config/role_assignment/6players_1.json",
+        "./config/role_assignment/6players_2.json",
+        "./config/role_assignment/6players_3.json"
+      ],
+      "directions": [
+        "swap"
+      ],
+      "repeats": 1
+    }
+  ]
+}

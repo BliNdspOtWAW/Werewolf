@@ -1,0 +1,198 @@
+{
+  "experiment_id": "smoke_gpt35_single_run_v1",
+  "run_id": "smoke_gpt35_single_run_v1_5100",
+  "game_id": 5100,
+  "agent_mode": "baseline",
+  "environment_config_path": "D:\\work\\WE agent\\task\\Werewolf\\examples\\werewolf.json",
+  "role_config_path": "D:\\work\\WE agent\\task\\Werewolf\\config\\role_config\\6players.json",
+  "player_assignment_path": "D:\\work\\WE agent\\task\\Werewolf\\artifacts\\eval\\plans\\smoke_gpt35_single_run_v1\\inputs\\selfplay_smoke__mirror__gpt_3_5__6players_1__r1.json",
+  "model_config_path": "D:\\work\\WE agent\\task\\Werewolf\\config\\model_config\\model_config.json",
+  "roles_assignment_path": "D:\\work\\WE agent\\task\\Werewolf\\config\\role_assignment\\6players_1.json",
+  "role_template_path": "D:\\work\\WE agent\\task\\Werewolf\\config\\role_assignment\\6players_1.json",
+  "player_assignment_mode": "manual",
+  "play_mode": "mirror_self_play",
+  "assignment_seed": null,
+  "suite_name": "selfplay_smoke",
+  "suite_type": "mirror_self_play",
+  "variant_name": "gpt-3.5",
+  "matchup_id": null,
+  "expected_play_mode": "mirror_self_play",
+  "camp_assignment": null,
+  "unique_models": [
+    "gpt-3.5"
+  ],
+  "resolved_players": {
+    "Player 1": {
+      "player_name": "Player 1",
+      "seat": 1,
+      "role": "werewolf",
+      "side": "evil",
+      "model_key": "gpt-3.5",
+      "model_preset": "gpt-3.5",
+      "resolved_model_name": "gpt-3.5-turbo-0301",
+      "backend_type": "openai-chat",
+      "backend": {
+        "backend_type": "openai-chat",
+        "temperature": 0.3,
+        "max_tokens": 120,
+        "model": "gpt-3.5-turbo-0301"
+      },
+      "assignment_entry": {
+        "role": "werewolf",
+        "model_preset": "gpt-3.5"
+      }
+    },
+    "Player 2": {
+      "player_name": "Player 2",
+      "seat": 2,
+      "role": "werewolf",
+      "side": "evil",
+      "model_key": "gpt-3.5",
+      "model_preset": "gpt-3.5",
+      "resolved_model_name": "gpt-3.5-turbo-0301",
+      "backend_type": "openai-chat",
+      "backend": {
+        "backend_type": "openai-chat",
+        "temperature": 0.3,
+        "max_tokens": 120,
+        "model": "gpt-3.5-turbo-0301"
+      },
+      "assignment_entry": {
+        "role": "werewolf",
+        "model_preset": "gpt-3.5"
+      }
+    },
+    "Player 3": {
+      "player_name": "Player 3",
+      "seat": 3,
+      "role": "seer",
+      "side": "good",
+      "model_key": "gpt-3.5",
+      "model_preset": "gpt-3.5",
+      "resolved_model_name": "gpt-3.5-turbo-0301",
+      "backend_type": "openai-chat",
+      "backend": {
+        "backend_type": "openai-chat",
+        "temperature": 0.3,
+        "max_tokens": 120,
+        "model": "gpt-3.5-turbo-0301"
+      },
+      "assignment_entry": {
+        "role": "seer",
+        "model_preset": "gpt-3.5"
+      }
+    },
+    "Player 4": {
+      "player_name": "Player 4",
+      "seat": 4,
+      "role": "witch",
+      "side": "good",
+      "model_key": "gpt-3.5",
+      "model_preset": "gpt-3.5",
+      "resolved_model_name": "gpt-3.5-turbo-0301",
+      "backend_type": "openai-chat",
+      "backend": {
+        "backend_type": "openai-chat",
+        "temperature": 0.3,
+        "max_tokens": 120,
+        "model": "gpt-3.5-turbo-0301"
+      },
+      "assignment_entry": {
+        "role": "witch",
+        "model_preset": "gpt-3.5"
+      }
+    },
+    "Player 5": {
+      "player_name": "Player 5",
+      "seat": 5,
+      "role": "villager",
+      "side": "good",
+      "model_key": "gpt-3.5",
+      "model_preset": "gpt-3.5",
+      "resolved_model_name": "gpt-3.5-turbo-0301",
+      "backend_type": "openai-chat",
+      "backend": {
+        "backend_type": "openai-chat",
+        "temperature": 0.3,
+        "max_tokens": 120,
+        "model": "gpt-3.5-turbo-0301"
+      },
+      "assignment_entry": {
+        "role": "villager",
+        "model_preset": "gpt-3.5"
+      }
+    },
+    "Player 6": {
+      "player_name": "Player 6",
+      "seat": 6,
+      "role": "villager",
+      "side": "good",
+      "model_key": "gpt-3.5",
+      "model_preset": "gpt-3.5",
+      "resolved_model_name": "gpt-3.5-turbo-0301",
+      "backend_type": "openai-chat",
+      "backend": {
+        "backend_type": "openai-chat",
+        "temperature": 0.3,
+        "max_tokens": 120,
+        "model": "gpt-3.5-turbo-0301"
+      },
+      "assignment_entry": {
+        "role": "villager",
+        "model_preset": "gpt-3.5"
+      }
+    }
+  },
+  "raw_player_assignment": {
+    "mode": "manual",
+    "players": {
+      "Player 1": {
+        "role": "werewolf",
+        "model_preset": "gpt-3.5"
+      },
+      "Player 2": {
+        "role": "werewolf",
+        "model_preset": "gpt-3.5"
+      },
+      "Player 3": {
+        "role": "seer",
+        "model_preset": "gpt-3.5"
+      },
+      "Player 4": {
+        "role": "witch",
+        "model_preset": "gpt-3.5"
+      },
+      "Player 5": {
+        "role": "villager",
+        "model_preset": "gpt-3.5"
+      },
+      "Player 6": {
+        "role": "villager",
+        "model_preset": "gpt-3.5"
+      }
+    }
+  },
+  "raw_roles_assignment": {
+    "Player 1": "werewolf",
+    "Player 2": "werewolf",
+    "Player 3": "seer",
+    "Player 4": "witch",
+    "Player 5": "villager",
+    "Player 6": "villager"
+  },
+  "metadata": {
+    "message_window": 20,
+    "requested_temperature": 0.3,
+    "requested_max_tokens": 100,
+    "use_api_server": 1,
+    "table_model_roster": [
+      "gpt-3.5"
+    ],
+    "temperature": 0.3,
+    "max_tokens": 120,
+    "suite_name": "selfplay_smoke",
+    "suite_type": "mirror_self_play",
+    "variant_name": "gpt-3.5",
+    "expected_play_mode": "mirror_self_play"
+  }
+}

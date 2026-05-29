@@ -1,0 +1,45 @@
+{
+  "experiment_id": "memory_exp_smoke_v1",
+  "base_args": {
+    "environment_config": "./examples/werewolf.json",
+    "role_config": "./config/role_config/6players.json",
+    "model_config": "./config/model_config/model_config.json",
+    "agent_mode": "memory",
+    "message_window": 20,
+    "max_tokens": 100,
+    "temperature": 0.3,
+    "use_api_server": 1,
+    "save_memory": true,
+    "policy_memory_dir": "./memory/policy/experiments/memory_exp",
+    "probe_enabled_roles": "villager",
+    "probe_risk_low": 0.25,
+    "probe_risk_medium": 0.5,
+    "probe_risk_high": 0.25
+  },
+  "output_roots": {
+    "logs": "./logs/experiments/memory_exp",
+    "eval": "./artifacts/eval/memory_exp",
+    "exps": "./memory/exps/deprecated_unused"
+  },
+  "schedule": {
+    "start_game_number": 9400,
+    "repeats": 1,
+    "max_workers": 1,
+    "timeout_sec": 14400,
+    "resume": false,
+    "fail_fast": true
+  },
+  "suites": [
+    {
+      "name": "gpt52_villager_probe_memory_smoke",
+      "type": "mirror_self_play",
+      "models": [
+        "gpt-5.2"
+      ],
+      "role_templates": [
+        "./config/role_assignment/6players_1.json"
+      ],
+      "repeats": 1
+    }
+  ]
+}

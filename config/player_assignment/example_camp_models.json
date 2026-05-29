@@ -1,0 +1,17 @@
+{
+  "mode": "camp_models",
+  "role_assignment": "../role_assignment/6players_1.json",
+  "camp_model_pools": {
+    "good": [
+      "gpt-5.1",
+      "gpt-5.2",
+      "gemini-3-pro",
+      "claude-sonnet-4.5"
+    ],
+    "evil": [
+      "deepseek-v3.2",
+      "deepseek-r1"
+    ]
+  },
+  "seed": 11
+}

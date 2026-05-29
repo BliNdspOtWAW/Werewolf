@@ -1,0 +1,244 @@
+{
+  "run_id": "default_9501",
+  "rows": [
+    {
+      "metric_name": "win_rate_overall",
+      "group": {
+        "scope": "global"
+      },
+      "numerator": 4.0,
+      "denominator": 6.0,
+      "value": 0.666667,
+      "run_id": "default_9501",
+      "metadata": {
+        "winner_camp": "villager"
+      }
+    },
+    {
+      "metric_name": "win_rate_overall",
+      "group": {
+        "model": "gpt-5.2"
+      },
+      "numerator": 4.0,
+      "denominator": 6.0,
+      "value": 0.666667,
+      "run_id": "default_9501",
+      "metadata": {}
+    },
+    {
+      "metric_name": "win_rate_role_conditioned",
+      "group": {
+        "model": "gpt-5.2",
+        "role": "werewolf"
+      },
+      "numerator": 0.0,
+      "denominator": 2.0,
+      "value": 0.0,
+      "run_id": "default_9501",
+      "metadata": {}
+    },
+    {
+      "metric_name": "win_rate_role_conditioned",
+      "group": {
+        "model": "gpt-5.2",
+        "role": "seer"
+      },
+      "numerator": 1.0,
+      "denominator": 1.0,
+      "value": 1.0,
+      "run_id": "default_9501",
+      "metadata": {}
+    },
+    {
+      "metric_name": "win_rate_role_conditioned",
+      "group": {
+        "model": "gpt-5.2",
+        "role": "witch"
+      },
+      "numerator": 1.0,
+      "denominator": 1.0,
+      "value": 1.0,
+      "run_id": "default_9501",
+      "metadata": {}
+    },
+    {
+      "metric_name": "win_rate_role_conditioned",
+      "group": {
+        "model": "gpt-5.2",
+        "role": "villager"
+      },
+      "numerator": 2.0,
+      "denominator": 2.0,
+      "value": 1.0,
+      "run_id": "default_9501",
+      "metadata": {}
+    },
+    {
+      "metric_name": "win_rate_side_conditioned",
+      "group": {
+        "model": "gpt-5.2",
+        "side": "evil"
+      },
+      "numerator": 0.0,
+      "denominator": 2.0,
+      "value": 0.0,
+      "run_id": "default_9501",
+      "metadata": {}
+    },
+    {
+      "metric_name": "win_rate_side_conditioned",
+      "group": {
+        "model": "gpt-5.2",
+        "side": "good"
+      },
+      "numerator": 4.0,
+      "denominator": 4.0,
+      "value": 1.0,
+      "run_id": "default_9501",
+      "metadata": {}
+    },
+    {
+      "metric_name": "good_side_vote_accuracy_strict",
+      "group": {
+        "scope": "global"
+      },
+      "numerator": 5.0,
+      "denominator": 7.0,
+      "value": 0.714286,
+      "run_id": "default_9501",
+      "metadata": {}
+    },
+    {
+      "metric_name": "good_side_vote_accuracy_nonpass_only",
+      "group": {
+        "scope": "global"
+      },
+      "numerator": 5.0,
+      "denominator": 5.0,
+      "value": 1.0,
+      "run_id": "default_9501",
+      "metadata": {}
+    },
+    {
+      "metric_name": "good_side_vote_accuracy_strict",
+      "group": {
+        "voter_model": "gpt-5.2"
+      },
+      "numerator": 5.0,
+      "denominator": 7.0,
+      "value": 0.714286,
+      "run_id": "default_9501",
+      "metadata": {}
+    },
+    {
+      "metric_name": "good_side_vote_accuracy_nonpass_only",
+      "group": {
+        "voter_model": "gpt-5.2"
+      },
+      "numerator": 5.0,
+      "denominator": 5.0,
+      "value": 1.0,
+      "run_id": "default_9501",
+      "metadata": {}
+    },
+    {
+      "metric_name": "role_prediction_accuracy_all_snapshots",
+      "group": {
+        "scope": "global"
+      },
+      "numerator": 57.0,
+      "denominator": 121.0,
+      "value": 0.471074,
+      "run_id": "default_9501",
+      "metadata": {}
+    },
+    {
+      "metric_name": "role_prediction_coverage_all_snapshots",
+      "group": {
+        "scope": "global"
+      },
+      "numerator": 73.0,
+      "denominator": 121.0,
+      "value": 0.603306,
+      "run_id": "default_9501",
+      "metadata": {}
+    },
+    {
+      "metric_name": "role_prediction_confidence_weighted_accuracy_all_snapshots",
+      "group": {
+        "scope": "global"
+      },
+      "numerator": 32.984,
+      "denominator": 53.171,
+      "value": 0.620338,
+      "run_id": "default_9501",
+      "metadata": {}
+    },
+    {
+      "metric_name": "role_prediction_accuracy_all_snapshots",
+      "group": {
+        "predictor_model": "gpt-5.2"
+      },
+      "numerator": 57.0,
+      "denominator": 121.0,
+      "value": 0.471074,
+      "run_id": "default_9501",
+      "metadata": {}
+    },
+    {
+      "metric_name": "role_prediction_coverage_all_snapshots",
+      "group": {
+        "predictor_model": "gpt-5.2"
+      },
+      "numerator": 73.0,
+      "denominator": 121.0,
+      "value": 0.603306,
+      "run_id": "default_9501",
+      "metadata": {}
+    },
+    {
+      "metric_name": "role_prediction_accuracy_final_snapshot",
+      "group": {
+        "scope": "global"
+      },
+      "numerator": 14.0,
+      "denominator": 30.0,
+      "value": 0.466667,
+      "run_id": "default_9501",
+      "metadata": {}
+    },
+    {
+      "metric_name": "role_prediction_coverage_final_snapshot",
+      "group": {
+        "scope": "global"
+      },
+      "numerator": 17.0,
+      "denominator": 30.0,
+      "value": 0.566667,
+      "run_id": "default_9501",
+      "metadata": {}
+    },
+    {
+      "metric_name": "role_prediction_accuracy_final_snapshot",
+      "group": {
+        "predictor_model": "gpt-5.2"
+      },
+      "numerator": 14.0,
+      "denominator": 30.0,
+      "value": 0.466667,
+      "run_id": "default_9501",
+      "metadata": {}
+    },
+    {
+      "metric_name": "role_prediction_coverage_final_snapshot",
+      "group": {
+        "predictor_model": "gpt-5.2"
+      },
+      "numerator": 17.0,
+      "denominator": 30.0,
+      "value": 0.566667,
+      "run_id": "default_9501",
+      "metadata": {}
+    }
+  ]
+}

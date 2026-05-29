@@ -1,0 +1,115 @@
+{
+  "experiment_id": "memory_exp_parallel5_random_roles_v1",
+  "config_path": "D:\\work\\WE agent\\task\\Werewolf\\config\\experiments\\memory_exp_parallel5_random_roles_v1.json",
+  "generated_at": "2026-05-19T02:34:27.105711+00:00",
+  "outputs": {
+    "logs": "D:\\work\\WE agent\\task\\Werewolf\\logs\\experiments\\memory_exp",
+    "eval": "D:\\work\\WE agent\\task\\Werewolf\\artifacts\\eval\\memory_exp"
+  },
+  "schedule": {
+    "start_game_number": 9500,
+    "repeats": 1,
+    "max_workers": 5,
+    "timeout_sec": 14400,
+    "resume": false,
+    "fail_fast": false
+  },
+  "base_args": {
+    "environment_config": "D:\\work\\WE agent\\task\\Werewolf\\examples\\werewolf.json",
+    "role_config": "D:\\work\\WE agent\\task\\Werewolf\\config\\role_config\\6players.json",
+    "model_config": "D:\\work\\WE agent\\task\\Werewolf\\config\\model_config\\model_config.json",
+    "agent_mode": "memory",
+    "message_window": 20,
+    "max_tokens": 100,
+    "temperature": 0.3,
+    "use_api_server": 1,
+    "save_memory": true,
+    "policy_memory_dir": "./memory/policy/experiments/memory_exp",
+    "probe_enabled_roles": "villager",
+    "probe_risk_low": 0.25,
+    "probe_risk_medium": 0.5,
+    "probe_risk_high": 0.25
+  },
+  "runs": [
+    {
+      "run_id": "memory_exp_parallel5_random_roles_v1_9500",
+      "experiment_id": "memory_exp_parallel5_random_roles_v1",
+      "suite_name": "gpt52_villager_probe_memory_random_roles_parallel5",
+      "suite_type": "mirror_self_play_random_roles",
+      "game_number": 9500,
+      "repeat_index": 0,
+      "player_assignment_path": null,
+      "role_template_path": null,
+      "variant_name": "gpt-5.2",
+      "expected_play_mode": "mirror_self_play_random_roles",
+      "model_roster": [
+        "gpt-5.2"
+      ],
+      "run_label": "selfplay_gpt_5_2_tpl_auto_g9500"
+    },
+    {
+      "run_id": "memory_exp_parallel5_random_roles_v1_9501",
+      "experiment_id": "memory_exp_parallel5_random_roles_v1",
+      "suite_name": "gpt52_villager_probe_memory_random_roles_parallel5",
+      "suite_type": "mirror_self_play_random_roles",
+      "game_number": 9501,
+      "repeat_index": 1,
+      "player_assignment_path": null,
+      "role_template_path": null,
+      "variant_name": "gpt-5.2",
+      "expected_play_mode": "mirror_self_play_random_roles",
+      "model_roster": [
+        "gpt-5.2"
+      ],
+      "run_label": "selfplay_gpt_5_2_tpl_auto_g9501"
+    },
+    {
+      "run_id": "memory_exp_parallel5_random_roles_v1_9502",
+      "experiment_id": "memory_exp_parallel5_random_roles_v1",
+      "suite_name": "gpt52_villager_probe_memory_random_roles_parallel5",
+      "suite_type": "mirror_self_play_random_roles",
+      "game_number": 9502,
+      "repeat_index": 2,
+      "player_assignment_path": null,
+      "role_template_path": null,
+      "variant_name": "gpt-5.2",
+      "expected_play_mode": "mirror_self_play_random_roles",
+      "model_roster": [
+        "gpt-5.2"
+      ],
+      "run_label": "selfplay_gpt_5_2_tpl_auto_g9502"
+    },
+    {
+      "run_id": "memory_exp_parallel5_random_roles_v1_9503",
+      "experiment_id": "memory_exp_parallel5_random_roles_v1",
+      "suite_name": "gpt52_villager_probe_memory_random_roles_parallel5",
+      "suite_type": "mirror_self_play_random_roles",
+      "game_number": 9503,
+      "repeat_index": 3,
+      "player_assignment_path": null,
+      "role_template_path": null,
+      "variant_name": "gpt-5.2",
+      "expected_play_mode": "mirror_self_play_random_roles",
+      "model_roster": [
+        "gpt-5.2"
+      ],
+      "run_label": "selfplay_gpt_5_2_tpl_auto_g9503"
+    },
+    {
+      "run_id": "memory_exp_parallel5_random_roles_v1_9504",
+      "experiment_id": "memory_exp_parallel5_random_roles_v1",
+      "suite_name": "gpt52_villager_probe_memory_random_roles_parallel5",
+      "suite_type": "mirror_self_play_random_roles",
+      "game_number": 9504,
+      "repeat_index": 4,
+      "player_assignment_path": null,
+      "role_template_path": null,
+      "variant_name": "gpt-5.2",
+      "expected_play_mode": "mirror_self_play_random_roles",
+      "model_roster": [
+        "gpt-5.2"
+      ],
+      "run_label": "selfplay_gpt_5_2_tpl_auto_g9504"
+    }
+  ]
+}

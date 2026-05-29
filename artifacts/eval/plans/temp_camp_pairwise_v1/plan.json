@@ -1,0 +1,145 @@
+{
+  "experiment_id": "temp_camp_pairwise_v1",
+  "config_path": "D:\\work\\WE agent\\task\\Werewolf\\config\\experiments\\__temp_camp_pairwise_runtime.json",
+  "generated_at": "2026-04-07T01:23:39.471342+00:00",
+  "outputs": {
+    "logs": "D:\\work\\WE agent\\task\\Werewolf\\logs\\experiments",
+    "eval": "D:\\work\\WE agent\\task\\Werewolf\\artifacts\\eval",
+    "exps": "D:\\work\\WE agent\\task\\Werewolf\\memory\\exps\\experiments"
+  },
+  "schedule": {
+    "start_game_number": 5600,
+    "repeats": 1,
+    "max_workers": 3,
+    "timeout_sec": 7200,
+    "resume": true,
+    "fail_fast": false
+  },
+  "base_args": {
+    "environment_config": "D:\\work\\WE agent\\task\\Werewolf\\examples\\werewolf.json",
+    "role_config": "D:\\work\\WE agent\\task\\Werewolf\\config\\role_config\\6players.json",
+    "model_config": "D:\\work\\WE agent\\task\\Werewolf\\config\\model_config\\model_config.json",
+    "agent_mode": "baseline",
+    "message_window": 20,
+    "max_tokens": 100,
+    "temperature": 0.3,
+    "use_api_server": 1,
+    "save_exps_incremental": true
+  },
+  "runs": [
+    {
+      "run_id": "temp_camp_pairwise_v1_5600",
+      "experiment_id": "temp_camp_pairwise_v1",
+      "suite_name": "temp_camp_pairwise",
+      "suite_type": "camp_pairwise_cross_play",
+      "game_number": 5600,
+      "repeat_index": 0,
+      "player_assignment_path": "D:\\work\\WE agent\\task\\Werewolf\\artifacts\\eval\\plans\\temp_camp_pairwise_v1\\inputs\\temp_camp_pairwise__camp__claude_sonnet_4_5_evil_vs_gpt_5_2_good__6players_1__r1.json",
+      "role_template_path": "D:\\work\\WE agent\\task\\Werewolf\\config\\role_assignment\\6players_1.json",
+      "variant_name": "claude-sonnet-4.5_evil__vs__gpt-5.2_good",
+      "matchup_id": "claude_sonnet_4_5__vs__gpt_5_2",
+      "camp_assignment": "evil:claude-sonnet-4.5|good:gpt-5.2",
+      "expected_play_mode": "cross_play",
+      "model_roster": [
+        "claude-sonnet-4.5",
+        "gpt-5.2"
+      ],
+      "run_label": "camp_claude_sonnet_4_5_evil_vs_gpt_5_2_good_tpl_6players_1_g5600"
+    },
+    {
+      "run_id": "temp_camp_pairwise_v1_5601",
+      "experiment_id": "temp_camp_pairwise_v1",
+      "suite_name": "temp_camp_pairwise",
+      "suite_type": "camp_pairwise_cross_play",
+      "game_number": 5601,
+      "repeat_index": 0,
+      "player_assignment_path": "D:\\work\\WE agent\\task\\Werewolf\\artifacts\\eval\\plans\\temp_camp_pairwise_v1\\inputs\\temp_camp_pairwise__camp__claude_sonnet_4_5_evil_vs_gpt_5_2_good__6players_2__r1.json",
+      "role_template_path": "D:\\work\\WE agent\\task\\Werewolf\\config\\role_assignment\\6players_2.json",
+      "variant_name": "claude-sonnet-4.5_evil__vs__gpt-5.2_good",
+      "matchup_id": "claude_sonnet_4_5__vs__gpt_5_2",
+      "camp_assignment": "evil:claude-sonnet-4.5|good:gpt-5.2",
+      "expected_play_mode": "cross_play",
+      "model_roster": [
+        "claude-sonnet-4.5",
+        "gpt-5.2"
+      ],
+      "run_label": "camp_claude_sonnet_4_5_evil_vs_gpt_5_2_good_tpl_6players_2_g5601"
+    },
+    {
+      "run_id": "temp_camp_pairwise_v1_5602",
+      "experiment_id": "temp_camp_pairwise_v1",
+      "suite_name": "temp_camp_pairwise",
+      "suite_type": "camp_pairwise_cross_play",
+      "game_number": 5602,
+      "repeat_index": 0,
+      "player_assignment_path": "D:\\work\\WE agent\\task\\Werewolf\\artifacts\\eval\\plans\\temp_camp_pairwise_v1\\inputs\\temp_camp_pairwise__camp__claude_sonnet_4_5_evil_vs_gpt_5_2_good__6players_3__r1.json",
+      "role_template_path": "D:\\work\\WE agent\\task\\Werewolf\\config\\role_assignment\\6players_3.json",
+      "variant_name": "claude-sonnet-4.5_evil__vs__gpt-5.2_good",
+      "matchup_id": "claude_sonnet_4_5__vs__gpt_5_2",
+      "camp_assignment": "evil:claude-sonnet-4.5|good:gpt-5.2",
+      "expected_play_mode": "cross_play",
+      "model_roster": [
+        "claude-sonnet-4.5",
+        "gpt-5.2"
+      ],
+      "run_label": "camp_claude_sonnet_4_5_evil_vs_gpt_5_2_good_tpl_6players_3_g5602"
+    },
+    {
+      "run_id": "temp_camp_pairwise_v1_5603",
+      "experiment_id": "temp_camp_pairwise_v1",
+      "suite_name": "temp_camp_pairwise",
+      "suite_type": "camp_pairwise_cross_play",
+      "game_number": 5603,
+      "repeat_index": 0,
+      "player_assignment_path": "D:\\work\\WE agent\\task\\Werewolf\\artifacts\\eval\\plans\\temp_camp_pairwise_v1\\inputs\\temp_camp_pairwise__camp__gpt_5_2_evil_vs_claude_sonnet_4_5_good__6players_1__r1.json",
+      "role_template_path": "D:\\work\\WE agent\\task\\Werewolf\\config\\role_assignment\\6players_1.json",
+      "variant_name": "gpt-5.2_evil__vs__claude-sonnet-4.5_good",
+      "matchup_id": "claude_sonnet_4_5__vs__gpt_5_2",
+      "camp_assignment": "evil:gpt-5.2|good:claude-sonnet-4.5",
+      "expected_play_mode": "cross_play",
+      "model_roster": [
+        "gpt-5.2",
+        "claude-sonnet-4.5"
+      ],
+      "run_label": "camp_gpt_5_2_evil_vs_claude_sonnet_4_5_good_tpl_6players_1_g5603"
+    },
+    {
+      "run_id": "temp_camp_pairwise_v1_5604",
+      "experiment_id": "temp_camp_pairwise_v1",
+      "suite_name": "temp_camp_pairwise",
+      "suite_type": "camp_pairwise_cross_play",
+      "game_number": 5604,
+      "repeat_index": 0,
+      "player_assignment_path": "D:\\work\\WE agent\\task\\Werewolf\\artifacts\\eval\\plans\\temp_camp_pairwise_v1\\inputs\\temp_camp_pairwise__camp__gpt_5_2_evil_vs_claude_sonnet_4_5_good__6players_2__r1.json",
+      "role_template_path": "D:\\work\\WE agent\\task\\Werewolf\\config\\role_assignment\\6players_2.json",
+      "variant_name": "gpt-5.2_evil__vs__claude-sonnet-4.5_good",
+      "matchup_id": "claude_sonnet_4_5__vs__gpt_5_2",
+      "camp_assignment": "evil:gpt-5.2|good:claude-sonnet-4.5",
+      "expected_play_mode": "cross_play",
+      "model_roster": [
+        "gpt-5.2",
+        "claude-sonnet-4.5"
+      ],
+      "run_label": "camp_gpt_5_2_evil_vs_claude_sonnet_4_5_good_tpl_6players_2_g5604"
+    },
+    {
+      "run_id": "temp_camp_pairwise_v1_5605",
+      "experiment_id": "temp_camp_pairwise_v1",
+      "suite_name": "temp_camp_pairwise",
+      "suite_type": "camp_pairwise_cross_play",
+      "game_number": 5605,
+      "repeat_index": 0,
+      "player_assignment_path": "D:\\work\\WE agent\\task\\Werewolf\\artifacts\\eval\\plans\\temp_camp_pairwise_v1\\inputs\\temp_camp_pairwise__camp__gpt_5_2_evil_vs_claude_sonnet_4_5_good__6players_3__r1.json",
+      "role_template_path": "D:\\work\\WE agent\\task\\Werewolf\\config\\role_assignment\\6players_3.json",
+      "variant_name": "gpt-5.2_evil__vs__claude-sonnet-4.5_good",
+      "matchup_id": "claude_sonnet_4_5__vs__gpt_5_2",
+      "camp_assignment": "evil:gpt-5.2|good:claude-sonnet-4.5",
+      "expected_play_mode": "cross_play",
+      "model_roster": [
+        "gpt-5.2",
+        "claude-sonnet-4.5"
+      ],
+      "run_label": "camp_gpt_5_2_evil_vs_claude_sonnet_4_5_good_tpl_6players_3_g5605"
+    }
+  ]
+}

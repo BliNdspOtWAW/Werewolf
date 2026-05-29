@@ -1,0 +1,12 @@
+{
+  "mode": "camp_models",
+  "role_assignment": "D:\\work\\WE agent\\task\\Werewolf\\config\\role_assignment\\6players_2.json",
+  "camp_model_pools": {
+    "evil": [
+      "deepseek-v3.2"
+    ],
+    "good": [
+      "gpt-5.2"
+    ]
+  }
+}

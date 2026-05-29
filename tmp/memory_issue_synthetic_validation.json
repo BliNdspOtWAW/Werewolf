@@ -1,0 +1,27 @@
+{
+  "count": 2,
+  "duplicate_issue_reproduced": true,
+  "unfinished_finalize_issue_reproduced": true,
+  "rows": [
+    {
+      "memory_id": "policy_synth_a",
+      "agent_name": "Player 5",
+      "observation_count_before": 42,
+      "has_context_after": true,
+      "target_player_true_roles_len": 2,
+      "all_player_true_roles_len": 6
+    },
+    {
+      "memory_id": "policy_synth_b",
+      "agent_name": "Player 5",
+      "observation_count_before": 47,
+      "has_context_after": false,
+      "target_player_true_roles_len": 0,
+      "all_player_true_roles_len": 0
+    }
+  ],
+  "diagnosis": {
+    "extra_items_mean": "same villager can persist multiple daytime samples if they act multiple times with a probe_intent",
+    "unfinished_finalize_mean": "latest pending item remains incomplete if the same agent never acts again before run-end save"
+  }
+}

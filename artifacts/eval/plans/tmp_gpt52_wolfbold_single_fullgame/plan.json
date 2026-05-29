@@ -1,0 +1,54 @@
+{
+  "experiment_id": "tmp_gpt52_wolfbold_single_fullgame",
+  "config_path": "D:\\work\\WE agent\\task\\Werewolf\\logs\\tmp_gpt52_wolfbold_single_fullgame\\config.json",
+  "generated_at": "2026-05-27T16:50:41.778645+00:00",
+  "outputs": {
+    "logs": "D:\\work\\WE agent\\task\\Werewolf\\logs\\experiments",
+    "eval": "D:\\work\\WE agent\\task\\Werewolf\\artifacts\\eval"
+  },
+  "schedule": {
+    "start_game_number": 9601,
+    "repeats": 1,
+    "max_workers": 1,
+    "timeout_sec": 14400,
+    "resume": false,
+    "fail_fast": true
+  },
+  "base_args": {
+    "environment_config": "D:\\work\\WE agent\\task\\Werewolf\\examples\\werewolf.json",
+    "role_config": "D:\\work\\WE agent\\task\\Werewolf\\config\\role_config\\6players.json",
+    "model_config": "D:\\work\\WE agent\\task\\Werewolf\\config\\model_config\\model_config.json",
+    "agent_mode": "baseline",
+    "message_window": 20,
+    "max_tokens": 100,
+    "temperature": 0.3,
+    "use_api_server": 1,
+    "save_memory": true,
+    "use_llm_event_summary": 1,
+    "probe_enabled_roles": ""
+  },
+  "runs": [
+    {
+      "run_id": "tmp_gpt52_wolfbold_single_fullgame_9601",
+      "experiment_id": "tmp_gpt52_wolfbold_single_fullgame",
+      "suite_name": "gpt52_wolfbold_single_fullgame",
+      "suite_type": "cross_play",
+      "game_number": 9601,
+      "repeat_index": 0,
+      "player_assignment_path": "D:\\work\\WE agent\\task\\Werewolf\\artifacts\\eval\\plans\\tmp_gpt52_wolfbold_single_fullgame\\inputs\\gpt52_wolfbold_single_fullgame__cross__formal_6p_focal_villager_gpt52_like__rot0__6players_1__r1.json",
+      "role_template_path": "D:\\work\\WE agent\\task\\Werewolf\\config\\role_assignment\\6players_1.json",
+      "variant_name": "formal_6p_focal_villager_gpt52_like",
+      "rotation_offset": 0,
+      "expected_play_mode": "cross_play",
+      "model_roster": [
+        "gpt-5.2",
+        "gpt-5.2",
+        "gpt-5.2",
+        "gpt-5.2",
+        "gpt-5.2",
+        "gpt-5.2"
+      ],
+      "run_label": "cross_formal_6p_focal_villager_gpt52_like_tpl_6players_1_g9601"
+    }
+  ]
+}

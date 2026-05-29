@@ -1,0 +1,100 @@
+{
+  "experiment_id": "smoke_crossplay_3models_parallel3_v1",
+  "base_args": {
+    "environment_config": "./examples/werewolf.json",
+    "role_config": "./config/role_config/6players.json",
+    "model_config": "./config/model_config/model_config.json",
+    "agent_mode": "baseline",
+    "message_window": 20,
+    "max_tokens": 100,
+    "temperature": 0.3,
+    "use_api_server": 1,
+  },
+  "output_roots": {
+    "logs": "./logs/experiments",
+    "eval": "./artifacts/eval",
+    "exps": "./memory/exps/experiments"
+  },
+  "schedule": {
+    "start_game_number": 5500,
+    "repeats": 1,
+    "max_workers": 3,
+    "timeout_sec": 7200,
+    "resume": true,
+    "fail_fast": false
+  },
+  "suites": [
+    {
+      "name": "crossplay_3models_tpl1",
+      "type": "cross_play",
+      "role_templates": [
+        "./config/role_assignment/6players_1.json"
+      ],
+      "rotation_offsets": [
+        0
+      ],
+      "variants": [
+        {
+          "name": "mix_3_models_core",
+          "models": [
+            "gpt-5.2",
+            "deepseek-v3.2",
+            "claude-sonnet-4.5",
+            "gpt-5.2",
+            "deepseek-v3.2",
+            "claude-sonnet-4.5"
+          ]
+        }
+      ],
+      "repeats": 1
+    },
+    {
+      "name": "crossplay_3models_tpl2",
+      "type": "cross_play",
+      "role_templates": [
+        "./config/role_assignment/6players_2.json"
+      ],
+      "rotation_offsets": [
+        0
+      ],
+      "variants": [
+        {
+          "name": "mix_3_models_core",
+          "models": [
+            "gpt-5.2",
+            "deepseek-v3.2",
+            "claude-sonnet-4.5",
+            "gpt-5.2",
+            "deepseek-v3.2",
+            "claude-sonnet-4.5"
+          ]
+        }
+      ],
+      "repeats": 1
+    },
+    {
+      "name": "crossplay_3models_tpl3",
+      "type": "cross_play",
+      "role_templates": [
+        "./config/role_assignment/6players_3.json"
+      ],
+      "rotation_offsets": [
+        0
+      ],
+      "variants": [
+        {
+          "name": "mix_3_models_core",
+          "models": [
+            "gpt-5.2",
+            "deepseek-v3.2",
+            "claude-sonnet-4.5",
+            "gpt-5.2",
+            "deepseek-v3.2",
+            "claude-sonnet-4.5"
+          ]
+        }
+      ],
+      "repeats": 1
+    }
+  ]
+}

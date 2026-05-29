@@ -1,0 +1,139 @@
+{
+  "experiment_id": "memory_exp_auto_20260519_150250",
+  "run_id": "memory_exp_auto_20260519_150250_5191502",
+  "game_id": 5191502,
+  "agent_mode": "memory",
+  "environment_config_path": "D:\\work\\WE agent\\task\\Werewolf\\examples\\werewolf.json",
+  "role_config_path": "D:\\work\\WE agent\\task\\Werewolf\\config\\role_config\\6players.json",
+  "player_assignment_path": null,
+  "model_config_path": "D:\\work\\WE agent\\task\\Werewolf\\config\\model_config\\model_config.json",
+  "roles_assignment_path": null,
+  "role_template_path": null,
+  "player_assignment_mode": "legacy_flat",
+  "play_mode": "mirror_self_play",
+  "assignment_seed": null,
+  "suite_name": "gpt52_villager_probe_memory_random_roles_parallel5",
+  "suite_type": "mirror_self_play_random_roles",
+  "variant_name": "gpt-5.2",
+  "matchup_id": null,
+  "expected_play_mode": "mirror_self_play_random_roles",
+  "camp_assignment": null,
+  "unique_models": [
+    "unknown"
+  ],
+  "resolved_players": {
+    "Player 1": {
+      "player_name": "Player 1",
+      "seat": 1,
+      "role": "",
+      "side": "none",
+      "model_key": "unknown",
+      "model_preset": null,
+      "resolved_model_name": null,
+      "backend_type": "openai-chat",
+      "backend": {
+        "backend_type": "openai-chat",
+        "temperature": 0.2,
+        "max_tokens": 100
+      },
+      "assignment_entry": {}
+    },
+    "Player 2": {
+      "player_name": "Player 2",
+      "seat": 2,
+      "role": "",
+      "side": "none",
+      "model_key": "unknown",
+      "model_preset": null,
+      "resolved_model_name": null,
+      "backend_type": "openai-chat",
+      "backend": {
+        "backend_type": "openai-chat",
+        "temperature": 0.2,
+        "max_tokens": 100
+      },
+      "assignment_entry": {}
+    },
+    "Player 3": {
+      "player_name": "Player 3",
+      "seat": 3,
+      "role": "",
+      "side": "none",
+      "model_key": "unknown",
+      "model_preset": null,
+      "resolved_model_name": null,
+      "backend_type": "openai-chat",
+      "backend": {
+        "backend_type": "openai-chat",
+        "temperature": 0.2,
+        "max_tokens": 100
+      },
+      "assignment_entry": {}
+    },
+    "Player 4": {
+      "player_name": "Player 4",
+      "seat": 4,
+      "role": "",
+      "side": "none",
+      "model_key": "unknown",
+      "model_preset": null,
+      "resolved_model_name": null,
+      "backend_type": "openai-chat",
+      "backend": {
+        "backend_type": "openai-chat",
+        "temperature": 0.2,
+        "max_tokens": 100
+      },
+      "assignment_entry": {}
+    },
+    "Player 5": {
+      "player_name": "Player 5",
+      "seat": 5,
+      "role": "",
+      "side": "none",
+      "model_key": "unknown",
+      "model_preset": null,
+      "resolved_model_name": null,
+      "backend_type": "openai-chat",
+      "backend": {
+        "backend_type": "openai-chat",
+        "temperature": 0.2,
+        "max_tokens": 100
+      },
+      "assignment_entry": {}
+    },
+    "Player 6": {
+      "player_name": "Player 6",
+      "seat": 6,
+      "role": "",
+      "side": "none",
+      "model_key": "unknown",
+      "model_preset": null,
+      "resolved_model_name": null,
+      "backend_type": "openai-chat",
+      "backend": {
+        "backend_type": "openai-chat",
+        "temperature": 0.2,
+        "max_tokens": 100
+      },
+      "assignment_entry": {}
+    }
+  },
+  "raw_player_assignment": null,
+  "raw_roles_assignment": null,
+  "metadata": {
+    "message_window": 20,
+    "requested_temperature": 0.3,
+    "requested_max_tokens": 100,
+    "use_api_server": 1,
+    "table_model_roster": [
+      "unknown"
+    ],
+    "temperature": 0.2,
+    "max_tokens": 100,
+    "suite_name": "gpt52_villager_probe_memory_random_roles_parallel5",
+    "suite_type": "mirror_self_play_random_roles",
+    "variant_name": "gpt-5.2",
+    "expected_play_mode": "mirror_self_play_random_roles"
+  }
+}

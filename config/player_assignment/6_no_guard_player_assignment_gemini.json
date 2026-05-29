@@ -1,0 +1,26 @@
+{
+  "Player 1": {
+    "role": "werewolf",
+    "model_preset": "gemini-3-pro"
+  },
+  "Player 2": {
+    "role": "villager",
+    "model_preset": "gemini-3-pro"
+  },
+  "Player 3": {
+    "role": "villager",
+    "model_preset": "gemini-3-pro"
+  },
+  "Player 4": {
+    "role": "seer",
+    "model_preset": "gemini-3-pro"
+  },
+  "Player 5": {
+    "role": "witch",
+    "model_preset": "gemini-3-pro"
+  },
+  "Player 6": {
+    "role": "werewolf",
+    "model_preset": "gemini-3-pro"
+  }
+}

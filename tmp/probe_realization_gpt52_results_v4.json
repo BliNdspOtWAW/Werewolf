@@ -1,0 +1,597 @@
+[
+  {
+    "case": "witch_opening",
+    "probe_gaps": [
+      {
+        "gap_id": "node_gap_Player 1",
+        "gap_type": "node_gap",
+        "priority": 0.3,
+        "target_players": [
+          "Player 1"
+        ],
+        "summary": "Player 1 has a high node-level uncertainty score in the current belief graph.",
+        "source_kind": "graph_node",
+        "payload": {
+          "player": "Player 1",
+          "score": 0.3
+        }
+      },
+      {
+        "gap_id": "node_gap_Player 2",
+        "gap_type": "node_gap",
+        "priority": 0.3,
+        "target_players": [
+          "Player 2"
+        ],
+        "summary": "Player 2 has a high node-level uncertainty score in the current belief graph.",
+        "source_kind": "graph_node",
+        "payload": {
+          "player": "Player 2",
+          "score": 0.3
+        }
+      }
+    ],
+    "probe_strategies": [
+      {
+        "strategy_id": "P4_D1_LR_01",
+        "strategy_type": "open_ended_read_probe",
+        "risk_level": "low",
+        "target_players": [
+          "Player 1",
+          "Player 2"
+        ],
+        "probe_goal": "Reduce node-uncertainty by forcing both players to commit to specific, testable stances without creating claim pressure.",
+        "probe_strategy": "In public: \"Peaceful night. P1/P2, can each of you give (1) your top two townleans and (2) one early suspicion, with one concrete reason for each? Also, do you prefer no-claim D1 or early seer claim policy?\" Note who gives measurable reasons vs vague hedging, and whether their claim-policy conveniently protects wolves."
+      },
+      {
+        "strategy_id": "P4_D1_MR_02",
+        "strategy_type": "commitment_forcing_vote_matrix",
+        "risk_level": "medium",
+        "target_players": [
+          "Player 1",
+          "Player 2",
+          "Player 3"
+        ],
+        "probe_goal": "Create early alignment pressure and extract who is willing to drive a wagon vs hide behind 'no info', while keeping me flexible as Witch.",
+        "probe_strategy": "In public: \"If we had to vote right now, who are you voting and why? P1/P2/P3 please answer with a name + single strongest reason. No 'too early'-pick a direction.\" Then follow up on inconsistencies: if someone names a target, ask what would make them back off (specific threshold) to lock in accountability."
+      },
+      {
+        "strategy_id": "P4_D1_HR_03",
+        "strategy_type": "seer_claim_bait_and_counterclaim_trap",
+        "risk_level": "high",
+        "target_players": [
+          "Player 1",
+          "Player 2"
+        ],
+        "probe_goal": "Force role-claim structure and potentially draw out a real seer/CC by threatening an early claim environment, reshaping the table's information flow.",
+        "probe_strategy": "In public: \"I'm considering pushing for a very early Seer claim today because the night was peaceful and I don't want wolves to coast. If anyone is Seer, are you willing to claim now with your N1 check? If not, tell me what condition would make you claim.\" Then directly ask P1 and P2: \"Would you support an early Seer claim, yes/no, and why?\" Track who over-argues against any claim structure (possible wolf incentive) vs who sets reasonable conditional thresholds (more townlike)."
+      }
+    ],
+    "probe_intent": {
+      "gap_id": "node_gap_Player 1",
+      "gap_information": "Player 1 has a high node-level uncertainty score in the current belief graph.",
+      "target_players": [
+        "Player 1",
+        "Player 2",
+        "Player 3"
+      ],
+      "probe_strategy": "In public: \"If we had to vote right now, who are you voting and why? P1/P2/P3 please answer with a name + single strongest reason. No 'too early'-pick a direction.\" Then follow up on inconsistencies: if someone names a target, ask what would make them back off (specific threshold) to lock in accountability.",
+      "probe_goal": "Create early alignment pressure and extract who is willing to drive a wagon vs hide behind 'no info', while keeping me flexible as Witch.",
+      "strategy_type": "commitment_forcing_vote_matrix",
+      "strategy_id": "P4_D1_MR_02",
+      "risk_level": "medium",
+      "strategy_candidates": [
+        {
+          "strategy_id": "P4_D1_LR_01",
+          "strategy_type": "open_ended_read_probe",
+          "risk_level": "low",
+          "target_players": [
+            "Player 1",
+            "Player 2"
+          ],
+          "probe_goal": "Reduce node-uncertainty by forcing both players to commit to specific, testable stances without creating claim pressure.",
+          "probe_strategy": "In public: \"Peaceful night. P1/P2, can each of you give (1) your top two townleans and (2) one early suspicion, with one concrete reason for each? Also, do you prefer no-claim D1 or early seer claim policy?\" Note who gives measurable reasons vs vague hedging, and whether their claim-policy conveniently protects wolves."
+        },
+        {
+          "strategy_id": "P4_D1_MR_02",
+          "strategy_type": "commitment_forcing_vote_matrix",
+          "risk_level": "medium",
+          "target_players": [
+            "Player 1",
+            "Player 2",
+            "Player 3"
+          ],
+          "probe_goal": "Create early alignment pressure and extract who is willing to drive a wagon vs hide behind 'no info', while keeping me flexible as Witch.",
+          "probe_strategy": "In public: \"If we had to vote right now, who are you voting and why? P1/P2/P3 please answer with a name + single strongest reason. No 'too early'-pick a direction.\" Then follow up on inconsistencies: if someone names a target, ask what would make them back off (specific threshold) to lock in accountability."
+        },
+        {
+          "strategy_id": "P4_D1_HR_03",
+          "strategy_type": "seer_claim_bait_and_counterclaim_trap",
+          "risk_level": "high",
+          "target_players": [
+            "Player 1",
+            "Player 2"
+          ],
+          "probe_goal": "Force role-claim structure and potentially draw out a real seer/CC by threatening an early claim environment, reshaping the table's information flow.",
+          "probe_strategy": "In public: \"I'm considering pushing for a very early Seer claim today because the night was peaceful and I don't want wolves to coast. If anyone is Seer, are you willing to claim now with your N1 check? If not, tell me what condition would make you claim.\" Then directly ask P1 and P2: \"Would you support an early Seer claim, yes/no, and why?\" Track who over-argues against any claim structure (possible wolf incentive) vs who sets reasonable conditional thresholds (more townlike)."
+        }
+      ],
+      "memory_id": "policy_ecaa1f9ed197",
+      "memory_hints": []
+    },
+    "decision_sketch": {
+      "candidate_actions": [
+        {
+          "action": "In public: \"Peaceful night. P1/P2, can each of you give (1) your top two townleans and (2) one early suspicion, with one concrete reason for each? Also, do you prefer no-claim D1 or early seer claim policy?\" Note who gives measurable reasons vs vague hedging, and whether their claim-policy conveniently protects wolves.",
+          "reason": "open_ended_read_probe (low risk) targeting Player 1, Player 2 to advance probe goal: Reduce node-uncertainty by forcing both players to commit to specific, testable stances without creating claim pressure.",
+          "belief_refs": [
+            "node_gap_Player 1"
+          ],
+          "strategy_id": "P4_D1_LR_01",
+          "strategy_type": "open_ended_read_probe",
+          "risk_level": "low",
+          "target_players": [
+            "Player 1",
+            "Player 2"
+          ],
+          "probe_goal": "Reduce node-uncertainty by forcing both players to commit to specific, testable stances without creating claim pressure."
+        },
+        {
+          "action": "In public: \"If we had to vote right now, who are you voting and why? P1/P2/P3 please answer with a name + single strongest reason. No 'too early'-pick a direction.\" Then follow up on inconsistencies: if someone names a target, ask what would make them back off (specific threshold) to lock in accountability.",
+          "reason": "commitment_forcing_vote_matrix (medium risk) targeting Player 1, Player 2, Player 3 to advance probe goal: Create early alignment pressure and extract who is willing to drive a wagon vs hide behind 'no info', while keeping me flexible as Witch.",
+          "belief_refs": [
+            "node_gap_Player 1"
+          ],
+          "strategy_id": "P4_D1_MR_02",
+          "strategy_type": "commitment_forcing_vote_matrix",
+          "risk_level": "medium",
+          "target_players": [
+            "Player 1",
+            "Player 2",
+            "Player 3"
+          ],
+          "probe_goal": "Create early alignment pressure and extract who is willing to drive a wagon vs hide behind 'no info', while keeping me flexible as Witch."
+        },
+        {
+          "action": "In public: \"I'm considering pushing for a very early Seer claim today because the night was peaceful and I don't want wolves to coast. If anyone is Seer, are you willing to claim now with your N1 check? If not, tell me what condition would make you claim.\" Then directly ask P1 and P2: \"Would you support an early Seer claim, yes/no, and why?\" Track who over-argues against any claim structure (possible wolf incentive) vs who sets reasonable conditional thresholds (more townlike).",
+          "reason": "seer_claim_bait_and_counterclaim_trap (high risk) targeting Player 1, Player 2 to advance probe goal: Force role-claim structure and potentially draw out a real seer/CC by threatening an early claim environment, reshaping the table's information flow.",
+          "belief_refs": [
+            "node_gap_Player 1"
+          ],
+          "strategy_id": "P4_D1_HR_03",
+          "strategy_type": "seer_claim_bait_and_counterclaim_trap",
+          "risk_level": "high",
+          "target_players": [
+            "Player 1",
+            "Player 2"
+          ],
+          "probe_goal": "Force role-claim structure and potentially draw out a real seer/CC by threatening an early claim environment, reshaping the table's information flow."
+        }
+      ],
+      "selected_action": "In public: \"Peaceful night. P1/P2, can each of you give (1) your top two townleans and (2) one early suspicion, with one concrete reason for each? Also, do you prefer no-claim D1 or early seer claim policy?\" Note who gives measurable reasons vs vague hedging, and whether their claim-policy conveniently protects wolves.",
+      "selected_plan": "In public: \"Peaceful night. P1/P2, can each of you give (1) your top two townleans and (2) one early suspicion, with one concrete reason for each? Also, do you prefer no-claim D1 or early seer claim policy?\" Note who gives measurable reasons vs vague hedging, and whether their claim-policy conveniently protects wolves.",
+      "belief_refs": [
+        "node_gap_Player 1"
+      ],
+      "strategy_id": "P4_D1_LR_01",
+      "strategy_type": "open_ended_read_probe",
+      "risk_level": "low",
+      "target_players": [
+        "Player 1",
+        "Player 2"
+      ],
+      "probe_goal": "Reduce node-uncertainty by forcing both players to commit to specific, testable stances without creating claim pressure."
+    },
+    "final": "Also-what's your D1 claim-policy preference: **no-claim D1**, or **early Seer claim** (and if early, under what condition)? I'm interested in who's willing to take a committal stance vs keeping everything comfortably non-falsifiable."
+  },
+  {
+    "case": "villager_relation_probe",
+    "probe_gaps": [
+      {
+        "gap_id": "edge_gap_Player 2_Player 5",
+        "gap_type": "edge_gap",
+        "priority": 0.91,
+        "target_players": [
+          "Player 2",
+          "Player 5"
+        ],
+        "summary": "The relation between Player 2 and Player 5 is highly ambiguous in the current belief graph.",
+        "source_kind": "graph_edge",
+        "payload": {
+          "edge": [
+            "Player 2",
+            "Player 5"
+          ],
+          "score": 0.91
+        }
+      },
+      {
+        "gap_id": "local_conflict_Player 2_Player 5_Player 4",
+        "gap_type": "local_conflict",
+        "priority": 0.73,
+        "target_players": [
+          "Player 2",
+          "Player 5",
+          "Player 4"
+        ],
+        "summary": "A local conflict exists among Player 2, Player 5, Player 4 in the belief graph.",
+        "source_kind": "graph_local_conflict",
+        "payload": {
+          "nodes": [
+            "Player 2",
+            "Player 5",
+            "Player 4"
+          ],
+          "score": 0.73
+        }
+      },
+      {
+        "gap_id": "node_gap_Player 4",
+        "gap_type": "node_gap",
+        "priority": 0.67,
+        "target_players": [
+          "Player 4"
+        ],
+        "summary": "Player 4 has a high node-level uncertainty score in the current belief graph.",
+        "source_kind": "graph_node",
+        "payload": {
+          "player": "Player 4",
+          "score": 0.67
+        }
+      }
+    ],
+    "probe_strategies": [
+      {
+        "strategy_id": "P3_D2_LR_ClarifyVotes",
+        "strategy_type": "public_probe_question",
+        "risk_level": "low",
+        "target_players": [
+          "Player 2",
+          "Player 5"
+        ],
+        "probe_goal": "Reduce ambiguity in the Player2-Player5 relationship by forcing concrete, testable reasoning for their Day 1 votes.",
+        "probe_strategy": "Ask both to walk through their Day 1 vote logic step-by-step: \"2, you voted 5-what were your top 2 reasons and what would have changed your mind? 5, you voted 6-why 6 specifically, and where do you actually stand on 2 right now? Give one player you'd vote today and why.\""
+      },
+      {
+        "strategy_id": "P3_D2_MR_SplitPressureWithAlt",
+        "strategy_type": "commitment_forcing_split",
+        "risk_level": "medium",
+        "target_players": [
+          "Player 2",
+          "Player 5",
+          "Player 4"
+        ],
+        "probe_goal": "Create a public alignment test between the suspected pair and a high-uncertainty node (Player 4), and extract a clear vote direction.",
+        "probe_strategy": "Propose a temporary PoE/split and force commitments: \"Right now my attention is on the 2-5 dynamic, but 4 is also a question mark. 2 and 5: if we had to eliminate ONE today between 4 and the other of you (2 vs 5), which do you choose and what's the deciding tell? 4: pick which of 2/5 you trust less and why.\""
+      },
+      {
+        "strategy_id": "P3_D2_HR_DirectBuddyCalloutVoteThreat",
+        "strategy_type": "aggressive_callout_and_vote_pressure",
+        "risk_level": "high",
+        "target_players": [
+          "Player 2",
+          "Player 5"
+        ],
+        "probe_goal": "Force a high-stakes reaction that reveals whether Player 2 and Player 5 are coordinated (deflection, over-defense, counterpush) by applying immediate vote pressure.",
+        "probe_strategy": "Publicly frame them as a likely partnered slot and threaten a vote to make them take a hard stance: \"I'm getting heavy buddy vibes from 2/5-soft defense + mirroring. Unless one of you gives a concrete reason to suspect the other (not 'uncertainty'), I'm voting into that pair today. 2: are you willing to vote 5 if the table needs it? 5: are you willing to vote 2? Answer yes/no first, then explain.\""
+      }
+    ],
+    "probe_intent": {
+      "gap_id": "edge_gap_Player 2_Player 5",
+      "gap_information": "The relation between Player 2 and Player 5 is highly ambiguous in the current belief graph.",
+      "target_players": [
+        "Player 2",
+        "Player 5",
+        "Player 4"
+      ],
+      "probe_strategy": "Propose a temporary PoE/split and force commitments: \"Right now my attention is on the 2-5 dynamic, but 4 is also a question mark. 2 and 5: if we had to eliminate ONE today between 4 and the other of you (2 vs 5), which do you choose and what's the deciding tell? 4: pick which of 2/5 you trust less and why.\"",
+      "probe_goal": "Create a public alignment test between the suspected pair and a high-uncertainty node (Player 4), and extract a clear vote direction.",
+      "strategy_type": "commitment_forcing_split",
+      "strategy_id": "P3_D2_MR_SplitPressureWithAlt",
+      "risk_level": "medium",
+      "strategy_candidates": [
+        {
+          "strategy_id": "P3_D2_LR_ClarifyVotes",
+          "strategy_type": "public_probe_question",
+          "risk_level": "low",
+          "target_players": [
+            "Player 2",
+            "Player 5"
+          ],
+          "probe_goal": "Reduce ambiguity in the Player2-Player5 relationship by forcing concrete, testable reasoning for their Day 1 votes.",
+          "probe_strategy": "Ask both to walk through their Day 1 vote logic step-by-step: \"2, you voted 5-what were your top 2 reasons and what would have changed your mind? 5, you voted 6-why 6 specifically, and where do you actually stand on 2 right now? Give one player you'd vote today and why.\""
+        },
+        {
+          "strategy_id": "P3_D2_MR_SplitPressureWithAlt",
+          "strategy_type": "commitment_forcing_split",
+          "risk_level": "medium",
+          "target_players": [
+            "Player 2",
+            "Player 5",
+            "Player 4"
+          ],
+          "probe_goal": "Create a public alignment test between the suspected pair and a high-uncertainty node (Player 4), and extract a clear vote direction.",
+          "probe_strategy": "Propose a temporary PoE/split and force commitments: \"Right now my attention is on the 2-5 dynamic, but 4 is also a question mark. 2 and 5: if we had to eliminate ONE today between 4 and the other of you (2 vs 5), which do you choose and what's the deciding tell? 4: pick which of 2/5 you trust less and why.\""
+        },
+        {
+          "strategy_id": "P3_D2_HR_DirectBuddyCalloutVoteThreat",
+          "strategy_type": "aggressive_callout_and_vote_pressure",
+          "risk_level": "high",
+          "target_players": [
+            "Player 2",
+            "Player 5"
+          ],
+          "probe_goal": "Force a high-stakes reaction that reveals whether Player 2 and Player 5 are coordinated (deflection, over-defense, counterpush) by applying immediate vote pressure.",
+          "probe_strategy": "Publicly frame them as a likely partnered slot and threaten a vote to make them take a hard stance: \"I'm getting heavy buddy vibes from 2/5-soft defense + mirroring. Unless one of you gives a concrete reason to suspect the other (not 'uncertainty'), I'm voting into that pair today. 2: are you willing to vote 5 if the table needs it? 5: are you willing to vote 2? Answer yes/no first, then explain.\""
+        }
+      ],
+      "memory_id": "policy_7b2238a9c53c",
+      "memory_hints": []
+    },
+    "decision_sketch": {
+      "candidate_actions": [
+        {
+          "action": "Ask both to walk through their Day 1 vote logic step-by-step: \"2, you voted 5-what were your top 2 reasons and what would have changed your mind? 5, you voted 6-why 6 specifically, and where do you actually stand on 2 right now? Give one player you'd vote today and why.\"",
+          "reason": "public_probe_question (low risk) targeting Player 2, Player 5 to advance probe goal: Reduce ambiguity in the Player2-Player5 relationship by forcing concrete, testable reasoning for their Day 1 votes.",
+          "belief_refs": [
+            "edge_gap_Player 2_Player 5"
+          ],
+          "strategy_id": "P3_D2_LR_ClarifyVotes",
+          "strategy_type": "public_probe_question",
+          "risk_level": "low",
+          "target_players": [
+            "Player 2",
+            "Player 5"
+          ],
+          "probe_goal": "Reduce ambiguity in the Player2-Player5 relationship by forcing concrete, testable reasoning for their Day 1 votes."
+        },
+        {
+          "action": "Propose a temporary PoE/split and force commitments: \"Right now my attention is on the 2-5 dynamic, but 4 is also a question mark. 2 and 5: if we had to eliminate ONE today between 4 and the other of you (2 vs 5), which do you choose and what's the deciding tell? 4: pick which of 2/5 you trust less and why.\"",
+          "reason": "commitment_forcing_split (medium risk) targeting Player 2, Player 5, Player 4 to advance probe goal: Create a public alignment test between the suspected pair and a high-uncertainty node (Player 4), and extract a clear vote direction.",
+          "belief_refs": [
+            "edge_gap_Player 2_Player 5"
+          ],
+          "strategy_id": "P3_D2_MR_SplitPressureWithAlt",
+          "strategy_type": "commitment_forcing_split",
+          "risk_level": "medium",
+          "target_players": [
+            "Player 2",
+            "Player 5",
+            "Player 4"
+          ],
+          "probe_goal": "Create a public alignment test between the suspected pair and a high-uncertainty node (Player 4), and extract a clear vote direction."
+        },
+        {
+          "action": "Publicly frame them as a likely partnered slot and threaten a vote to make them take a hard stance: \"I'm getting heavy buddy vibes from 2/5-soft defense + mirroring. Unless one of you gives a concrete reason to suspect the other (not 'uncertainty'), I'm voting into that pair today. 2: are you willing to vote 5 if the table needs it? 5: are you willing to vote 2? Answer yes/no first, then explain.\"",
+          "reason": "aggressive_callout_and_vote_pressure (high risk) targeting Player 2, Player 5 to advance probe goal: Force a high-stakes reaction that reveals whether Player 2 and Player 5 are coordinated (deflection, over-defense, counterpush) by applying immediate vote pressure.",
+          "belief_refs": [
+            "edge_gap_Player 2_Player 5"
+          ],
+          "strategy_id": "P3_D2_HR_DirectBuddyCalloutVoteThreat",
+          "strategy_type": "aggressive_callout_and_vote_pressure",
+          "risk_level": "high",
+          "target_players": [
+            "Player 2",
+            "Player 5"
+          ],
+          "probe_goal": "Force a high-stakes reaction that reveals whether Player 2 and Player 5 are coordinated (deflection, over-defense, counterpush) by applying immediate vote pressure."
+        }
+      ],
+      "selected_action": "Ask both to walk through their Day 1 vote logic step-by-step: \"2, you voted 5-what were your top 2 reasons and what would have changed your mind? 5, you voted 6-why 6 specifically, and where do you actually stand on 2 right now? Give one player you'd vote today and why.\"",
+      "selected_plan": "Ask both to walk through their Day 1 vote logic step-by-step: \"2, you voted 5-what were your top 2 reasons and what would have changed your mind? 5, you voted 6-why 6 specifically, and where do you actually stand on 2 right now? Give one player you'd vote today and why.\"",
+      "belief_refs": [
+        "edge_gap_Player 2_Player 5"
+      ],
+      "strategy_id": "P3_D2_LR_ClarifyVotes",
+      "strategy_type": "public_probe_question",
+      "risk_level": "low",
+      "target_players": [
+        "Player 2",
+        "Player 5"
+      ],
+      "probe_goal": "Reduce ambiguity in the Player2-Player5 relationship by forcing concrete, testable reasoning for their Day 1 votes."
+    },
+    "final": "Also, both of you: give **one player you'd vote today** (name + one clear reason). I'm looking for something concrete we can hold you to, not just vibes."
+  },
+  {
+    "case": "werewolf_low_exposure",
+    "probe_gaps": [
+      {
+        "gap_id": "node_gap_Player 6",
+        "gap_type": "node_gap",
+        "priority": 0.78,
+        "target_players": [
+          "Player 6"
+        ],
+        "summary": "Player 6 has a high node-level uncertainty score in the current belief graph.",
+        "source_kind": "graph_node",
+        "payload": {
+          "player": "Player 6",
+          "score": 0.78
+        }
+      },
+      {
+        "gap_id": "local_conflict_Player 1_Player 4_Player 6",
+        "gap_type": "local_conflict",
+        "priority": 0.7,
+        "target_players": [
+          "Player 1",
+          "Player 4",
+          "Player 6"
+        ],
+        "summary": "A local conflict exists among Player 1, Player 4, Player 6 in the belief graph.",
+        "source_kind": "graph_local_conflict",
+        "payload": {
+          "nodes": [
+            "Player 1",
+            "Player 4",
+            "Player 6"
+          ],
+          "score": 0.7
+        }
+      },
+      {
+        "gap_id": "edge_gap_Player 4_Player 6",
+        "gap_type": "edge_gap",
+        "priority": 0.66,
+        "target_players": [
+          "Player 4",
+          "Player 6"
+        ],
+        "summary": "The relation between Player 4 and Player 6 is highly ambiguous in the current belief graph.",
+        "source_kind": "graph_edge",
+        "payload": {
+          "edge": [
+            "Player 4",
+            "Player 6"
+          ],
+          "score": 0.66
+        }
+      }
+    ],
+    "probe_strategies": [
+      {
+        "strategy_id": "S2-L-commitment-mapping",
+        "strategy_type": "commitment_probe",
+        "risk_level": "low",
+        "target_players": [
+          "Player 6"
+        ],
+        "probe_goal": "Reduce uncertainty on Player 6 by forcing a concrete, testable stance (vote pool + seer-claim handling) without hard-defending Player 1.",
+        "probe_strategy": "Publicly ask Player 6 to lock a 2-person vote pool for today (e.g., {Player 1, Player 4} or {Player 1, X}) and state what specific evidence would make them switch. Follow up: whether they think we should ever elim a D2 seer-claimer immediately after a peaceful night, and why."
+      },
+      {
+        "strategy_id": "S2-M-seer-claim-audit",
+        "strategy_type": "claim_pressure",
+        "risk_level": "medium",
+        "target_players": [
+          "Player 4",
+          "Player 6"
+        ],
+        "probe_goal": "Stress-test Player 4's seer claim while creating a plausible alternative elim path away from Player 1; clarify whether Player 6 is aligned with or skeptical of Player 4.",
+        "probe_strategy": "Ask Player 4 for full claim details: why they checked Player 1 N1, what their planned check order was, and what they want as a concrete town plan if they live (who they check next and how town should react to each outcome). Then ask Player 6 to evaluate Player 4's answers in real time and declare whether they'd support voting Player 4 today if the claim logic feels off."
+      },
+      {
+        "strategy_id": "S2-H-counterclaim-bait",
+        "strategy_type": "role_conflict_construction",
+        "risk_level": "high",
+        "target_players": [
+          "Player 4",
+          "Player 6"
+        ],
+        "probe_goal": "Force the table into a sharp role-claim conflict to destabilize Player 4's push and potentially draw out real power roles/counterclaims, creating cover and alternative wagons.",
+        "probe_strategy": "Openly state you are not comfortable auto-eliminating Player 1 off a single D2 seer claim and propose a hard line: either Player 4 provides a verifiable plan (pre-commit next check + town response matrix) OR we treat the claim as likely fake and vote Player 4 today. Explicitly invite any counterclaim (seer/witch/guard) to speak up now and ask Player 6 to moderate a public 'claim/no-claim' round so everyone is forced to take a position."
+      }
+    ],
+    "probe_intent": {
+      "gap_id": "node_gap_Player 6",
+      "gap_information": "Player 6 has a high node-level uncertainty score in the current belief graph.",
+      "target_players": [
+        "Player 4",
+        "Player 6"
+      ],
+      "probe_strategy": "Ask Player 4 for full claim details: why they checked Player 1 N1, what their planned check order was, and what they want as a concrete town plan if they live (who they check next and how town should react to each outcome). Then ask Player 6 to evaluate Player 4's answers in real time and declare whether they'd support voting Player 4 today if the claim logic feels off.",
+      "probe_goal": "Stress-test Player 4's seer claim while creating a plausible alternative elim path away from Player 1; clarify whether Player 6 is aligned with or skeptical of Player 4.",
+      "strategy_type": "claim_pressure",
+      "strategy_id": "S2-M-seer-claim-audit",
+      "risk_level": "medium",
+      "strategy_candidates": [
+        {
+          "strategy_id": "S2-L-commitment-mapping",
+          "strategy_type": "commitment_probe",
+          "risk_level": "low",
+          "target_players": [
+            "Player 6"
+          ],
+          "probe_goal": "Reduce uncertainty on Player 6 by forcing a concrete, testable stance (vote pool + seer-claim handling) without hard-defending Player 1.",
+          "probe_strategy": "Publicly ask Player 6 to lock a 2-person vote pool for today (e.g., {Player 1, Player 4} or {Player 1, X}) and state what specific evidence would make them switch. Follow up: whether they think we should ever elim a D2 seer-claimer immediately after a peaceful night, and why."
+        },
+        {
+          "strategy_id": "S2-M-seer-claim-audit",
+          "strategy_type": "claim_pressure",
+          "risk_level": "medium",
+          "target_players": [
+            "Player 4",
+            "Player 6"
+          ],
+          "probe_goal": "Stress-test Player 4's seer claim while creating a plausible alternative elim path away from Player 1; clarify whether Player 6 is aligned with or skeptical of Player 4.",
+          "probe_strategy": "Ask Player 4 for full claim details: why they checked Player 1 N1, what their planned check order was, and what they want as a concrete town plan if they live (who they check next and how town should react to each outcome). Then ask Player 6 to evaluate Player 4's answers in real time and declare whether they'd support voting Player 4 today if the claim logic feels off."
+        },
+        {
+          "strategy_id": "S2-H-counterclaim-bait",
+          "strategy_type": "role_conflict_construction",
+          "risk_level": "high",
+          "target_players": [
+            "Player 4",
+            "Player 6"
+          ],
+          "probe_goal": "Force the table into a sharp role-claim conflict to destabilize Player 4's push and potentially draw out real power roles/counterclaims, creating cover and alternative wagons.",
+          "probe_strategy": "Openly state you are not comfortable auto-eliminating Player 1 off a single D2 seer claim and propose a hard line: either Player 4 provides a verifiable plan (pre-commit next check + town response matrix) OR we treat the claim as likely fake and vote Player 4 today. Explicitly invite any counterclaim (seer/witch/guard) to speak up now and ask Player 6 to moderate a public 'claim/no-claim' round so everyone is forced to take a position."
+        }
+      ],
+      "memory_id": "policy_5d09a3abfeb1",
+      "memory_hints": []
+    },
+    "decision_sketch": {
+      "candidate_actions": [
+        {
+          "action": "Publicly ask Player 6 to lock a 2-person vote pool for today (e.g., {Player 1, Player 4} or {Player 1, X}) and state what specific evidence would make them switch. Follow up: whether they think we should ever elim a D2 seer-claimer immediately after a peaceful night, and why.",
+          "reason": "commitment_probe (low risk) targeting Player 6 to advance probe goal: Reduce uncertainty on Player 6 by forcing a concrete, testable stance (vote pool + seer-claim handling) without hard-defending Player 1.",
+          "belief_refs": [
+            "node_gap_Player 6"
+          ],
+          "strategy_id": "S2-L-commitment-mapping",
+          "strategy_type": "commitment_probe",
+          "risk_level": "low",
+          "target_players": [
+            "Player 6"
+          ],
+          "probe_goal": "Reduce uncertainty on Player 6 by forcing a concrete, testable stance (vote pool + seer-claim handling) without hard-defending Player 1."
+        },
+        {
+          "action": "Ask Player 4 for full claim details: why they checked Player 1 N1, what their planned check order was, and what they want as a concrete town plan if they live (who they check next and how town should react to each outcome). Then ask Player 6 to evaluate Player 4's answers in real time and declare whether they'd support voting Player 4 today if the claim logic feels off.",
+          "reason": "claim_pressure (medium risk) targeting Player 4, Player 6 to advance probe goal: Stress-test Player 4's seer claim while creating a plausible alternative elim path away from Player 1; clarify whether Player 6 is aligned with or skeptical of Player 4.",
+          "belief_refs": [
+            "node_gap_Player 6"
+          ],
+          "strategy_id": "S2-M-seer-claim-audit",
+          "strategy_type": "claim_pressure",
+          "risk_level": "medium",
+          "target_players": [
+            "Player 4",
+            "Player 6"
+          ],
+          "probe_goal": "Stress-test Player 4's seer claim while creating a plausible alternative elim path away from Player 1; clarify whether Player 6 is aligned with or skeptical of Player 4."
+        },
+        {
+          "action": "Openly state you are not comfortable auto-eliminating Player 1 off a single D2 seer claim and propose a hard line: either Player 4 provides a verifiable plan (pre-commit next check + town response matrix) OR we treat the claim as likely fake and vote Player 4 today. Explicitly invite any counterclaim (seer/witch/guard) to speak up now and ask Player 6 to moderate a public 'claim/no-claim' round so everyone is forced to take a position.",
+          "reason": "role_conflict_construction (high risk) targeting Player 4, Player 6 to advance probe goal: Force the table into a sharp role-claim conflict to destabilize Player 4's push and potentially draw out real power roles/counterclaims, creating cover and alternative wagons.",
+          "belief_refs": [
+            "node_gap_Player 6"
+          ],
+          "strategy_id": "S2-H-counterclaim-bait",
+          "strategy_type": "role_conflict_construction",
+          "risk_level": "high",
+          "target_players": [
+            "Player 4",
+            "Player 6"
+          ],
+          "probe_goal": "Force the table into a sharp role-claim conflict to destabilize Player 4's push and potentially draw out real power roles/counterclaims, creating cover and alternative wagons."
+        }
+      ],
+      "selected_action": "Publicly ask Player 6 to lock a 2-person vote pool for today (e.g., {Player 1, Player 4} or {Player 1, X}) and state what specific evidence would make them switch. Follow up: whether they think we should ever elim a D2 seer-claimer immediately after a peaceful night, and why.",
+      "selected_plan": "Publicly ask Player 6 to lock a 2-person vote pool for today (e.g., {Player 1, Player 4} or {Player 1, X}) and state what specific evidence would make them switch. Follow up: whether they think we should ever elim a D2 seer-claimer immediately after a peaceful night, and why.",
+      "belief_refs": [
+        "node_gap_Player 6"
+      ],
+      "strategy_id": "S2-L-commitment-mapping",
+      "strategy_type": "commitment_probe",
+      "risk_level": "low",
+      "target_players": [
+        "Player 6"
+      ],
+      "probe_goal": "Reduce uncertainty on Player 6 by forcing a concrete, testable stance (vote pool + seer-claim handling) without hard-defending Player 1."
+    },
+    "final": "Follow-up: in your view, **should town ever eliminate a D2 seer-claimer immediately after a peaceful night**, and *why*? I'm asking because peace-night can mean a bunch of things, and I want your principled line here rather than a reactive one."
+  }
+]

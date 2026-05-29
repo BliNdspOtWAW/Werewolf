@@ -1,0 +1,26 @@
+{
+  "Player 1": {
+    "role": "werewolf",
+    "model_preset": "gpt-5.1"
+  },
+  "Player 2": {
+    "role": "villager",
+    "model_preset": "gpt-5.1"
+  },
+  "Player 3": {
+    "role": "villager",
+    "model_preset": "gpt-5.1"
+  },
+  "Player 4": {
+    "role": "seer",
+    "model_preset": "gpt-5.1"
+  },
+  "Player 5": {
+    "role": "witch",
+    "model_preset": "gpt-5.1"
+  },
+  "Player 6": {
+    "role": "werewolf",
+    "model_preset": "gpt-5.1"
+  }
+}

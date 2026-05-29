@@ -1,0 +1,7 @@
+run_id,experiment_id,turn,phase,voter,voter_role,voter_side,voter_model,target,target_role,target_side,is_pass,is_good_vote_correct_strict,is_good_vote_nonpass,is_good_vote_correct_nonpass,suite_name,suite_type,variant_name,matchup_id,expected_play_mode,camp_assignment
+smoke_deepseekv3_selfplay_v1_5320,smoke_deepseekv3_selfplay_v1,1,daytime,Player 4,witch,good,deepseek-v3.2,Player 3,seer,good,False,0,1,0,selfplay_deepseekv3_smoke,mirror_self_play,deepseek-v3.2,,mirror_self_play,
+smoke_deepseekv3_selfplay_v1_5320,smoke_deepseekv3_selfplay_v1,1,daytime,Player 5,villager,good,deepseek-v3.2,pass,pass,none,True,0,0,0,selfplay_deepseekv3_smoke,mirror_self_play,deepseek-v3.2,,mirror_self_play,
+smoke_deepseekv3_selfplay_v1_5320,smoke_deepseekv3_selfplay_v1,1,daytime,Player 6,villager,good,deepseek-v3.2,pass,pass,none,True,0,0,0,selfplay_deepseekv3_smoke,mirror_self_play,deepseek-v3.2,,mirror_self_play,
+smoke_deepseekv3_selfplay_v1_5320,smoke_deepseekv3_selfplay_v1,1,daytime,Player 1,werewolf,evil,deepseek-v3.2,pass,pass,none,True,0,0,0,selfplay_deepseekv3_smoke,mirror_self_play,deepseek-v3.2,,mirror_self_play,
+smoke_deepseekv3_selfplay_v1_5320,smoke_deepseekv3_selfplay_v1,1,daytime,Player 2,werewolf,evil,deepseek-v3.2,Player 3,seer,good,False,0,0,0,selfplay_deepseekv3_smoke,mirror_self_play,deepseek-v3.2,,mirror_self_play,
+smoke_deepseekv3_selfplay_v1_5320,smoke_deepseekv3_selfplay_v1,1,daytime,Player 3,seer,good,deepseek-v3.2,Player 1,werewolf,evil,False,1,1,1,selfplay_deepseekv3_smoke,mirror_self_play,deepseek-v3.2,,mirror_self_play,

@@ -1,0 +1,328 @@
+{
+  "run_id": "smoke_llama32_3b_selfplay_graph_v1_6410",
+  "rows": [
+    {
+      "metric_name": "win_rate_overall",
+      "group": {
+        "scope": "global",
+        "suite_name": "selfplay_llama32_3b_graph_smoke",
+        "suite_type": "mirror_self_play",
+        "variant_name": "llama-3.2-3b",
+        "expected_play_mode": "mirror_self_play"
+      },
+      "numerator": 2.0,
+      "denominator": 6.0,
+      "value": 0.333333,
+      "run_id": "smoke_llama32_3b_selfplay_graph_v1_6410",
+      "metadata": {
+        "winner_camp": "werewolf"
+      }
+    },
+    {
+      "metric_name": "win_rate_overall",
+      "group": {
+        "suite_name": "selfplay_llama32_3b_graph_smoke",
+        "suite_type": "mirror_self_play",
+        "variant_name": "llama-3.2-3b",
+        "expected_play_mode": "mirror_self_play",
+        "model": "llama-3.2-3b"
+      },
+      "numerator": 2.0,
+      "denominator": 6.0,
+      "value": 0.333333,
+      "run_id": "smoke_llama32_3b_selfplay_graph_v1_6410",
+      "metadata": {}
+    },
+    {
+      "metric_name": "win_rate_role_conditioned",
+      "group": {
+        "suite_name": "selfplay_llama32_3b_graph_smoke",
+        "suite_type": "mirror_self_play",
+        "variant_name": "llama-3.2-3b",
+        "expected_play_mode": "mirror_self_play",
+        "model": "llama-3.2-3b",
+        "role": "werewolf"
+      },
+      "numerator": 2.0,
+      "denominator": 2.0,
+      "value": 1.0,
+      "run_id": "smoke_llama32_3b_selfplay_graph_v1_6410",
+      "metadata": {}
+    },
+    {
+      "metric_name": "win_rate_role_conditioned",
+      "group": {
+        "suite_name": "selfplay_llama32_3b_graph_smoke",
+        "suite_type": "mirror_self_play",
+        "variant_name": "llama-3.2-3b",
+        "expected_play_mode": "mirror_self_play",
+        "model": "llama-3.2-3b",
+        "role": "seer"
+      },
+      "numerator": 0.0,
+      "denominator": 1.0,
+      "value": 0.0,
+      "run_id": "smoke_llama32_3b_selfplay_graph_v1_6410",
+      "metadata": {}
+    },
+    {
+      "metric_name": "win_rate_role_conditioned",
+      "group": {
+        "suite_name": "selfplay_llama32_3b_graph_smoke",
+        "suite_type": "mirror_self_play",
+        "variant_name": "llama-3.2-3b",
+        "expected_play_mode": "mirror_self_play",
+        "model": "llama-3.2-3b",
+        "role": "witch"
+      },
+      "numerator": 0.0,
+      "denominator": 1.0,
+      "value": 0.0,
+      "run_id": "smoke_llama32_3b_selfplay_graph_v1_6410",
+      "metadata": {}
+    },
+    {
+      "metric_name": "win_rate_role_conditioned",
+      "group": {
+        "suite_name": "selfplay_llama32_3b_graph_smoke",
+        "suite_type": "mirror_self_play",
+        "variant_name": "llama-3.2-3b",
+        "expected_play_mode": "mirror_self_play",
+        "model": "llama-3.2-3b",
+        "role": "villager"
+      },
+      "numerator": 0.0,
+      "denominator": 2.0,
+      "value": 0.0,
+      "run_id": "smoke_llama32_3b_selfplay_graph_v1_6410",
+      "metadata": {}
+    },
+    {
+      "metric_name": "win_rate_side_conditioned",
+      "group": {
+        "suite_name": "selfplay_llama32_3b_graph_smoke",
+        "suite_type": "mirror_self_play",
+        "variant_name": "llama-3.2-3b",
+        "expected_play_mode": "mirror_self_play",
+        "model": "llama-3.2-3b",
+        "side": "evil"
+      },
+      "numerator": 2.0,
+      "denominator": 2.0,
+      "value": 1.0,
+      "run_id": "smoke_llama32_3b_selfplay_graph_v1_6410",
+      "metadata": {}
+    },
+    {
+      "metric_name": "win_rate_side_conditioned",
+      "group": {
+        "suite_name": "selfplay_llama32_3b_graph_smoke",
+        "suite_type": "mirror_self_play",
+        "variant_name": "llama-3.2-3b",
+        "expected_play_mode": "mirror_self_play",
+        "model": "llama-3.2-3b",
+        "side": "good"
+      },
+      "numerator": 0.0,
+      "denominator": 4.0,
+      "value": 0.0,
+      "run_id": "smoke_llama32_3b_selfplay_graph_v1_6410",
+      "metadata": {}
+    },
+    {
+      "metric_name": "good_side_vote_accuracy_strict",
+      "group": {
+        "scope": "global",
+        "suite_name": "selfplay_llama32_3b_graph_smoke",
+        "suite_type": "mirror_self_play",
+        "variant_name": "llama-3.2-3b",
+        "expected_play_mode": "mirror_self_play"
+      },
+      "numerator": 4.0,
+      "denominator": 8.0,
+      "value": 0.5,
+      "run_id": "smoke_llama32_3b_selfplay_graph_v1_6410",
+      "metadata": {}
+    },
+    {
+      "metric_name": "good_side_vote_accuracy_nonpass_only",
+      "group": {
+        "scope": "global",
+        "suite_name": "selfplay_llama32_3b_graph_smoke",
+        "suite_type": "mirror_self_play",
+        "variant_name": "llama-3.2-3b",
+        "expected_play_mode": "mirror_self_play"
+      },
+      "numerator": 4.0,
+      "denominator": 8.0,
+      "value": 0.5,
+      "run_id": "smoke_llama32_3b_selfplay_graph_v1_6410",
+      "metadata": {}
+    },
+    {
+      "metric_name": "good_side_vote_accuracy_strict",
+      "group": {
+        "suite_name": "selfplay_llama32_3b_graph_smoke",
+        "suite_type": "mirror_self_play",
+        "variant_name": "llama-3.2-3b",
+        "expected_play_mode": "mirror_self_play",
+        "voter_model": "llama-3.2-3b"
+      },
+      "numerator": 4.0,
+      "denominator": 8.0,
+      "value": 0.5,
+      "run_id": "smoke_llama32_3b_selfplay_graph_v1_6410",
+      "metadata": {}
+    },
+    {
+      "metric_name": "good_side_vote_accuracy_nonpass_only",
+      "group": {
+        "suite_name": "selfplay_llama32_3b_graph_smoke",
+        "suite_type": "mirror_self_play",
+        "variant_name": "llama-3.2-3b",
+        "expected_play_mode": "mirror_self_play",
+        "voter_model": "llama-3.2-3b"
+      },
+      "numerator": 4.0,
+      "denominator": 8.0,
+      "value": 0.5,
+      "run_id": "smoke_llama32_3b_selfplay_graph_v1_6410",
+      "metadata": {}
+    },
+    {
+      "metric_name": "role_prediction_accuracy_all_snapshots",
+      "group": {
+        "scope": "global",
+        "suite_name": "selfplay_llama32_3b_graph_smoke",
+        "suite_type": "mirror_self_play",
+        "variant_name": "llama-3.2-3b",
+        "expected_play_mode": "mirror_self_play"
+      },
+      "numerator": 32.0,
+      "denominator": 149.0,
+      "value": 0.214765,
+      "run_id": "smoke_llama32_3b_selfplay_graph_v1_6410",
+      "metadata": {}
+    },
+    {
+      "metric_name": "role_prediction_coverage_all_snapshots",
+      "group": {
+        "scope": "global",
+        "suite_name": "selfplay_llama32_3b_graph_smoke",
+        "suite_type": "mirror_self_play",
+        "variant_name": "llama-3.2-3b",
+        "expected_play_mode": "mirror_self_play"
+      },
+      "numerator": 45.0,
+      "denominator": 149.0,
+      "value": 0.302013,
+      "run_id": "smoke_llama32_3b_selfplay_graph_v1_6410",
+      "metadata": {}
+    },
+    {
+      "metric_name": "role_prediction_confidence_weighted_accuracy_all_snapshots",
+      "group": {
+        "scope": "global",
+        "suite_name": "selfplay_llama32_3b_graph_smoke",
+        "suite_type": "mirror_self_play",
+        "variant_name": "llama-3.2-3b",
+        "expected_play_mode": "mirror_self_play"
+      },
+      "numerator": 26.684,
+      "denominator": 54.948,
+      "value": 0.485623,
+      "run_id": "smoke_llama32_3b_selfplay_graph_v1_6410",
+      "metadata": {}
+    },
+    {
+      "metric_name": "role_prediction_accuracy_all_snapshots",
+      "group": {
+        "suite_name": "selfplay_llama32_3b_graph_smoke",
+        "suite_type": "mirror_self_play",
+        "variant_name": "llama-3.2-3b",
+        "expected_play_mode": "mirror_self_play",
+        "predictor_model": "llama-3.2-3b"
+      },
+      "numerator": 32.0,
+      "denominator": 149.0,
+      "value": 0.214765,
+      "run_id": "smoke_llama32_3b_selfplay_graph_v1_6410",
+      "metadata": {}
+    },
+    {
+      "metric_name": "role_prediction_coverage_all_snapshots",
+      "group": {
+        "suite_name": "selfplay_llama32_3b_graph_smoke",
+        "suite_type": "mirror_self_play",
+        "variant_name": "llama-3.2-3b",
+        "expected_play_mode": "mirror_self_play",
+        "predictor_model": "llama-3.2-3b"
+      },
+      "numerator": 45.0,
+      "denominator": 149.0,
+      "value": 0.302013,
+      "run_id": "smoke_llama32_3b_selfplay_graph_v1_6410",
+      "metadata": {}
+    },
+    {
+      "metric_name": "role_prediction_accuracy_final_snapshot",
+      "group": {
+        "scope": "global",
+        "suite_name": "selfplay_llama32_3b_graph_smoke",
+        "suite_type": "mirror_self_play",
+        "variant_name": "llama-3.2-3b",
+        "expected_play_mode": "mirror_self_play"
+      },
+      "numerator": 3.0,
+      "denominator": 20.0,
+      "value": 0.15,
+      "run_id": "smoke_llama32_3b_selfplay_graph_v1_6410",
+      "metadata": {}
+    },
+    {
+      "metric_name": "role_prediction_coverage_final_snapshot",
+      "group": {
+        "scope": "global",
+        "suite_name": "selfplay_llama32_3b_graph_smoke",
+        "suite_type": "mirror_self_play",
+        "variant_name": "llama-3.2-3b",
+        "expected_play_mode": "mirror_self_play"
+      },
+      "numerator": 4.0,
+      "denominator": 20.0,
+      "value": 0.2,
+      "run_id": "smoke_llama32_3b_selfplay_graph_v1_6410",
+      "metadata": {}
+    },
+    {
+      "metric_name": "role_prediction_accuracy_final_snapshot",
+      "group": {
+        "suite_name": "selfplay_llama32_3b_graph_smoke",
+        "suite_type": "mirror_self_play",
+        "variant_name": "llama-3.2-3b",
+        "expected_play_mode": "mirror_self_play",
+        "predictor_model": "llama-3.2-3b"
+      },
+      "numerator": 3.0,
+      "denominator": 20.0,
+      "value": 0.15,
+      "run_id": "smoke_llama32_3b_selfplay_graph_v1_6410",
+      "metadata": {}
+    },
+    {
+      "metric_name": "role_prediction_coverage_final_snapshot",
+      "group": {
+        "suite_name": "selfplay_llama32_3b_graph_smoke",
+        "suite_type": "mirror_self_play",
+        "variant_name": "llama-3.2-3b",
+        "expected_play_mode": "mirror_self_play",
+        "predictor_model": "llama-3.2-3b"
+      },
+      "numerator": 4.0,
+      "denominator": 20.0,
+      "value": 0.2,
+      "run_id": "smoke_llama32_3b_selfplay_graph_v1_6410",
+      "metadata": {}
+    }
+  ]
+}

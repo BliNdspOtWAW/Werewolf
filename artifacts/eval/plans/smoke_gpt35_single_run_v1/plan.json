@@ -1,0 +1,47 @@
+{
+  "experiment_id": "smoke_gpt35_single_run_v1",
+  "config_path": "D:\\work\\WE agent\\task\\Werewolf\\config\\experiments\\smoke_6p_three_regimes_v1.json",
+  "generated_at": "2026-04-20T16:21:31.265666+00:00",
+  "outputs": {
+    "logs": "D:\\work\\WE agent\\task\\Werewolf\\logs\\experiments",
+    "eval": "D:\\work\\WE agent\\task\\Werewolf\\artifacts\\eval",
+    "exps": "D:\\work\\WE agent\\task\\Werewolf\\memory\\exps\\experiments"
+  },
+  "schedule": {
+    "start_game_number": 5100,
+    "repeats": 1,
+    "max_workers": 1,
+    "timeout_sec": 7200,
+    "resume": true,
+    "fail_fast": false
+  },
+  "base_args": {
+    "environment_config": "D:\\work\\WE agent\\task\\Werewolf\\examples\\werewolf.json",
+    "role_config": "D:\\work\\WE agent\\task\\Werewolf\\config\\role_config\\6players.json",
+    "model_config": "D:\\work\\WE agent\\task\\Werewolf\\config\\model_config\\model_config.json",
+    "agent_mode": "baseline",
+    "message_window": 20,
+    "max_tokens": 100,
+    "temperature": 0.3,
+    "use_api_server": 1,
+    "save_exps_incremental": true
+  },
+  "runs": [
+    {
+      "run_id": "smoke_gpt35_single_run_v1_5100",
+      "experiment_id": "smoke_gpt35_single_run_v1",
+      "suite_name": "selfplay_smoke",
+      "suite_type": "mirror_self_play",
+      "game_number": 5100,
+      "repeat_index": 0,
+      "player_assignment_path": "D:\\work\\WE agent\\task\\Werewolf\\artifacts\\eval\\plans\\smoke_gpt35_single_run_v1\\inputs\\selfplay_smoke__mirror__gpt_3_5__6players_1__r1.json",
+      "role_template_path": "D:\\work\\WE agent\\task\\Werewolf\\config\\role_assignment\\6players_1.json",
+      "variant_name": "gpt-3.5",
+      "expected_play_mode": "mirror_self_play",
+      "model_roster": [
+        "gpt-3.5"
+      ],
+      "run_label": "selfplay_gpt_3_5_tpl_6players_1_g5100"
+    }
+  ]
+}

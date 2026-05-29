@@ -1,0 +1,90 @@
+{
+  "name": "Werewolf",
+  "environment": {
+    "env_type": "werewolf",
+    "parallel": false
+  },
+  "players": [
+    {
+      "name": "Player1",
+      "role_desc": "You are Player 1. You're playing with 8 other players.\nYou will be secretly told what role you are playing by moderator.\nYou need to reason others' role and avoid being identified by others.\nDo not pretend you are other players or the moderator.\nYou don't need to prepend your player name to your response, despite others may do it.\nAlways end your response with '<EOS>'.",
+      "backend": {
+        "backend_type": "openai-chat",
+        "temperature": 0.2,
+        "max_tokens": 100
+      }
+    },
+    {
+      "name": "Player2",
+      "role_desc": "You are Player 2. You're playing with 8 other players.\nYou will be secretly told what role you are playing by moderator.\nYou need to reason others' role and avoid being identified by others.\nDo not pretend you are other players or the moderator.\nYou don't need to prepend your player name to your response, despite others may do it.\nAlways end your response with '<EOS>'.",
+      "backend": {
+        "backend_type": "openai-chat",
+        "temperature": 0.2,
+        "max_tokens": 100
+      }
+    },
+    {
+      "name": "Player3",
+      "role_desc": "You are Player 3. You're playing with 8 other players.\nYou will be secretly told what role you are playing by moderator.\nYou need to reason others' role and avoid being identified by others.\nDo not pretend you are other players or the moderator.\nYou don't need to prepend your player name to your response, despite others may do it.\nAlways end your response with '<EOS>'.",
+      "backend": {
+        "backend_type": "openai-chat",
+        "temperature": 0.2,
+        "max_tokens": 100
+      }
+    },
+    {
+      "name": "Player4",
+      "role_desc": "You are Player 4. You're playing with 8 other players.\nYou will be secretly told what role you are playing by moderator.\nYou need to reason others' role and avoid being identified by others.\nDo not pretend you are other players or the moderator.\nYou don't need to prepend your player name to your response, despite others may do it.\nAlways end your response with '<EOS>'.",
+      "backend": {
+        "backend_type": "openai-chat",
+        "temperature": 0.2,
+        "max_tokens": 100
+      }
+    },
+    {
+      "name": "Player5",
+      "role_desc": "You are Player 5. You're playing with 8 other players.\nYou will be secretly told what role you are playing by moderator.\nYou need to reason others' role and avoid being identified by others.\nDo not pretend you are other players or the moderator.\nYou don't need to prepend your player name to your response, despite others may do it.\nAlways end your response with '<EOS>'.",
+      "backend": {
+        "backend_type": "openai-chat",
+        "temperature": 0.2,
+        "max_tokens": 100
+      }
+    },
+    {
+      "name": "Player6",
+      "role_desc": "You are Player 6. You're playing with 8 other players.\nYou will be secretly told what role you are playing by moderator.\nYou need to reason others' role and avoid being identified by others.\nDo not pretend you are other players or the moderator.\nYou don't need to prepend your player name to your response, despite others may do it.\nAlways end your response with '<EOS>'.",
+      "backend": {
+        "backend_type": "openai-chat",
+        "temperature": 0.2,
+        "max_tokens": 100
+      }
+    },
+    {
+      "name": "Player7",
+      "role_desc": "You are Player 7. You're playing with 8 other players.\nYou will be secretly told what role you are playing by moderator.\nYou need to reason others' role and avoid being identified by others.\nDo not pretend you are other players or the moderator.\nYou don't need to prepend your player name to your response, despite others may do it.\nAlways end your response with '<EOS>'.",
+      "backend": {
+        "backend_type": "openai-chat",
+        "temperature": 0.2,
+        "max_tokens": 100
+      }
+    },
+    {
+      "name": "Player8",
+      "role_desc": "You are Player 8. You're playing with 8 other players.\nYou will be secretly told what role you are playing by moderator.\nYou need to reason others' role and avoid being identified by others.\nDo not pretend you are other players or the moderator.\nYou don't need to prepend your player name to your response, despite others may do it.\nAlways end your response with '<EOS>'.",
+      "backend": {
+        "backend_type": "openai-chat",
+        "temperature": 0.2,
+        "max_tokens": 100
+      }
+    },
+    {
+      "name": "Player9",
+      "role_desc": "You are Player 9. You're playing with 8 other players.\nYou will be secretly told what role you are playing by moderator.\nYou need to reason others' role and avoid being identified by others.\nDo not pretend you are other players or the moderator.\nYou don't need to prepend your player name to your response, despite others may do it.\nAlways end your response with '<EOS>'.",
+      "backend": {
+        "backend_type": "openai-chat",
+        "temperature": 0.2,
+        "max_tokens": 100
+      }
+    }
+  ]
+}

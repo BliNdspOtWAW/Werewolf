@@ -1,0 +1,13 @@
+{
+  "mode": "random_models",
+  "role_assignment": "../role_assignment/6players_1.json",
+  "model_pool": [
+    "gpt-5.1",
+    "gpt-5.2",
+    "gemini-3-pro",
+    "claude-sonnet-4.5",
+    "deepseek-v3.2",
+    "deepseek-r1"
+  ],
+  "seed": 7
+}

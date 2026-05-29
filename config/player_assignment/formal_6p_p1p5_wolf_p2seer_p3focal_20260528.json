@@ -1,0 +1,35 @@
+{
+  "mode": "manual",
+  "players": {
+    "Player 1": {
+      "role": "werewolf",
+      "model_preset": "gpt-5.2",
+      "agent_mode": "normal"
+    },
+    "Player 2": {
+      "role": "seer",
+      "model_preset": "gpt-5.2",
+      "agent_mode": "normal"
+    },
+    "Player 3": {
+      "role": "villager",
+      "model_preset": "gpt-5.2",
+      "agent_mode": "focal"
+    },
+    "Player 4": {
+      "role": "witch",
+      "model_preset": "gpt-5.2",
+      "agent_mode": "normal"
+    },
+    "Player 5": {
+      "role": "werewolf",
+      "model_preset": "gpt-5.2",
+      "agent_mode": "normal"
+    },
+    "Player 6": {
+      "role": "villager",
+      "model_preset": "gpt-5.2",
+      "agent_mode": "normal"
+    }
+  }
+}

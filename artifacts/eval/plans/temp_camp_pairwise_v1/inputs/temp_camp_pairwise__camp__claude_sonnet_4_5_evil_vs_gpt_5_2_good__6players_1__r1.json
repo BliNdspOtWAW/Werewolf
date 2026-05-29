@@ -1,0 +1,12 @@
+{
+  "mode": "camp_models",
+  "role_assignment": "D:\\work\\WE agent\\task\\Werewolf\\config\\role_assignment\\6players_1.json",
+  "camp_model_pools": {
+    "evil": [
+      "claude-sonnet-4.5"
+    ],
+    "good": [
+      "gpt-5.2"
+    ]
+  }
+}

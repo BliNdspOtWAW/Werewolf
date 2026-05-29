@@ -1,0 +1,8 @@
+{
+  "mode": "random_models",
+  "role_assignment": "../role_assignment/6players_1.json",
+  "model_pool": [
+    "gpt-3.5"
+  ],
+  "seed": 7
+}

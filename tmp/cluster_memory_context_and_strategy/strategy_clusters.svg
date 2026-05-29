@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="760" viewBox="0 0 1100 760">
+<rect width="100%" height="100%" fill="white"/>
+<text x="550.0" y="32" text-anchor="middle" font-size="24" font-family="Arial">Strategy Clusters</text>
+<line x1="80" y1="680" x2="840" y2="680" stroke="#333" stroke-width="1.5"/>
+<line x1="80" y1="60" x2="80" y2="680" stroke="#333" stroke-width="1.5"/>
+<circle cx="340.64" cy="91.52" r="6" fill="#B279A2" fill-opacity="0.85"/>
+<text x="348.64" y="83.52" font-size="11" font-family="Arial" fill="#222">interaction_pressure</text>
+<circle cx="377.82" cy="96.79" r="6" fill="#B279A2" fill-opacity="0.85"/>
+<text x="385.82" y="88.79" font-size="11" font-family="Arial" fill="#222">pair_pressure_split</text>
+<circle cx="818.37" cy="666.69" r="6" fill="#4C78A8" fill-opacity="0.85"/>
+<text x="826.37" y="658.69" font-size="11" font-family="Arial" fill="#222">role_claim_bait</text>
+<circle cx="657.86" cy="493.89" r="6" fill="#4C78A8" fill-opacity="0.85"/>
+<text x="665.86" y="485.89" font-size="11" font-family="Arial" fill="#222">commitment-forcing</text>
+<circle cx="444.10" cy="101.43" r="6" fill="#F58518" fill-opacity="0.85"/>
+<text x="452.10" y="93.43" font-size="11" font-family="Arial" fill="#222">commitment_forcing_pairw...</text>
+<circle cx="528.06" cy="60.00" r="6" fill="#F58518" fill-opacity="0.85"/>
+<text x="536.06" y="52.00" font-size="11" font-family="Arial" fill="#222">commitment_forcing_vote_...</text>
+<circle cx="500.24" cy="137.61" r="6" fill="#F58518" fill-opacity="0.85"/>
+<text x="508.24" y="129.61" font-size="11" font-family="Arial" fill="#222">commitment_probe</text>
+<circle cx="479.93" cy="433.46" r="6" fill="#4C78A8" fill-opacity="0.85"/>
+<text x="487.93" y="425.46" font-size="11" font-family="Arial" fill="#222">claim_pressure</text>
+<circle cx="82.82" cy="539.65" r="6" fill="#E45756" fill-opacity="0.85"/>
+<text x="90.82" y="531.65" font-size="11" font-family="Arial" fill="#222">relationship_or_claim_pr...</text>
+<circle cx="87.55" cy="535.16" r="6" fill="#E45756" fill-opacity="0.85"/>
+<text x="95.55" y="527.16" font-size="11" font-family="Arial" fill="#222">relationship_or_claim_pr...</text>
+<circle cx="450.08" cy="679.90" r="6" fill="#E45756" fill-opacity="0.85"/>
+<text x="458.08" y="671.90" font-size="11" font-family="Arial" fill="#222">role_conflict_or_fake_cl...</text>
+<circle cx="589.35" cy="105.38" r="6" fill="#54A24B" fill-opacity="0.85"/>
+<text x="597.35" y="97.38" font-size="11" font-family="Arial" fill="#222">timeline_reconstruction</text>
+<circle cx="104.66" cy="541.99" r="6" fill="#E45756" fill-opacity="0.85"/>
+<text x="112.66" y="533.99" font-size="11" font-family="Arial" fill="#222">relationship_or_claim_pr...</text>
+<circle cx="586.56" cy="132.14" r="6" fill="#72B7B2" fill-opacity="0.85"/>
+<text x="594.56" y="124.14" font-size="11" font-family="Arial" fill="#222">open_questioning</text>
+<circle cx="835.02" cy="602.48" r="6" fill="#4C78A8" fill-opacity="0.85"/>
+<text x="843.02" y="594.48" font-size="11" font-family="Arial" fill="#222">role_claim_bait</text>
+<circle cx="840.00" cy="511.16" r="6" fill="#4C78A8" fill-opacity="0.85"/>
+<text x="848.00" y="503.16" font-size="11" font-family="Arial" fill="#222">role_signal_bait</text>
+<circle cx="666.35" cy="648.59" r="6" fill="#4C78A8" fill-opacity="0.85"/>
+<text x="674.35" y="640.59" font-size="11" font-family="Arial" fill="#222">role_conflict_bait</text>
+<circle cx="648.06" cy="112.92" r="6" fill="#F58518" fill-opacity="0.85"/>
+<text x="656.06" y="104.92" font-size="11" font-family="Arial" fill="#222">commitment_pressure</text>
+<circle cx="767.05" cy="561.45" r="6" fill="#4C78A8" fill-opacity="0.85"/>
+<text x="775.05" y="553.45" font-size="11" font-family="Arial" fill="#222">bold_fake_claim</text>
+<circle cx="80.00" cy="536.82" r="6" fill="#E45756" fill-opacity="0.85"/>
+<text x="88.00" y="528.82" font-size="11" font-family="Arial" fill="#222">relationship_or_claim_pr...</text>
+<circle cx="810.78" cy="618.93" r="6" fill="#4C78A8" fill-opacity="0.85"/>
+<text x="818.78" y="610.93" font-size="11" font-family="Arial" fill="#222">counterclaim_bait</text>
+<circle cx="442.19" cy="680.00" r="6" fill="#E45756" fill-opacity="0.85"/>
+<text x="450.19" y="672.00" font-size="11" font-family="Arial" fill="#222">role_conflict_or_fake_cl...</text>
+<circle cx="562.37" cy="481.99" r="6" fill="#EECA3B" fill-opacity="0.85"/>
+<text x="570.37" y="473.99" font-size="11" font-family="Arial" fill="#222">claim_consistency_probe</text>
+<circle cx="83.57" cy="540.62" r="6" fill="#E45756" fill-opacity="0.85"/>
+<text x="91.57" y="532.62" font-size="11" font-family="Arial" fill="#222">relationship_or_claim_pr...</text>
+<circle cx="86.26" cy="541.79" r="6" fill="#E45756" fill-opacity="0.85"/>
+<text x="94.26" y="533.79" font-size="11" font-family="Arial" fill="#222">relationship_or_claim_pr...</text>
+<text x="860" y="70" font-size="16" font-family="Arial">Legend</text>
+<rect x="860" y="88" width="14" height="14" fill="#4C78A8"/>
+<text x="882" y="100" font-size="13" font-family="Arial">strategy_cluster=0</text>
+<rect x="860" y="112" width="14" height="14" fill="#F58518"/>
+<text x="882" y="124" font-size="13" font-family="Arial">strategy_cluster=1</text>
+<rect x="860" y="136" width="14" height="14" fill="#E45756"/>
+<text x="882" y="148" font-size="13" font-family="Arial">strategy_cluster=2</text>
+<rect x="860" y="160" width="14" height="14" fill="#72B7B2"/>
+<text x="882" y="172" font-size="13" font-family="Arial">strategy_cluster=3</text>
+<rect x="860" y="184" width="14" height="14" fill="#54A24B"/>
+<text x="882" y="196" font-size="13" font-family="Arial">strategy_cluster=4</text>
+<rect x="860" y="208" width="14" height="14" fill="#EECA3B"/>
+<text x="882" y="220" font-size="13" font-family="Arial">strategy_cluster=5</text>
+<rect x="860" y="232" width="14" height="14" fill="#B279A2"/>
+<text x="882" y="244" font-size="13" font-family="Arial">strategy_cluster=6</text>
+</svg>

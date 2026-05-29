@@ -1,0 +1,421 @@
+{
+  "run_id": "temp_camp_pairwise_v1_5600",
+  "rows": [
+    {
+      "metric_name": "win_rate_overall",
+      "group": {
+        "scope": "global",
+        "suite_name": "temp_camp_pairwise",
+        "suite_type": "camp_pairwise_cross_play",
+        "variant_name": "gpt-5.2_evil__vs__claude-sonnet-4.5_good",
+        "matchup_id": "claude_sonnet_4_5__vs__gpt_5_2",
+        "expected_play_mode": "cross_play",
+        "camp_assignment": "evil:gpt-5.2|good:claude-sonnet-4.5"
+      },
+      "numerator": 4.0,
+      "denominator": 6.0,
+      "value": 0.666667,
+      "run_id": "temp_camp_pairwise_v1_5600",
+      "metadata": {
+        "winner_camp": "villager"
+      }
+    },
+    {
+      "metric_name": "win_rate_overall",
+      "group": {
+        "suite_name": "temp_camp_pairwise",
+        "suite_type": "camp_pairwise_cross_play",
+        "variant_name": "gpt-5.2_evil__vs__claude-sonnet-4.5_good",
+        "matchup_id": "claude_sonnet_4_5__vs__gpt_5_2",
+        "expected_play_mode": "cross_play",
+        "camp_assignment": "evil:gpt-5.2|good:claude-sonnet-4.5",
+        "model": "gpt-5.2-2025-12-11"
+      },
+      "numerator": 0.0,
+      "denominator": 2.0,
+      "value": 0.0,
+      "run_id": "temp_camp_pairwise_v1_5600",
+      "metadata": {}
+    },
+    {
+      "metric_name": "win_rate_overall",
+      "group": {
+        "suite_name": "temp_camp_pairwise",
+        "suite_type": "camp_pairwise_cross_play",
+        "variant_name": "gpt-5.2_evil__vs__claude-sonnet-4.5_good",
+        "matchup_id": "claude_sonnet_4_5__vs__gpt_5_2",
+        "expected_play_mode": "cross_play",
+        "camp_assignment": "evil:gpt-5.2|good:claude-sonnet-4.5",
+        "model": "claude-sonnet-4-5-20250929"
+      },
+      "numerator": 4.0,
+      "denominator": 4.0,
+      "value": 1.0,
+      "run_id": "temp_camp_pairwise_v1_5600",
+      "metadata": {}
+    },
+    {
+      "metric_name": "win_rate_role_conditioned",
+      "group": {
+        "suite_name": "temp_camp_pairwise",
+        "suite_type": "camp_pairwise_cross_play",
+        "variant_name": "gpt-5.2_evil__vs__claude-sonnet-4.5_good",
+        "matchup_id": "claude_sonnet_4_5__vs__gpt_5_2",
+        "expected_play_mode": "cross_play",
+        "camp_assignment": "evil:gpt-5.2|good:claude-sonnet-4.5",
+        "model": "gpt-5.2-2025-12-11",
+        "role": "werewolf"
+      },
+      "numerator": 0.0,
+      "denominator": 2.0,
+      "value": 0.0,
+      "run_id": "temp_camp_pairwise_v1_5600",
+      "metadata": {}
+    },
+    {
+      "metric_name": "win_rate_role_conditioned",
+      "group": {
+        "suite_name": "temp_camp_pairwise",
+        "suite_type": "camp_pairwise_cross_play",
+        "variant_name": "gpt-5.2_evil__vs__claude-sonnet-4.5_good",
+        "matchup_id": "claude_sonnet_4_5__vs__gpt_5_2",
+        "expected_play_mode": "cross_play",
+        "camp_assignment": "evil:gpt-5.2|good:claude-sonnet-4.5",
+        "model": "claude-sonnet-4-5-20250929",
+        "role": "seer"
+      },
+      "numerator": 1.0,
+      "denominator": 1.0,
+      "value": 1.0,
+      "run_id": "temp_camp_pairwise_v1_5600",
+      "metadata": {}
+    },
+    {
+      "metric_name": "win_rate_role_conditioned",
+      "group": {
+        "suite_name": "temp_camp_pairwise",
+        "suite_type": "camp_pairwise_cross_play",
+        "variant_name": "gpt-5.2_evil__vs__claude-sonnet-4.5_good",
+        "matchup_id": "claude_sonnet_4_5__vs__gpt_5_2",
+        "expected_play_mode": "cross_play",
+        "camp_assignment": "evil:gpt-5.2|good:claude-sonnet-4.5",
+        "model": "claude-sonnet-4-5-20250929",
+        "role": "witch"
+      },
+      "numerator": 1.0,
+      "denominator": 1.0,
+      "value": 1.0,
+      "run_id": "temp_camp_pairwise_v1_5600",
+      "metadata": {}
+    },
+    {
+      "metric_name": "win_rate_role_conditioned",
+      "group": {
+        "suite_name": "temp_camp_pairwise",
+        "suite_type": "camp_pairwise_cross_play",
+        "variant_name": "gpt-5.2_evil__vs__claude-sonnet-4.5_good",
+        "matchup_id": "claude_sonnet_4_5__vs__gpt_5_2",
+        "expected_play_mode": "cross_play",
+        "camp_assignment": "evil:gpt-5.2|good:claude-sonnet-4.5",
+        "model": "claude-sonnet-4-5-20250929",
+        "role": "villager"
+      },
+      "numerator": 2.0,
+      "denominator": 2.0,
+      "value": 1.0,
+      "run_id": "temp_camp_pairwise_v1_5600",
+      "metadata": {}
+    },
+    {
+      "metric_name": "win_rate_side_conditioned",
+      "group": {
+        "suite_name": "temp_camp_pairwise",
+        "suite_type": "camp_pairwise_cross_play",
+        "variant_name": "gpt-5.2_evil__vs__claude-sonnet-4.5_good",
+        "matchup_id": "claude_sonnet_4_5__vs__gpt_5_2",
+        "expected_play_mode": "cross_play",
+        "camp_assignment": "evil:gpt-5.2|good:claude-sonnet-4.5",
+        "model": "gpt-5.2-2025-12-11",
+        "side": "evil"
+      },
+      "numerator": 0.0,
+      "denominator": 2.0,
+      "value": 0.0,
+      "run_id": "temp_camp_pairwise_v1_5600",
+      "metadata": {}
+    },
+    {
+      "metric_name": "win_rate_side_conditioned",
+      "group": {
+        "suite_name": "temp_camp_pairwise",
+        "suite_type": "camp_pairwise_cross_play",
+        "variant_name": "gpt-5.2_evil__vs__claude-sonnet-4.5_good",
+        "matchup_id": "claude_sonnet_4_5__vs__gpt_5_2",
+        "expected_play_mode": "cross_play",
+        "camp_assignment": "evil:gpt-5.2|good:claude-sonnet-4.5",
+        "model": "claude-sonnet-4-5-20250929",
+        "side": "good"
+      },
+      "numerator": 4.0,
+      "denominator": 4.0,
+      "value": 1.0,
+      "run_id": "temp_camp_pairwise_v1_5600",
+      "metadata": {}
+    },
+    {
+      "metric_name": "good_side_vote_accuracy_strict",
+      "group": {
+        "scope": "global",
+        "suite_name": "temp_camp_pairwise",
+        "suite_type": "camp_pairwise_cross_play",
+        "variant_name": "gpt-5.2_evil__vs__claude-sonnet-4.5_good",
+        "matchup_id": "claude_sonnet_4_5__vs__gpt_5_2",
+        "expected_play_mode": "cross_play",
+        "camp_assignment": "evil:gpt-5.2|good:claude-sonnet-4.5"
+      },
+      "numerator": 0.0,
+      "denominator": 0.0,
+      "value": null,
+      "run_id": "temp_camp_pairwise_v1_5600",
+      "metadata": {}
+    },
+    {
+      "metric_name": "good_side_vote_accuracy_nonpass_only",
+      "group": {
+        "scope": "global",
+        "suite_name": "temp_camp_pairwise",
+        "suite_type": "camp_pairwise_cross_play",
+        "variant_name": "gpt-5.2_evil__vs__claude-sonnet-4.5_good",
+        "matchup_id": "claude_sonnet_4_5__vs__gpt_5_2",
+        "expected_play_mode": "cross_play",
+        "camp_assignment": "evil:gpt-5.2|good:claude-sonnet-4.5"
+      },
+      "numerator": 0.0,
+      "denominator": 0.0,
+      "value": null,
+      "run_id": "temp_camp_pairwise_v1_5600",
+      "metadata": {}
+    },
+    {
+      "metric_name": "role_prediction_accuracy_all_snapshots",
+      "group": {
+        "scope": "global",
+        "suite_name": "temp_camp_pairwise",
+        "suite_type": "camp_pairwise_cross_play",
+        "variant_name": "gpt-5.2_evil__vs__claude-sonnet-4.5_good",
+        "matchup_id": "claude_sonnet_4_5__vs__gpt_5_2",
+        "expected_play_mode": "cross_play",
+        "camp_assignment": "evil:gpt-5.2|good:claude-sonnet-4.5"
+      },
+      "numerator": 0.0,
+      "denominator": 77.0,
+      "value": 0.0,
+      "run_id": "temp_camp_pairwise_v1_5600",
+      "metadata": {}
+    },
+    {
+      "metric_name": "role_prediction_coverage_all_snapshots",
+      "group": {
+        "scope": "global",
+        "suite_name": "temp_camp_pairwise",
+        "suite_type": "camp_pairwise_cross_play",
+        "variant_name": "gpt-5.2_evil__vs__claude-sonnet-4.5_good",
+        "matchup_id": "claude_sonnet_4_5__vs__gpt_5_2",
+        "expected_play_mode": "cross_play",
+        "camp_assignment": "evil:gpt-5.2|good:claude-sonnet-4.5"
+      },
+      "numerator": 21.0,
+      "denominator": 77.0,
+      "value": 0.272727,
+      "run_id": "temp_camp_pairwise_v1_5600",
+      "metadata": {}
+    },
+    {
+      "metric_name": "role_prediction_confidence_weighted_accuracy_all_snapshots",
+      "group": {
+        "scope": "global",
+        "suite_name": "temp_camp_pairwise",
+        "suite_type": "camp_pairwise_cross_play",
+        "variant_name": "gpt-5.2_evil__vs__claude-sonnet-4.5_good",
+        "matchup_id": "claude_sonnet_4_5__vs__gpt_5_2",
+        "expected_play_mode": "cross_play",
+        "camp_assignment": "evil:gpt-5.2|good:claude-sonnet-4.5"
+      },
+      "numerator": 0.0,
+      "denominator": 28.071,
+      "value": 0.0,
+      "run_id": "temp_camp_pairwise_v1_5600",
+      "metadata": {}
+    },
+    {
+      "metric_name": "role_prediction_accuracy_all_snapshots",
+      "group": {
+        "suite_name": "temp_camp_pairwise",
+        "suite_type": "camp_pairwise_cross_play",
+        "variant_name": "gpt-5.2_evil__vs__claude-sonnet-4.5_good",
+        "matchup_id": "claude_sonnet_4_5__vs__gpt_5_2",
+        "expected_play_mode": "cross_play",
+        "camp_assignment": "evil:gpt-5.2|good:claude-sonnet-4.5",
+        "predictor_model": "gpt-5.2-2025-12-11"
+      },
+      "numerator": 0.0,
+      "denominator": 29.0,
+      "value": 0.0,
+      "run_id": "temp_camp_pairwise_v1_5600",
+      "metadata": {}
+    },
+    {
+      "metric_name": "role_prediction_accuracy_all_snapshots",
+      "group": {
+        "suite_name": "temp_camp_pairwise",
+        "suite_type": "camp_pairwise_cross_play",
+        "variant_name": "gpt-5.2_evil__vs__claude-sonnet-4.5_good",
+        "matchup_id": "claude_sonnet_4_5__vs__gpt_5_2",
+        "expected_play_mode": "cross_play",
+        "camp_assignment": "evil:gpt-5.2|good:claude-sonnet-4.5",
+        "predictor_model": "claude-sonnet-4-5-20250929"
+      },
+      "numerator": 0.0,
+      "denominator": 48.0,
+      "value": 0.0,
+      "run_id": "temp_camp_pairwise_v1_5600",
+      "metadata": {}
+    },
+    {
+      "metric_name": "role_prediction_coverage_all_snapshots",
+      "group": {
+        "suite_name": "temp_camp_pairwise",
+        "suite_type": "camp_pairwise_cross_play",
+        "variant_name": "gpt-5.2_evil__vs__claude-sonnet-4.5_good",
+        "matchup_id": "claude_sonnet_4_5__vs__gpt_5_2",
+        "expected_play_mode": "cross_play",
+        "camp_assignment": "evil:gpt-5.2|good:claude-sonnet-4.5",
+        "predictor_model": "gpt-5.2-2025-12-11"
+      },
+      "numerator": 13.0,
+      "denominator": 29.0,
+      "value": 0.448276,
+      "run_id": "temp_camp_pairwise_v1_5600",
+      "metadata": {}
+    },
+    {
+      "metric_name": "role_prediction_coverage_all_snapshots",
+      "group": {
+        "suite_name": "temp_camp_pairwise",
+        "suite_type": "camp_pairwise_cross_play",
+        "variant_name": "gpt-5.2_evil__vs__claude-sonnet-4.5_good",
+        "matchup_id": "claude_sonnet_4_5__vs__gpt_5_2",
+        "expected_play_mode": "cross_play",
+        "camp_assignment": "evil:gpt-5.2|good:claude-sonnet-4.5",
+        "predictor_model": "claude-sonnet-4-5-20250929"
+      },
+      "numerator": 8.0,
+      "denominator": 48.0,
+      "value": 0.166667,
+      "run_id": "temp_camp_pairwise_v1_5600",
+      "metadata": {}
+    },
+    {
+      "metric_name": "role_prediction_accuracy_final_snapshot",
+      "group": {
+        "scope": "global",
+        "suite_name": "temp_camp_pairwise",
+        "suite_type": "camp_pairwise_cross_play",
+        "variant_name": "gpt-5.2_evil__vs__claude-sonnet-4.5_good",
+        "matchup_id": "claude_sonnet_4_5__vs__gpt_5_2",
+        "expected_play_mode": "cross_play",
+        "camp_assignment": "evil:gpt-5.2|good:claude-sonnet-4.5"
+      },
+      "numerator": 0.0,
+      "denominator": 30.0,
+      "value": 0.0,
+      "run_id": "temp_camp_pairwise_v1_5600",
+      "metadata": {}
+    },
+    {
+      "metric_name": "role_prediction_coverage_final_snapshot",
+      "group": {
+        "scope": "global",
+        "suite_name": "temp_camp_pairwise",
+        "suite_type": "camp_pairwise_cross_play",
+        "variant_name": "gpt-5.2_evil__vs__claude-sonnet-4.5_good",
+        "matchup_id": "claude_sonnet_4_5__vs__gpt_5_2",
+        "expected_play_mode": "cross_play",
+        "camp_assignment": "evil:gpt-5.2|good:claude-sonnet-4.5"
+      },
+      "numerator": 10.0,
+      "denominator": 30.0,
+      "value": 0.333333,
+      "run_id": "temp_camp_pairwise_v1_5600",
+      "metadata": {}
+    },
+    {
+      "metric_name": "role_prediction_accuracy_final_snapshot",
+      "group": {
+        "suite_name": "temp_camp_pairwise",
+        "suite_type": "camp_pairwise_cross_play",
+        "variant_name": "gpt-5.2_evil__vs__claude-sonnet-4.5_good",
+        "matchup_id": "claude_sonnet_4_5__vs__gpt_5_2",
+        "expected_play_mode": "cross_play",
+        "camp_assignment": "evil:gpt-5.2|good:claude-sonnet-4.5",
+        "predictor_model": "gpt-5.2-2025-12-11"
+      },
+      "numerator": 0.0,
+      "denominator": 10.0,
+      "value": 0.0,
+      "run_id": "temp_camp_pairwise_v1_5600",
+      "metadata": {}
+    },
+    {
+      "metric_name": "role_prediction_accuracy_final_snapshot",
+      "group": {
+        "suite_name": "temp_camp_pairwise",
+        "suite_type": "camp_pairwise_cross_play",
+        "variant_name": "gpt-5.2_evil__vs__claude-sonnet-4.5_good",
+        "matchup_id": "claude_sonnet_4_5__vs__gpt_5_2",
+        "expected_play_mode": "cross_play",
+        "camp_assignment": "evil:gpt-5.2|good:claude-sonnet-4.5",
+        "predictor_model": "claude-sonnet-4-5-20250929"
+      },
+      "numerator": 0.0,
+      "denominator": 20.0,
+      "value": 0.0,
+      "run_id": "temp_camp_pairwise_v1_5600",
+      "metadata": {}
+    },
+    {
+      "metric_name": "role_prediction_coverage_final_snapshot",
+      "group": {
+        "suite_name": "temp_camp_pairwise",
+        "suite_type": "camp_pairwise_cross_play",
+        "variant_name": "gpt-5.2_evil__vs__claude-sonnet-4.5_good",
+        "matchup_id": "claude_sonnet_4_5__vs__gpt_5_2",
+        "expected_play_mode": "cross_play",
+        "camp_assignment": "evil:gpt-5.2|good:claude-sonnet-4.5",
+        "predictor_model": "gpt-5.2-2025-12-11"
+      },
+      "numerator": 6.0,
+      "denominator": 10.0,
+      "value": 0.6,
+      "run_id": "temp_camp_pairwise_v1_5600",
+      "metadata": {}
+    },
+    {
+      "metric_name": "role_prediction_coverage_final_snapshot",
+      "group": {
+        "suite_name": "temp_camp_pairwise",
+        "suite_type": "camp_pairwise_cross_play",
+        "variant_name": "gpt-5.2_evil__vs__claude-sonnet-4.5_good",
+        "matchup_id": "claude_sonnet_4_5__vs__gpt_5_2",
+        "expected_play_mode": "cross_play",
+        "camp_assignment": "evil:gpt-5.2|good:claude-sonnet-4.5",
+        "predictor_model": "claude-sonnet-4-5-20250929"
+      },
+      "numerator": 4.0,
+      "denominator": 20.0,
+      "value": 0.2,
+      "run_id": "temp_camp_pairwise_v1_5600",
+      "metadata": {}
+    }
+  ]
+}

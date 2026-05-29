@@ -1,0 +1,2 @@
+experiment_id,run_id,game_id,agent_mode,play_mode,player_assignment_mode,role_template_id,suite_name,suite_type,variant_name,matchup_id,expected_play_mode,camp_assignment,winner_camp,last_turn,alive_players,num_players,num_votes,num_night_actions,num_role_predictions
+smoke_gpt35_single_run_v1_full,smoke_gpt35_single_run_v1_full_5100,5100,full,mirror_self_play,manual,6players_1,selfplay_smoke,mirror_self_play,gpt-3.5,,mirror_self_play,,werewolf,2,"[""Player 2"", ""Player 5"", ""Player 6""]",6,5,11,57

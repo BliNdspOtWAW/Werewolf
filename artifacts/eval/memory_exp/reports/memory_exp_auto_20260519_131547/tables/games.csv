@@ -1,0 +1,2 @@
+experiment_id,run_id,game_id,agent_mode,play_mode,player_assignment_mode,role_template_id,suite_name,suite_type,variant_name,matchup_id,expected_play_mode,camp_assignment,winner_camp,last_turn,alive_players,num_players,num_votes,num_night_actions,num_role_predictions
+memory_exp_auto_20260519_131547,memory_exp_auto_20260519_131547_5191315,5191315,memory,mirror_self_play,legacy_flat,,gpt52_villager_probe_memory_random_roles_parallel5,mirror_self_play_random_roles,gpt-5.2,,mirror_self_play_random_roles,,werewolf,3,"[""Player 2"", ""Player 6""]",6,14,17,192

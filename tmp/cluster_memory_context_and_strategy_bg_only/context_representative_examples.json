@@ -1,0 +1,128 @@
+{
+  "0": [
+    {
+      "memory_id": "policy_06cdcec39c1b",
+      "run": "selfplay_gpt_5_2_tpl_auto_g9500",
+      "turn": 1,
+      "phase": "daytime",
+      "strategy_type": "",
+      "text": "[EVENT_FEATURES]\nnight_result=peaceful_night\ncounts: claims=0 checks=0 deaths=0 votes=0 accusations=0 role_talk=0 rel_edges=0\n[ROLE_FEATURES]\nrole_count_top=uncertain=5\n[BEHAVIOR_FEATURES]\n(none)\n[RULE_FEATURES]\n[]\n[GRAPH_FEATURES]\nsummary: graph_events=0 node_gaps=5 edge_gaps=0 local_conflicts=5\ntop_nodes=Player 2:0.30 | Player 3:0.30 | Player 4:0.30 | Player 5:0.30\ngap_kinds=node=3\ngap_focus=node_gap_Player 2 | node_gap_Player 3 | node_gap_Player 4"
+    },
+    {
+      "memory_id": "policy_2e02f17bdfe6",
+      "run": "selfplay_gpt_5_2_tpl_auto_g5191502",
+      "turn": 1,
+      "phase": "daytime",
+      "strategy_type": "",
+      "text": "[EVENT_FEATURES]\nnight_result=peaceful_night\ncounts: claims=0 checks=0 deaths=0 votes=0 accusations=0 role_talk=0 rel_edges=0\n[ROLE_FEATURES]\nrole_count_top=uncertain=5\n[BEHAVIOR_FEATURES]\n(none)\n[RULE_FEATURES]\n[]\n[GRAPH_FEATURES]\nsummary: graph_events=0 node_gaps=5 edge_gaps=0 local_conflicts=5\ntop_nodes=Player 1:0.30 | Player 3:0.30 | Player 4:0.30 | Player 5:0.30\ngap_kinds=node=3\ngap_focus=node_gap_Player 1 | node_gap_Player 3 | node_gap_Player 4"
+    },
+    {
+      "memory_id": "policy_2d7e11498d05",
+      "run": "selfplay_gpt_5_2_tpl_auto_g5191312",
+      "turn": 1,
+      "phase": "daytime",
+      "strategy_type": "",
+      "text": "[EVENT_FEATURES]\nnight_result=peaceful_night\ncounts: claims=0 checks=0 deaths=0 votes=0 accusations=0 role_talk=0 rel_edges=0\n[ROLE_FEATURES]\nrole_count_top=uncertain=5\n[BEHAVIOR_FEATURES]\n(none)\n[RULE_FEATURES]\n[]\n[GRAPH_FEATURES]\nsummary: graph_events=0 node_gaps=5 edge_gaps=0 local_conflicts=5\ntop_nodes=Player 1:0.30 | Player 3:0.30 | Player 4:0.30 | Player 5:0.30\ngap_kinds=node=3\ngap_focus=node_gap_Player 1 | node_gap_Player 3 | node_gap_Player 4"
+    },
+    {
+      "memory_id": "policy_78f6a67766d5",
+      "run": "selfplay_gpt_5_2_tpl_auto_g5191501",
+      "turn": 1,
+      "phase": "daytime",
+      "strategy_type": "",
+      "text": "[EVENT_FEATURES]\nnight_result=peaceful_night\ncounts: claims=0 checks=0 deaths=0 votes=0 accusations=0 role_talk=0 rel_edges=0\n[ROLE_FEATURES]\nrole_count_top=uncertain=5\n[BEHAVIOR_FEATURES]\n(none)\n[RULE_FEATURES]\n[]\n[GRAPH_FEATURES]\nsummary: graph_events=0 node_gaps=5 edge_gaps=0 local_conflicts=5\ntop_nodes=Player 1:0.30 | Player 2:0.30 | Player 3:0.30 | Player 4:0.30\ngap_kinds=node=3\ngap_focus=node_gap_Player 1 | node_gap_Player 2 | node_gap_Player 3"
+    },
+    {
+      "memory_id": "policy_32e0c450f485",
+      "run": "selfplay_gpt_5_2_tpl_auto_g5191441",
+      "turn": 1,
+      "phase": "daytime",
+      "strategy_type": "",
+      "text": "[EVENT_FEATURES]\nnight_result=peaceful_night\ncounts: claims=0 checks=0 deaths=0 votes=0 accusations=0 role_talk=0 rel_edges=0\n[ROLE_FEATURES]\nrole_count_top=uncertain=5\n[BEHAVIOR_FEATURES]\n(none)\n[RULE_FEATURES]\n[]\n[GRAPH_FEATURES]\nsummary: graph_events=0 node_gaps=5 edge_gaps=0 local_conflicts=5\ntop_nodes=Player 1:0.30 | Player 2:0.30 | Player 3:0.30 | Player 4:0.30\ngap_kinds=node=3\ngap_focus=node_gap_Player 1 | node_gap_Player 2 | node_gap_Player 3"
+    }
+  ],
+  "1": [
+    {
+      "memory_id": "policy_095e80f36aeb",
+      "run": "selfplay_gpt_5_2_tpl_auto_g5191445",
+      "turn": 1,
+      "phase": "daytime",
+      "strategy_type": "",
+      "text": "[EVENT_FEATURES]\nnight_result=peaceful_night\ncounts: claims=1 checks=1 deaths=0 votes=0 accusations=0 role_talk=0 rel_edges=2\nclaim_players=Player 3\nchecks=Player 3->Player 2:werewolf\n[ROLE_FEATURES]\nrole_count_top=uncertain=2, seer=1, villager=1, werewolf=1\ntop_non_uncertain=Player 2:werewolf:0.50 | Player 3:seer:0.50 | Player 1:villager:0.39\nwolf_suspects=Player 2:0.50\n[BEHAVIOR_FEATURES]\n(none)\n[RULE_FEATURES]\n[{\"evidence\": \"Only one active seer claim detected with no public counter-claim.\", \"player\": \"Player 3\", \"reason\": \"Uncontested seer claim increased credibility.\", \"updates\": {\"guard\": \"low\", \"seer\": \"high\", \"villager\": \"low\", \"werewolf\"...\n[GRAPH_FEATURES]\nsummary: graph_events=5 node_gaps=5 edge_gaps=3 local_conflicts=5\ngraph_event_types=support=2, check_bad=1, claim_role=1, vote=1\ntop_nodes=Player 1:0.42 | Player 6:0.42 | Player 3:0.00 | Player 2:0.00\ntop_edges=Player 1-Player 6:0.62 | Player 3-Player 4:0.12 | Player 2-Player 3:0.09\ngap_kinds=edge=1, node=2\ngap_focus=edge_gap_Player 1_Player 6 | node_gap_Player 1 | node_gap_Player 6"
+    },
+    {
+      "memory_id": "policy_351d8c7cfd0b",
+      "run": "selfplay_gpt_5_2_tpl_auto_g9503",
+      "turn": 1,
+      "phase": "daytime",
+      "strategy_type": "",
+      "text": "[EVENT_FEATURES]\nnight_result=peaceful_night\ncounts: claims=1 checks=1 deaths=0 votes=0 accusations=1 role_talk=1 rel_edges=0\nclaim_players=Player 4\nchecks=Player 4->Player 6:werewolf\n[ROLE_FEATURES]\nrole_count_top=uncertain=2, seer=1, villager=1, werewolf=1\ntop_non_uncertain=Player 4:seer:0.50 | Player 6:werewolf:0.50 | Player 3:villager:0.46\nwolf_suspects=Player 6:0.50\n[BEHAVIOR_FEATURES]\n(none)\n[RULE_FEATURES]\n[{\"evidence\": \"Only one active seer claim detected with no public counter-claim.\", \"player\": \"Player 4\", \"reason\": \"Uncontested seer claim increased credibility.\", \"updates\": {\"guard\": \"low\", \"seer\": \"high\", \"villager\": \"low\", \"werewolf\"...\n[GRAPH_FEATURES]\nsummary: graph_events=4 node_gaps=5 edge_gaps=2 local_conflicts=5\ngraph_event_types=attack=1, check_bad=1, claim_role=1, vote=1\ntop_nodes=Player 1:0.47 | Player 3:0.47 | Player 2:0.30 | Player 4:0.00\ntop_edges=Player 1-Player 3:0.64 | Player 4-Player 6:0.10\ngap_kinds=edge=1, node=2\ngap_focus=edge_gap_Player 1_Player 3 | node_gap_Player 1 | node_gap_Player 3"
+    },
+    {
+      "memory_id": "policy_024eef17688f",
+      "run": "selfplay_gpt_5_2_tpl_auto_g9503",
+      "turn": 1,
+      "phase": "daytime",
+      "strategy_type": "",
+      "text": "[EVENT_FEATURES]\nnight_result=peaceful_night\ncounts: claims=1 checks=1 deaths=0 votes=0 accusations=3 role_talk=2 rel_edges=0\nclaim_players=Player 4\nchecks=Player 4->Player 6:werewolf\n[ROLE_FEATURES]\nrole_count_top=villager=2, seer=1, uncertain=1, werewolf=1\ntop_non_uncertain=Player 4:seer:0.50 | Player 6:werewolf:0.50 | Player 1:villager:0.46 | Player 3:villager:0.39\nwolf_suspects=Player 6:0.50\n[BEHAVIOR_FEATURES]\n(none)\n[RULE_FEATURES]\n[{\"evidence\": \"Only one active seer claim detected with no public counter-claim.\", \"player\": \"Player 4\", \"reason\": \"Uncontested seer claim increased credibility.\", \"updates\": {\"guard\": \"low\", \"seer\": \"high\", \"villager\": \"low\", \"werewolf\"...\n[GRAPH_FEATURES]\nsummary: graph_events=6 node_gaps=5 edge_gaps=4 local_conflicts=5\ngraph_event_types=attack=3, check_bad=1, claim_role=1, vote=1\ntop_nodes=Player 5:0.61 | Player 1:0.60 | Player 3:0.60 | Player 4:0.00\ntop_edges=Player 3-Player 5:0.62 | Player 1-Player 5:0.62 | Player 1-Player 3:0.61 | Player 4-Player 6:0.09\ngap_kinds=edge=3\ngap_focus=edge_gap_Player 3_Player 5 | edge_gap_Player 1_Player 5 | edge_gap_Player 1_Player 3"
+    },
+    {
+      "memory_id": "policy_257a1fe05177",
+      "run": "selfplay_gpt_5_2_tpl_auto_g5191501",
+      "turn": 1,
+      "phase": "daytime",
+      "strategy_type": "",
+      "text": "[EVENT_FEATURES]\nnight_result=peaceful_night\ncounts: claims=1 checks=1 deaths=0 votes=0 accusations=1 role_talk=2 rel_edges=1\nclaim_players=Player 1\nchecks=Player 1->Player 2:werewolf\n[ROLE_FEATURES]\nrole_count_top=uncertain=2, seer=1, villager=1, werewolf=1\ntop_non_uncertain=Player 1:seer:0.50 | Player 2:werewolf:0.50 | Player 6:villager:0.46\nwolf_suspects=Player 2:0.50\n[BEHAVIOR_FEATURES]\n(none)\n[RULE_FEATURES]\n[{\"evidence\": \"Only one active seer claim detected with no public counter-claim.\", \"player\": \"Player 1\", \"reason\": \"Uncontested seer claim increased credibility.\", \"updates\": {\"guard\": \"low\", \"seer\": \"high\", \"villager\": \"low\", \"werewolf\"...\n[GRAPH_FEATURES]\nsummary: graph_events=5 node_gaps=5 edge_gaps=1 local_conflicts=5\ngraph_event_types=vote=2, attack=1, check_bad=1, claim_role=1\ntop_nodes=Player 4:0.30 | Player 5:0.30 | Player 6:0.30 | Player 1:0.00\ntop_edges=Player 1-Player 2:0.30\ngap_kinds=edge=1, node=2\ngap_focus=edge_gap_Player 1_Player 2 | node_gap_Player 4 | node_gap_Player 5"
+    },
+    {
+      "memory_id": "policy_7e5d51f665ca",
+      "run": "selfplay_gpt_5_2_tpl_auto_g5191441",
+      "turn": 1,
+      "phase": "daytime",
+      "strategy_type": "",
+      "text": "[EVENT_FEATURES]\nnight_result=peaceful_night\ncounts: claims=1 checks=1 deaths=0 votes=0 accusations=0 role_talk=2 rel_edges=1\nclaim_players=Player 2\nchecks=Player 2->Player 5:werewolf\n[ROLE_FEATURES]\nrole_count_top=villager=2, seer=1, uncertain=1, werewolf=1\ntop_non_uncertain=Player 2:seer:0.50 | Player 5:werewolf:0.50 | Player 1:villager:0.39 | Player 6:villager:0.39\nwolf_suspects=Player 5:0.50\n[BEHAVIOR_FEATURES]\n(none)\n[RULE_FEATURES]\n[{\"evidence\": \"Only one active seer claim detected with no public counter-claim.\", \"player\": \"Player 2\", \"reason\": \"Uncontested seer claim increased credibility.\", \"updates\": {\"guard\": \"low\", \"seer\": \"high\", \"villager\": \"low\", \"werewolf\"...\n[GRAPH_FEATURES]\nsummary: graph_events=3 node_gaps=5 edge_gaps=2 local_conflicts=5\ngraph_event_types=check_bad=1, claim_role=1, support=1\ntop_nodes=Player 2:1.00 | Player 1:0.54 | Player 6:0.54 | Player 5:0.33\ntop_edges=Player 1-Player 6:0.64 | Player 2-Player 5:0.50\ngap_kinds=edge=1, node=2\ngap_focus=node_gap_Player 2 | edge_gap_Player 1_Player 6 | node_gap_Player 1"
+    }
+  ],
+  "2": [
+    {
+      "memory_id": "policy_e0e00a814b5e",
+      "run": "selfplay_gpt_5_2_tpl_auto_g5191357",
+      "turn": 2,
+      "phase": "daytime",
+      "strategy_type": "",
+      "text": "[EVENT_FEATURES]\nnight_result=peaceful_night\ncounts: claims=1 checks=1 deaths=2 votes=6 accusations=2 role_talk=1 rel_edges=1\nclaim_players=Player 4\nchecks=Player 4->Player 2:werewolf\ndeaths=Player 2,Player 4\n[ROLE_FEATURES]\nrole_count_top=uncertain=2, villager=1\ntop_non_uncertain=Player 1:villager:0.46\n[BEHAVIOR_FEATURES]\n(none)\n[RULE_FEATURES]\n[]\n[GRAPH_FEATURES]\nsummary: graph_events=12 node_gaps=5 edge_gaps=5 local_conflicts=5\ngraph_event_types=vote=8, attack=2, check_bad=1, claim_role=1\ntop_nodes=Player 4:0.88 | Player 2:0.58 | Player 5:0.38 | Player 6:0.30\ntop_edges=Player 2-Player 4:0.91 | Player 3-Player 5:0.64 | Player 4-Player 6:0.59 | Player 3-Player 6:0.59\ngap_kinds=edge=2, node=1\ngap_focus=edge_gap_Player 2_Player 4 | node_gap_Player 4 | edge_gap_Player 4_Player 6"
+    },
+    {
+      "memory_id": "policy_ffd366b1b06c",
+      "run": "selfplay_gpt_5_2_tpl_auto_g5191357",
+      "turn": 2,
+      "phase": "daytime",
+      "strategy_type": "",
+      "text": "[EVENT_FEATURES]\nnight_result=peaceful_night\ncounts: claims=1 checks=1 deaths=2 votes=6 accusations=2 role_talk=3 rel_edges=3\nclaim_players=Player 4\nchecks=Player 4->Player 2:werewolf\ndeaths=Player 2,Player 4\n[ROLE_FEATURES]\nrole_count_top=uncertain=2, villager=1\ntop_non_uncertain=Player 6:villager:0.46\n[BEHAVIOR_FEATURES]\n(none)\n[RULE_FEATURES]\n[]\n[GRAPH_FEATURES]\nsummary: graph_events=14 node_gaps=5 edge_gaps=5 local_conflicts=5\ngraph_event_types=vote=8, attack=4, check_bad=1, claim_role=1\ntop_nodes=Player 4:0.68 | Player 3:0.65 | Player 6:0.62 | Player 5:0.55\ntop_edges=Player 2-Player 4:0.76 | Player 3-Player 6:0.75 | Player 3-Player 5:0.72 | Player 2-Player 5:0.68\ngap_kinds=edge=3\ngap_focus=edge_gap_Player 2_Player 4 | edge_gap_Player 3_Player 6 | edge_gap_Player 3_Player 5"
+    },
+    {
+      "memory_id": "policy_2cfbc35feeac",
+      "run": "selfplay_gpt_5_2_tpl_auto_g9504",
+      "turn": 2,
+      "phase": "daytime",
+      "strategy_type": "",
+      "text": "[EVENT_FEATURES]\nnight_result=peaceful_night\ncounts: claims=1 checks=1 deaths=2 votes=6 accusations=1 role_talk=0 rel_edges=3\nclaim_players=Player 3\nchecks=Player 3->Player 6:werewolf\ndeaths=Player 6,Player 3\n[ROLE_FEATURES]\nrole_count_top=uncertain=2, villager=1\ntop_non_uncertain=Player 1:villager:0.46\n[BEHAVIOR_FEATURES]\n(none)\n[RULE_FEATURES]\n[]\n[GRAPH_FEATURES]\nsummary: graph_events=12 node_gaps=5 edge_gaps=5 local_conflicts=5\ngraph_event_types=vote=6, attack=3, check_bad=1, claim_role=1, support=1\ntop_nodes=Player 5:0.46 | Player 2:0.39 | Player 6:0.15 | Player 3:0.15\ntop_edges=Player 2-Player 5:1.28 | Player 3-Player 6:0.59 | Player 2-Player 6:0.51 | Player 1-Player 3:0.34\ngap_kinds=edge=2, local=1\ngap_focus=edge_gap_Player 2_Player 5 | edge_gap_Player 3_Player 6 | local_conflict_Player 2_Player 5_Player 6"
+    },
+    {
+      "memory_id": "policy_773890143bd8",
+      "run": "selfplay_gpt_5_2_tpl_auto_g5191445",
+      "turn": 2,
+      "phase": "daytime",
+      "strategy_type": "",
+      "text": "[EVENT_FEATURES]\nnight_result=peaceful_night\ncounts: claims=2 checks=2 deaths=2 votes=6 accusations=1 role_talk=0 rel_edges=1\nclaim_players=Player 2,Player 3\nchecks=Player 3->Player 2:werewolf | Player 2->Player 3:werewolf\ndeaths=Player 3,Player 2\n[ROLE_FEATURES]\nrole_count_top=uncertain=2, villager=1\ntop_non_uncertain=Player 6:villager:0.39\n[BEHAVIOR_FEATURES]\n(none)\n[RULE_FEATURES]\n[]\n[GRAPH_FEATURES]\nsummary: graph_events=14 node_gaps=5 edge_gaps=5 local_conflicts=5\ngraph_event_types=vote=8, check_bad=2, claim_role=2, attack=1, support=1\ntop_nodes=Player 2:0.89 | Player 3:0.75 | Player 4:0.43 | Player 6:0.36\ntop_edges=Player 2-Player 3:1.79 | Player 2-Player 4:0.62 | Player 3-Player 4:0.62 | Player 2-Player 5:0.61\ngap_kinds=edge=1, node=2\ngap_focus=edge_gap_Player 2_Player 3 | node_gap_Player 2 | node_gap_Player 3"
+    },
+    {
+      "memory_id": "policy_658f2dd22ba2",
+      "run": "selfplay_gpt_5_2_tpl_auto_g9504",
+      "turn": 2,
+      "phase": "daytime",
+      "strategy_type": "",
+      "text": "[EVENT_FEATURES]\nnight_result=peaceful_night\ncounts: claims=1 checks=1 deaths=2 votes=6 accusations=0 role_talk=0 rel_edges=0\nclaim_players=Player 3\nchecks=Player 3->Player 6:werewolf\ndeaths=Player 6,Player 3\n[ROLE_FEATURES]\nrole_count_top=uncertain=2, villager=1\ntop_non_uncertain=Player 2:villager:0.39\n[BEHAVIOR_FEATURES]\n(none)\n[RULE_FEATURES]\n[]\n[GRAPH_FEATURES]\nsummary: graph_events=8 node_gaps=5 edge_gaps=5 local_conflicts=5\ngraph_event_types=vote=6, check_bad=1, claim_role=1\ntop_nodes=Player 2:0.45 | Player 3:0.35 | Player 6:0.29 | Player 1:0.18\ntop_edges=Player 3-Player 6:0.67 | Player 2-Player 6:0.59 | Player 2-Player 5:0.58 | Player 1-Player 4:0.41\ngap_kinds=edge=2, node=1\ngap_focus=edge_gap_Player 3_Player 6 | edge_gap_Player 2_Player 6 | node_gap_Player 2"
+    }
+  ]
+}

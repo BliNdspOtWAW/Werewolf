@@ -1,0 +1,41 @@
+{
+  "experiment_id": "full_gpt52_parallel5_memory_v1",
+  "base_args": {
+    "environment_config": "./examples/werewolf.json",
+    "role_config": "./config/role_config/6players.json",
+    "model_config": "./config/model_config/model_config.json",
+    "agent_mode": "full",
+    "message_window": 20,
+    "max_tokens": 100,
+    "temperature": 0.3,
+    "use_api_server": 1,
+    "save_memory": true,
+    "policy_memory_dir": "./memory/policy/experiments/full_gpt52_parallel5_memory_v1"
+  },
+  "output_roots": {
+    "logs": "./logs/experiments",
+    "eval": "./artifacts/eval",
+    "exps": "./memory/exps/deprecated_unused"
+  },
+  "schedule": {
+    "start_game_number": 8000,
+    "repeats": 1,
+    "max_workers": 5,
+    "timeout_sec": 14400,
+    "resume": true,
+    "fail_fast": false
+  },
+  "suites": [
+    {
+      "name": "gpt52_full_selfplay_parallel5",
+      "type": "mirror_self_play",
+      "models": [
+        "gpt-5.2"
+      ],
+      "role_templates": [
+        "./config/role_assignment/6players_1.json"
+      ],
+      "repeats": 5
+    }
+  ]
+}

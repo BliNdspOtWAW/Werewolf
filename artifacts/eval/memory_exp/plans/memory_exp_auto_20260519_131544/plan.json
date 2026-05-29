@@ -1,0 +1,51 @@
+{
+  "experiment_id": "memory_exp_auto_20260519_131544",
+  "config_path": "D:\\work\\WE agent\\task\\Werewolf\\tmp\\memory_exp_auto_20260519_131544.json",
+  "generated_at": "2026-05-19T05:15:44.365437+00:00",
+  "outputs": {
+    "logs": "D:\\work\\WE agent\\task\\Werewolf\\logs\\experiments\\memory_exp",
+    "eval": "D:\\work\\WE agent\\task\\Werewolf\\artifacts\\eval\\memory_exp"
+  },
+  "schedule": {
+    "start_game_number": 5191315,
+    "repeats": 1,
+    "max_workers": 1,
+    "timeout_sec": 14400,
+    "resume": false,
+    "fail_fast": false
+  },
+  "base_args": {
+    "environment_config": "D:\\work\\WE agent\\task\\Werewolf\\examples\\werewolf.json",
+    "role_config": "D:\\work\\WE agent\\task\\Werewolf\\config\\role_config\\6players.json",
+    "model_config": "D:\\work\\WE agent\\task\\Werewolf\\config\\model_config\\model_config.json",
+    "agent_mode": "memory",
+    "message_window": 20,
+    "max_tokens": 100,
+    "temperature": 0.3,
+    "use_api_server": 1,
+    "save_memory": true,
+    "policy_memory_dir": "./memory/policy/experiments/memory_exp",
+    "probe_enabled_roles": "villager",
+    "probe_risk_low": 0.25,
+    "probe_risk_medium": 0.5,
+    "probe_risk_high": 0.25
+  },
+  "runs": [
+    {
+      "run_id": "memory_exp_auto_20260519_131544_5191315",
+      "experiment_id": "memory_exp_auto_20260519_131544",
+      "suite_name": "gpt52_villager_probe_memory_random_roles_parallel5",
+      "suite_type": "mirror_self_play_random_roles",
+      "game_number": 5191315,
+      "repeat_index": 0,
+      "player_assignment_path": null,
+      "role_template_path": null,
+      "variant_name": "gpt-5.2",
+      "expected_play_mode": "mirror_self_play_random_roles",
+      "model_roster": [
+        "gpt-5.2"
+      ],
+      "run_label": "selfplay_gpt_5_2_tpl_auto_g5191315"
+    }
+  ]
+}

@@ -1,0 +1,328 @@
+{
+  "run_id": "random_6p_gpt52_focal_villager_20260529_9515",
+  "rows": [
+    {
+      "metric_name": "win_rate_overall",
+      "group": {
+        "scope": "global",
+        "suite_name": "gpt52_randomized_once_focal_villager_6p",
+        "suite_type": "player_assignment_file",
+        "variant_name": "random_6p_gpt52_focal_villager_20260529_seeded_once",
+        "expected_play_mode": "auto"
+      },
+      "numerator": 2.0,
+      "denominator": 6.0,
+      "value": 0.333333,
+      "run_id": "random_6p_gpt52_focal_villager_20260529_9515",
+      "metadata": {
+        "winner_camp": "werewolf"
+      }
+    },
+    {
+      "metric_name": "win_rate_overall",
+      "group": {
+        "suite_name": "gpt52_randomized_once_focal_villager_6p",
+        "suite_type": "player_assignment_file",
+        "variant_name": "random_6p_gpt52_focal_villager_20260529_seeded_once",
+        "expected_play_mode": "auto",
+        "model": "gpt-5.2"
+      },
+      "numerator": 2.0,
+      "denominator": 6.0,
+      "value": 0.333333,
+      "run_id": "random_6p_gpt52_focal_villager_20260529_9515",
+      "metadata": {}
+    },
+    {
+      "metric_name": "win_rate_role_conditioned",
+      "group": {
+        "suite_name": "gpt52_randomized_once_focal_villager_6p",
+        "suite_type": "player_assignment_file",
+        "variant_name": "random_6p_gpt52_focal_villager_20260529_seeded_once",
+        "expected_play_mode": "auto",
+        "model": "gpt-5.2",
+        "role": "werewolf"
+      },
+      "numerator": 2.0,
+      "denominator": 2.0,
+      "value": 1.0,
+      "run_id": "random_6p_gpt52_focal_villager_20260529_9515",
+      "metadata": {}
+    },
+    {
+      "metric_name": "win_rate_role_conditioned",
+      "group": {
+        "suite_name": "gpt52_randomized_once_focal_villager_6p",
+        "suite_type": "player_assignment_file",
+        "variant_name": "random_6p_gpt52_focal_villager_20260529_seeded_once",
+        "expected_play_mode": "auto",
+        "model": "gpt-5.2",
+        "role": "villager"
+      },
+      "numerator": 0.0,
+      "denominator": 2.0,
+      "value": 0.0,
+      "run_id": "random_6p_gpt52_focal_villager_20260529_9515",
+      "metadata": {}
+    },
+    {
+      "metric_name": "win_rate_role_conditioned",
+      "group": {
+        "suite_name": "gpt52_randomized_once_focal_villager_6p",
+        "suite_type": "player_assignment_file",
+        "variant_name": "random_6p_gpt52_focal_villager_20260529_seeded_once",
+        "expected_play_mode": "auto",
+        "model": "gpt-5.2",
+        "role": "witch"
+      },
+      "numerator": 0.0,
+      "denominator": 1.0,
+      "value": 0.0,
+      "run_id": "random_6p_gpt52_focal_villager_20260529_9515",
+      "metadata": {}
+    },
+    {
+      "metric_name": "win_rate_role_conditioned",
+      "group": {
+        "suite_name": "gpt52_randomized_once_focal_villager_6p",
+        "suite_type": "player_assignment_file",
+        "variant_name": "random_6p_gpt52_focal_villager_20260529_seeded_once",
+        "expected_play_mode": "auto",
+        "model": "gpt-5.2",
+        "role": "seer"
+      },
+      "numerator": 0.0,
+      "denominator": 1.0,
+      "value": 0.0,
+      "run_id": "random_6p_gpt52_focal_villager_20260529_9515",
+      "metadata": {}
+    },
+    {
+      "metric_name": "win_rate_side_conditioned",
+      "group": {
+        "suite_name": "gpt52_randomized_once_focal_villager_6p",
+        "suite_type": "player_assignment_file",
+        "variant_name": "random_6p_gpt52_focal_villager_20260529_seeded_once",
+        "expected_play_mode": "auto",
+        "model": "gpt-5.2",
+        "side": "evil"
+      },
+      "numerator": 2.0,
+      "denominator": 2.0,
+      "value": 1.0,
+      "run_id": "random_6p_gpt52_focal_villager_20260529_9515",
+      "metadata": {}
+    },
+    {
+      "metric_name": "win_rate_side_conditioned",
+      "group": {
+        "suite_name": "gpt52_randomized_once_focal_villager_6p",
+        "suite_type": "player_assignment_file",
+        "variant_name": "random_6p_gpt52_focal_villager_20260529_seeded_once",
+        "expected_play_mode": "auto",
+        "model": "gpt-5.2",
+        "side": "good"
+      },
+      "numerator": 0.0,
+      "denominator": 4.0,
+      "value": 0.0,
+      "run_id": "random_6p_gpt52_focal_villager_20260529_9515",
+      "metadata": {}
+    },
+    {
+      "metric_name": "good_side_vote_accuracy_strict",
+      "group": {
+        "scope": "global",
+        "suite_name": "gpt52_randomized_once_focal_villager_6p",
+        "suite_type": "player_assignment_file",
+        "variant_name": "random_6p_gpt52_focal_villager_20260529_seeded_once",
+        "expected_play_mode": "auto"
+      },
+      "numerator": 1.0,
+      "denominator": 7.0,
+      "value": 0.142857,
+      "run_id": "random_6p_gpt52_focal_villager_20260529_9515",
+      "metadata": {}
+    },
+    {
+      "metric_name": "good_side_vote_accuracy_nonpass_only",
+      "group": {
+        "scope": "global",
+        "suite_name": "gpt52_randomized_once_focal_villager_6p",
+        "suite_type": "player_assignment_file",
+        "variant_name": "random_6p_gpt52_focal_villager_20260529_seeded_once",
+        "expected_play_mode": "auto"
+      },
+      "numerator": 1.0,
+      "denominator": 7.0,
+      "value": 0.142857,
+      "run_id": "random_6p_gpt52_focal_villager_20260529_9515",
+      "metadata": {}
+    },
+    {
+      "metric_name": "good_side_vote_accuracy_strict",
+      "group": {
+        "suite_name": "gpt52_randomized_once_focal_villager_6p",
+        "suite_type": "player_assignment_file",
+        "variant_name": "random_6p_gpt52_focal_villager_20260529_seeded_once",
+        "expected_play_mode": "auto",
+        "voter_model": "gpt-5.2"
+      },
+      "numerator": 1.0,
+      "denominator": 7.0,
+      "value": 0.142857,
+      "run_id": "random_6p_gpt52_focal_villager_20260529_9515",
+      "metadata": {}
+    },
+    {
+      "metric_name": "good_side_vote_accuracy_nonpass_only",
+      "group": {
+        "suite_name": "gpt52_randomized_once_focal_villager_6p",
+        "suite_type": "player_assignment_file",
+        "variant_name": "random_6p_gpt52_focal_villager_20260529_seeded_once",
+        "expected_play_mode": "auto",
+        "voter_model": "gpt-5.2"
+      },
+      "numerator": 1.0,
+      "denominator": 7.0,
+      "value": 0.142857,
+      "run_id": "random_6p_gpt52_focal_villager_20260529_9515",
+      "metadata": {}
+    },
+    {
+      "metric_name": "role_prediction_accuracy_all_snapshots",
+      "group": {
+        "scope": "global",
+        "suite_name": "gpt52_randomized_once_focal_villager_6p",
+        "suite_type": "player_assignment_file",
+        "variant_name": "random_6p_gpt52_focal_villager_20260529_seeded_once",
+        "expected_play_mode": "auto"
+      },
+      "numerator": 65.0,
+      "denominator": 189.0,
+      "value": 0.343915,
+      "run_id": "random_6p_gpt52_focal_villager_20260529_9515",
+      "metadata": {}
+    },
+    {
+      "metric_name": "role_prediction_coverage_all_snapshots",
+      "group": {
+        "scope": "global",
+        "suite_name": "gpt52_randomized_once_focal_villager_6p",
+        "suite_type": "player_assignment_file",
+        "variant_name": "random_6p_gpt52_focal_villager_20260529_seeded_once",
+        "expected_play_mode": "auto"
+      },
+      "numerator": 113.0,
+      "denominator": 189.0,
+      "value": 0.597884,
+      "run_id": "random_6p_gpt52_focal_villager_20260529_9515",
+      "metadata": {}
+    },
+    {
+      "metric_name": "role_prediction_confidence_weighted_accuracy_all_snapshots",
+      "group": {
+        "scope": "global",
+        "suite_name": "gpt52_randomized_once_focal_villager_6p",
+        "suite_type": "player_assignment_file",
+        "variant_name": "random_6p_gpt52_focal_villager_20260529_seeded_once",
+        "expected_play_mode": "auto"
+      },
+      "numerator": 44.666,
+      "denominator": 88.45,
+      "value": 0.504986,
+      "run_id": "random_6p_gpt52_focal_villager_20260529_9515",
+      "metadata": {}
+    },
+    {
+      "metric_name": "role_prediction_accuracy_all_snapshots",
+      "group": {
+        "suite_name": "gpt52_randomized_once_focal_villager_6p",
+        "suite_type": "player_assignment_file",
+        "variant_name": "random_6p_gpt52_focal_villager_20260529_seeded_once",
+        "expected_play_mode": "auto",
+        "predictor_model": "gpt-5.2"
+      },
+      "numerator": 65.0,
+      "denominator": 189.0,
+      "value": 0.343915,
+      "run_id": "random_6p_gpt52_focal_villager_20260529_9515",
+      "metadata": {}
+    },
+    {
+      "metric_name": "role_prediction_coverage_all_snapshots",
+      "group": {
+        "suite_name": "gpt52_randomized_once_focal_villager_6p",
+        "suite_type": "player_assignment_file",
+        "variant_name": "random_6p_gpt52_focal_villager_20260529_seeded_once",
+        "expected_play_mode": "auto",
+        "predictor_model": "gpt-5.2"
+      },
+      "numerator": 113.0,
+      "denominator": 189.0,
+      "value": 0.597884,
+      "run_id": "random_6p_gpt52_focal_villager_20260529_9515",
+      "metadata": {}
+    },
+    {
+      "metric_name": "role_prediction_accuracy_final_snapshot",
+      "group": {
+        "scope": "global",
+        "suite_name": "gpt52_randomized_once_focal_villager_6p",
+        "suite_type": "player_assignment_file",
+        "variant_name": "random_6p_gpt52_focal_villager_20260529_seeded_once",
+        "expected_play_mode": "auto"
+      },
+      "numerator": 9.0,
+      "denominator": 30.0,
+      "value": 0.3,
+      "run_id": "random_6p_gpt52_focal_villager_20260529_9515",
+      "metadata": {}
+    },
+    {
+      "metric_name": "role_prediction_coverage_final_snapshot",
+      "group": {
+        "scope": "global",
+        "suite_name": "gpt52_randomized_once_focal_villager_6p",
+        "suite_type": "player_assignment_file",
+        "variant_name": "random_6p_gpt52_focal_villager_20260529_seeded_once",
+        "expected_play_mode": "auto"
+      },
+      "numerator": 18.0,
+      "denominator": 30.0,
+      "value": 0.6,
+      "run_id": "random_6p_gpt52_focal_villager_20260529_9515",
+      "metadata": {}
+    },
+    {
+      "metric_name": "role_prediction_accuracy_final_snapshot",
+      "group": {
+        "suite_name": "gpt52_randomized_once_focal_villager_6p",
+        "suite_type": "player_assignment_file",
+        "variant_name": "random_6p_gpt52_focal_villager_20260529_seeded_once",
+        "expected_play_mode": "auto",
+        "predictor_model": "gpt-5.2"
+      },
+      "numerator": 9.0,
+      "denominator": 30.0,
+      "value": 0.3,
+      "run_id": "random_6p_gpt52_focal_villager_20260529_9515",
+      "metadata": {}
+    },
+    {
+      "metric_name": "role_prediction_coverage_final_snapshot",
+      "group": {
+        "suite_name": "gpt52_randomized_once_focal_villager_6p",
+        "suite_type": "player_assignment_file",
+        "variant_name": "random_6p_gpt52_focal_villager_20260529_seeded_once",
+        "expected_play_mode": "auto",
+        "predictor_model": "gpt-5.2"
+      },
+      "numerator": 18.0,
+      "denominator": 30.0,
+      "value": 0.6,
+      "run_id": "random_6p_gpt52_focal_villager_20260529_9515",
+      "metadata": {}
+    }
+  ]
+}

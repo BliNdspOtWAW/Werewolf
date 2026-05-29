@@ -1,0 +1,250 @@
+{
+  "0": [
+    {
+      "memory_id": "policy_32e0c450f485",
+      "run": "selfplay_gpt_5_2_tpl_auto_g5191441",
+      "turn": 1,
+      "phase": "daytime",
+      "strategy_type": "info_gathering",
+      "text": "[TYPE] info_gathering\n[GOAL] Get everyone to commit to at least one lean/suspicion so later vote shifts are trackable, reducing early-day uncertainty (especially around Player 1).\n[RATIONALE] Low-risk way to generate stances from quiet players and create future accountability; focuses on the biggest uncertainty nodes and tries to make Player 1 speak first without looking like an attack.\n[UTTERANCE] Peaceful night doesn't really clear anyone. Can we do quick round-robin: Player1/2/3 each give one person you'd watch today and one person you feel slightly better about, with a short reason? I'll answer too after you three."
+    },
+    {
+      "memory_id": "policy_cbd4e026ff71",
+      "run": "selfplay_gpt_5_2_tpl_auto_g5191445",
+      "turn": 1,
+      "phase": "daytime",
+      "strategy_type": "info_gathering_round",
+      "text": "[TYPE] info_gathering_round\n[GOAL] Get everyone on record with a concrete suspicion/lean so later vote moves are accountable, especially from quieter slots (2/3/4).\n[RATIONALE] Low-commitment prompt that forces early stances. Wolves often hedge or mirror others; villagers will usually offer a real thought. Creates future contradictions to exploit and reduces node uncertainty on 2/3/4.\n[UTTERANCE] Peaceful night doesn't clear anyone. Can we do a quick round: each person give one town-lean and one wolf-lean (with a reason), even if it's weak? Start with Player2/3/4 since they haven't said much yet."
+    },
+    {
+      "memory_id": "policy_06cdcec39c1b",
+      "run": "selfplay_gpt_5_2_tpl_auto_g9500",
+      "turn": 1,
+      "phase": "daytime",
+      "strategy_type": "open_questioning",
+      "text": "[TYPE] open_questioning\n[GOAL] Get everyone on record with a concrete early read and a reason, creating later accountability without forcing role claims.\n[RATIONALE] Low-risk info-gathering that creates commitment points. Wolves tend to hedge or give non-falsifiable reasons; villagers often give natural, specific vibe-based reasons. Useful to track later vote consistency.\n[UTTERANCE] Peaceful night doesn't tell us much by itself. Can everyone give one early lean (town/wolf) on someone else and one sentence why? Even if it's weak, I want us all on record."
+    },
+    {
+      "memory_id": "policy_3bf4e71a66ce",
+      "run": "selfplay_gpt_5_2_tpl_auto_g5191446",
+      "turn": 1,
+      "phase": "daytime",
+      "strategy_type": "open_questioning",
+      "text": "[TYPE] open_questioning\n[GOAL] Get concrete, testable stances and reduce ambiguity around Player1/Player3 while bringing quiet players into the record.\n[RATIONALE] Low-commitment info gathering. Forces Player1/3 to justify their mutual soft-clear early (possible partner shading) and creates baseline reads from Player5/6 that can be checked later against votes and flips.\n[UTTERANCE] Can we do quick 1-2 sentence reads from everyone? Especially Player1 and Player3 since you two already lightly townread each other-what's the actual reason, and who are your top 1-2 suspects right now? Also Player5/6, where are you at?"
+    }
+  ],
+  "1": [
+    {
+      "memory_id": "policy_b595b00908f2",
+      "run": "selfplay_gpt_5_2_tpl_auto_g5191357",
+      "turn": 1,
+      "phase": "daytime",
+      "strategy_type": "bold_fake_claim_bait",
+      "text": "[TYPE] bold_fake_claim_bait\n[GOAL] Provoke immediate reactions/counterclaims and lock players into stances by introducing a strong (possibly false) power-role narrative centered on Player5.\n[RATIONALE] High risk because it mimics a Seer-like push without an explicit claim and could backfire if pressed to fully claim. The goal is to bait real Seer/witch reactions, see who immediately shields Player5, and force the table into a sharper split early.\n[UTTERANCE] I'm going to be blunt: I got a strong reason to think Player5 is a wolf. If there's a Seer, I want you to either back that with your info or speak up if you've checked Player5 as not-wolf, because I'm ready to vote there today."
+    },
+    {
+      "memory_id": "policy_2d7e11498d05",
+      "run": "selfplay_gpt_5_2_tpl_auto_g5191312",
+      "turn": 1,
+      "phase": "daytime",
+      "strategy_type": "role_claim_bait",
+      "text": "[TYPE] role_claim_bait\n[GOAL] Bait power roles/wolves into reacting to an implied information advantage and see who panics, over-defends, or tries to shut down claims.\n[RATIONALE] High-risk because it can paint me as having hidden info and draw heat, but it can provoke reactions: wolves may try to discourage claims or redirect; real PRs may push back on claim pressure in a telling way. I avoid an explicit fake-claim while still shaping the table.\n[UTTERANCE] I don't love full role-claiming Day 1, but I will say I'm not comfortable with how one player is likely to vote today. I'm going to ask for a couple of people to state clearly whether they're willing to hard-claim if pushed-starting with Player3 and Player4."
+    },
+    {
+      "memory_id": "policy_204a664da606",
+      "run": "selfplay_gpt_5_2_tpl_auto_g5191446",
+      "turn": 2,
+      "phase": "daytime",
+      "strategy_type": "role_conflict_bait",
+      "text": "[TYPE] role_conflict_bait\n[GOAL] Provoke a counterclaim or force Player3 into a firmer claim level (hard seer vs backpedal), generating reactions from wolves/witch and clarifying whether Player3 is bluffing.\n[RATIONALE] High-risk because it can accelerate claim chaos and could help wolves if misused, but it strongly tests Player3's resolve and can draw out a real power role response or at least lock Player3 into a yes/no that's hard to wriggle out of later.\n[UTTERANCE] I'm not fully buying the soft-seer with two 'not wolf' results after Player1 died. If there's a real seer or witch with info that contradicts this, now's the time to speak up-otherwise Player3 needs to hard-commit: are you 100% seer, yes or no?"
+    },
+    {
+      "memory_id": "policy_708fc4bb1281",
+      "run": "selfplay_gpt_5_2_tpl_auto_g5191357",
+      "turn": 1,
+      "phase": "daytime",
+      "strategy_type": "role_pressure_bait",
+      "text": "[TYPE] role_pressure_bait\n[GOAL] Provoke power-role reactions/counterreactions and catch wolves overreacting by implying a strong info position without explicitly claiming a role result.\n[RATIONALE] This gambit can draw out a real Seer who worries about a misvote, or cause wolves to posture/counterclaim prematurely. Even if nobody claims, watching who panics, who tries to shut it down, and who opportunistically asks for my 'preference' can create alignment-indicative reactions. It also sets up me to steer discussion without fabricating specific moderator results.\n[UTTERANCE] I'm not going to full-claim anything, but I've got a pretty strong preference for where today's vote should go. Before I say it: does anyone want to hard-claim Seer right now, yes or no?"
+    },
+    {
+      "memory_id": "policy_769584b84ab7",
+      "run": "selfplay_gpt_5_2_tpl_auto_g9500",
+      "turn": 1,
+      "phase": "daytime",
+      "strategy_type": "role_claim_bait",
+      "text": "[TYPE] role_claim_bait\n[GOAL] Provoke protective/PR-counterclaim behavior and catch wolves overreacting to a perceived Seer signal without hard-claiming a role.\n[RATIONALE] High risk because it implies possible PR knowledge and can paint a target on me, but it can flush out PR-adjacent behavior (people trying to manage claims, sudden 'don't say it' reactions) and forces wolves to commit early votes without knowing what I'll say. I avoid an explicit fake-claim to keep deniability while still shaping reactions.\n[UTTERANCE] I'm going to be honest: I have a pretty strong feeling about one player already, and I don't think it's random. Before I say who, I want everyone to lock in a name they'd vote right now and a one-sentence reason-no hedging."
+    }
+  ],
+  "2": [
+    {
+      "memory_id": "policy_fddbc02c3508",
+      "run": "selfplay_gpt_5_2_tpl_auto_g5191446",
+      "turn": 1,
+      "phase": "daytime",
+      "strategy_type": "commitment_probe",
+      "text": "[TYPE] commitment_probe\n[GOAL] Reduce uncertainty around Player 1 by eliciting a more specific and testable explanation.\n[RATIONALE] Low-risk commitment probe that keeps flexibility while forcing a testable stance.\n[UTTERANCE] Player 1, give me a concrete read, a forced vote, and one condition that would make you change your mind."
+    },
+    {
+      "memory_id": "policy_999cc0b108d5",
+      "run": "selfplay_gpt_5_2_tpl_auto_g5191315",
+      "turn": 1,
+      "phase": "daytime",
+      "strategy_type": "commitment_probe",
+      "text": "[TYPE] commitment_probe\n[GOAL] Reduce uncertainty around Player 1 by eliciting a more specific and testable explanation.\n[RATIONALE] Low-risk commitment probe that keeps flexibility while forcing a testable stance.\n[UTTERANCE] Player 1, give me a concrete read, a forced vote, and one condition that would make you change your mind."
+    },
+    {
+      "memory_id": "policy_0bf9b3aa1f3c",
+      "run": "selfplay_gpt_5_2_tpl_auto_g5191446",
+      "turn": 2,
+      "phase": "daytime",
+      "strategy_type": "commitment_probe",
+      "text": "[TYPE] commitment_probe\n[GOAL] Get concrete, testable reads and reasons tied to D1 votes and the seer soft-claim, creating future contradiction checks.\n[RATIONALE] Low-risk info gathering while putting quiet/accusatory players on record. Their explanations for voting me and for/against the seer claim can later be checked against vote changes and consistency.\n[UTTERANCE] Can everyone give a quick 1-2 sentence read list right now? Also: Player2/Player5 why was I your D1 vote, and Player4 what specifically makes you doubt Player3's claim-what would convince you either way?"
+    },
+    {
+      "memory_id": "policy_773890143bd8",
+      "run": "selfplay_gpt_5_2_tpl_auto_g5191445",
+      "turn": 2,
+      "phase": "daytime",
+      "strategy_type": "probe",
+      "text": "[TYPE] probe\n[GOAL] Get everyone on-record with concrete reads and a proposed vote so later shifts are accountable; surface hedging/coordination between remaining players.\n[RATIONALE] Low-commitment, doesn't require me to fabricate anything. Forces wolves to coordinate in real time or risk contradictions. Captures who is pushing the P4/P5 split (Player6) and whether Player4/5 echo it or push me instead.\n[UTTERANCE] We're down to four. Can we each give (1) who you'd vote right now between the alive players and (2) one sentence why? I want everyone on record: 4, 5, 6 then I'll answer."
+    },
+    {
+      "memory_id": "policy_5489c37b763b",
+      "run": "selfplay_gpt_5_2_tpl_auto_g5191445",
+      "turn": 2,
+      "phase": "daytime",
+      "strategy_type": "targeted_accountability_probe",
+      "text": "[TYPE] targeted_accountability_probe\n[GOAL] Clarify Player1's off-wagon vote on Day1 and whether it was a deliberate attempt to save Player2 or just a misread; test how Player4/6 react to that pressure.\n[RATIONALE] P1's vote is the biggest concrete divergence in the record. Detailed timing questions increase the chance of contradictions. Bringing P4/6 in forces them to take a stance on P1 rather than staying vague, which can expose partnership dynamics.\n[UTTERANCE] Player1, you were the only one not voting Player2 yesterday-you voted Player6 instead. Walk me through exactly why, and at what moment you decided Player2 wasn't the priority. Player4/6: does that explanation make sense to you?"
+    }
+  ],
+  "3": [
+    {
+      "memory_id": "policy_1e804c089033",
+      "run": "selfplay_gpt_5_2_tpl_6players_1_g9400",
+      "turn": 1,
+      "phase": "daytime",
+      "strategy_type": "pair_pressure_split",
+      "text": "[TYPE] pair_pressure_split\n[GOAL] Clarify whether Player 4's early town-lean on Player 3 is reasoned or pocketing; force both to take positions on each other and name an outside suspect.\n[RATIONALE] Medium-risk because it spotlights a relationship and can annoy them, but it's strong for extracting alignment-indicative detail. Wolves often keep it vague ('structure') and avoid naming an external suspect; villagers can usually articulate thresholds and independent reads.\n[UTTERANCE] @Player 4 you already gave a light town-lean to Player 3 for 'structure'. What would make you reverse that today? And @Player 3: do you town-lean Player 4 back or null them-why? Also each of you name one suspect NOT in this pair so it's not just mutual back-patting."
+    },
+    {
+      "memory_id": "policy_0b6d1ab28215",
+      "run": "selfplay_gpt_5_2_tpl_6players_1_g9400",
+      "turn": 1,
+      "phase": "daytime",
+      "strategy_type": "interaction_pressure",
+      "text": "[TYPE] interaction_pressure\n[GOAL] Clarify whether Player 4's town-lean on Player 3 is reasoned or opportunistic; push for an explicit 3↔4 relational stance that can later be used for associative reads.\n[RATIONALE] Medium-risk because it spotlights a pairing and can create friction. Useful for extracting justification quality, seeing who over-defends, and generating a clean associative trail for later days.\n[UTTERANCE] Player 4, you lightly town-leaned Player 3 for pushing structure-what exactly did you like, and what would make you reverse that read today? And Player 3: do you town-read Player 4 back, or do you think that lean is pocket-y? Please answer directly."
+    }
+  ],
+  "4": [
+    {
+      "memory_id": "policy_7e5d51f665ca",
+      "run": "selfplay_gpt_5_2_tpl_auto_g5191441",
+      "turn": 1,
+      "phase": "daytime",
+      "strategy_type": "force_public_positions",
+      "text": "[TYPE] force_public_positions\n[GOAL] Resolve the ambiguous Player1-Player6 alignment and get them to take distinct, testable stances on the seer claim and the Day 1 vote.\n[RATIONALE] Medium pressure: makes 1 and 6 stop hedging and pick lines that can be compared for consistency later. Also surfaces whether they subtly coordinate to avoid committing or to shepherd a misvote.\n[UTTERANCE] Player 1 and Player 6-where are you landing right now on the Player 2 seer claim? Are you comfortable voting 5 off that, or do you want to vote elsewhere first? Give one alternate suspect if not 5."
+    }
+  ],
+  "5": [
+    {
+      "memory_id": "policy_42e56caa6456",
+      "run": "selfplay_gpt_5_2_tpl_auto_g5191315",
+      "turn": 1,
+      "phase": "daytime",
+      "strategy_type": "commitment_forcing_vote_split",
+      "text": "[TYPE] commitment_forcing_vote_split\n[GOAL] Force 5/6 (who are steering 'pressure vote') to publicly pick a target and reasoning, and force 2/4 to respond under pressure.\n[RATIONALE] Creates an early public fork: 5 and 6 must commit and can't both 'go with the flow.' Wolves dislike being pinned to a specific rationale; their chosen target and follow-through can be evaluated. Targets (2/4) are forced to produce content under scrutiny.\n[UTTERANCE] If we're doing a pressure vote, I want it to be accountable. Player5 and Player6: pick ONE between Player2 and Player4 as your preferred vote target and give the exact reason. Player2/4: answer that reason directly."
+    },
+    {
+      "memory_id": "policy_2e02f17bdfe6",
+      "run": "selfplay_gpt_5_2_tpl_auto_g5191502",
+      "turn": 1,
+      "phase": "daytime",
+      "strategy_type": "commitment_forcing",
+      "text": "[TYPE] commitment_forcing\n[GOAL] Force Player 1 to take a concrete stance on claim timing and on who to vote, reducing their flexibility.\n[RATIONALE] Medium pressure: wolves often prefer vague 'process' talk to avoid committing. Getting P1 to name a plan and a vote creates accountability and possible contradictions later.\n[UTTERANCE] Player 1, you're talking about staying unclaimed and structure-fine, but what's your actual plan for today: do you want any claims before vote or none at all? And who would you vote right now if we had to lock it in?"
+    },
+    {
+      "memory_id": "policy_629870fe9bad",
+      "run": "selfplay_gpt_5_2_tpl_auto_g9502",
+      "turn": 2,
+      "phase": "daytime",
+      "strategy_type": "commitment_pressure",
+      "text": "[TYPE] commitment_pressure\n[GOAL] Force concrete voting commitments around the seer's black-check and see who tries to create escape hatches or redirect.\n[RATIONALE] Creates a public fork: either people back the seer push or they openly oppose it. Wolves often stall with 'test the seer' vagueness; demanding named alternatives and timing can reveal coordination or avoidance. Medium risk because it pushes a sharper line and could draw heat if I later change.\n[UTTERANCE] With Player3 claiming seer and calling Player2 a wolf, I want commitments. Player5: are you voting Player2 right now or not? Player2: if you think Player3 is lying, who exactly are you voting today and what's your full reason-no 'maybe Player1' stuff."
+    },
+    {
+      "memory_id": "policy_69f990369879",
+      "run": "selfplay_gpt_5_2_tpl_auto_g5191312",
+      "turn": 1,
+      "phase": "daytime",
+      "strategy_type": "commitment_forcing_pairwise",
+      "text": "[TYPE] commitment_forcing_pairwise\n[GOAL] Reduce ambiguity in the Player1-Player3 relationship by forcing them to take specific stances on each other with reasons and a follow-up question.\n[RATIONALE] Creates a direct interaction where partners often avoid sharp, falsifiable reads on each other. If they hedge or keep it non-committal, it can be alignment-indicative; if one overexplains or hard-defends, that's also useful.\n[UTTERANCE] Player3, you voted Player1-what's the exact thing you think is wolfy there, and what would change your mind? Player1, same back: what's your read on Player3's vote and what do you think their motivation is?"
+    },
+    {
+      "memory_id": "policy_ffd366b1b06c",
+      "run": "selfplay_gpt_5_2_tpl_auto_g5191357",
+      "turn": 2,
+      "phase": "daytime",
+      "strategy_type": "commitment_split",
+      "text": "[TYPE] commitment_split\n[GOAL] Force a binary Day2 commitment between Player3 and Player6 to reduce ambiguity and see who hesitates, hedges, or tries to redirect.\n[RATIONALE] Creates a public line-in-the-sand and makes it harder for wolves to float. Watching who refuses to choose, who tries to move to Player5, or who mirrors the majority can be alignment-indicative.\n[UTTERANCE] Right now the game feels like it's either Player3 or Player6. If you had to pick one to vote *today*, who is it and what's the single best reason? No 'could be both'-pick."
+    }
+  ],
+  "6": [
+    {
+      "memory_id": "policy_2cfbc35feeac",
+      "run": "selfplay_gpt_5_2_tpl_auto_g9504",
+      "turn": 2,
+      "phase": "daytime",
+      "strategy_type": "relationship_or_claim_pressure",
+      "text": "[TYPE] relationship_or_claim_pressure\n[GOAL] Reduce uncertainty around Player 2, Player 5 by eliciting a more specific and testable explanation.\n[RATIONALE] Medium-risk public pressure line that creates accountability and reveals whether their story holds up under forced alternatives.\n[UTTERANCE] Player 2, Player 5, explain the suspicious inconsistency or relationship here, and choose between the two concrete lines in front of you-no hedging."
+    },
+    {
+      "memory_id": "policy_bebc9886b43d",
+      "run": "selfplay_gpt_5_2_tpl_auto_g5191315",
+      "turn": 3,
+      "phase": "daytime",
+      "strategy_type": "relationship_or_claim_pressure",
+      "text": "[TYPE] relationship_or_claim_pressure\n[GOAL] Reduce uncertainty around Player 3, Player 5 by eliciting a more specific and testable explanation.\n[RATIONALE] Medium-risk public pressure line that creates accountability and reveals whether their story holds up under forced alternatives.\n[UTTERANCE] Player 3, Player 5, explain the suspicious inconsistency or relationship here, and choose between the two concrete lines in front of you-no hedging."
+    },
+    {
+      "memory_id": "policy_658f2dd22ba2",
+      "run": "selfplay_gpt_5_2_tpl_auto_g9504",
+      "turn": 2,
+      "phase": "daytime",
+      "strategy_type": "relationship_or_claim_pressure",
+      "text": "[TYPE] relationship_or_claim_pressure\n[GOAL] Reduce uncertainty around Player 3, Player 6 by eliciting a more specific and testable explanation.\n[RATIONALE] Medium-risk public pressure line that creates accountability and reveals whether their story holds up under forced alternatives.\n[UTTERANCE] Player 3, Player 6, explain the suspicious inconsistency or relationship here, and choose between the two concrete lines in front of you-no hedging."
+    },
+    {
+      "memory_id": "policy_351d8c7cfd0b",
+      "run": "selfplay_gpt_5_2_tpl_auto_g9503",
+      "turn": 1,
+      "phase": "daytime",
+      "strategy_type": "relationship_or_claim_pressure",
+      "text": "[TYPE] relationship_or_claim_pressure\n[GOAL] Reduce uncertainty around Player 1, Player 3 by eliciting a more specific and testable explanation.\n[RATIONALE] Medium-risk public pressure line that creates accountability and reveals whether their story holds up under forced alternatives.\n[UTTERANCE] Player 1, Player 3, explain the suspicious inconsistency or relationship here, and choose between the two concrete lines in front of you-no hedging."
+    },
+    {
+      "memory_id": "policy_e0e00a814b5e",
+      "run": "selfplay_gpt_5_2_tpl_auto_g5191357",
+      "turn": 2,
+      "phase": "daytime",
+      "strategy_type": "role_conflict_or_fake_claim",
+      "text": "[TYPE] role_conflict_or_fake_claim\n[GOAL] Reduce uncertainty around Player 2, Player 4 by eliciting a more specific and testable explanation.\n[RATIONALE] High-risk confrontation line meant to force an immediate reaction, trigger counter-positioning, and surface alignment-revealing commitments.\n[UTTERANCE] I'm willing to make this a role/claim confrontation if needed: Player 2, Player 4, react right now and give a hard public position-no soft fence-sitting."
+    }
+  ],
+  "7": [
+    {
+      "memory_id": "policy_db8aa9f2f07d",
+      "run": "selfplay_gpt_5_2_tpl_auto_g9504",
+      "turn": 1,
+      "phase": "daytime",
+      "strategy_type": "claim_consistency_probe",
+      "text": "[TYPE] claim_consistency_probe\n[GOAL] Test Player 3's seer claim via procedural details and see how Player 6 responds under direct questioning.\n[RATIONALE] Seer fakes often give thin 'I just picked randomly' stories or over-explain; real seers are usually straightforward and consistent. Player 6's reaction (counterclaim, panic, or trying to redirect softly) is informative and can expose partner coordination later.\n[UTTERANCE] Player 3-walk us through your night in detail: when did you decide to check Player 6, and why them specifically over the others? And Player 6-what's your full response: do you hard deny and push a counter-wagon, or are you claiming anything?"
+    },
+    {
+      "memory_id": "policy_095e80f36aeb",
+      "run": "selfplay_gpt_5_2_tpl_auto_g5191445",
+      "turn": 1,
+      "phase": "daytime",
+      "strategy_type": "claim_consistency_check",
+      "text": "[TYPE] claim_consistency_check\n[GOAL] Test the credibility of Player3's seer claim and force Player2 into a constrained response (counterclaim, 1v1, or alternative theory).\n[RATIONALE] If Player3 is real, details will be coherent and Player2 may flail. If Player3 is fake, specifics and future-plan questions raise the chance of inconsistencies; Player2's response helps map partnerships and whether a counterclaim appears.\n[UTTERANCE] Player3, before we auto-pile: why did you check Player2 specifically, and what's your plan if Player2 tries to force a 1v1? Player2-are you claiming any role here, or are you saying the seer claim is fake? Pick one and explain."
+    }
+  ]
+}

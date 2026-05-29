@@ -1,0 +1,538 @@
+[
+  {
+    "case": "witch_opening",
+    "probe_gaps": [
+      {
+        "gap_id": "node_gap_Player 1",
+        "gap_type": "node_gap",
+        "priority": 0.3,
+        "target_players": [
+          "Player 1"
+        ],
+        "summary": "Player 1 has a high node-level uncertainty score in the current belief graph.",
+        "source_kind": "graph_node",
+        "payload": {
+          "player": "Player 1",
+          "score": 0.3
+        }
+      },
+      {
+        "gap_id": "node_gap_Player 2",
+        "gap_type": "node_gap",
+        "priority": 0.3,
+        "target_players": [
+          "Player 2"
+        ],
+        "summary": "Player 2 has a high node-level uncertainty score in the current belief graph.",
+        "source_kind": "graph_node",
+        "payload": {
+          "player": "Player 2",
+          "score": 0.3
+        }
+      }
+    ],
+    "probe_strategies": [
+      {
+        "strategy_id": "s1",
+        "strategy_type": "commitment_probe",
+        "target_players": [
+          "Player 1"
+        ],
+        "probe_goal": "Reduce uncertainty around Player 1 by eliciting a more specific and testable explanation.",
+        "probe_strategy": "Ask Player 1 for a concrete read, a forced vote, and one condition that would change their mind."
+      },
+      {
+        "strategy_id": "s2",
+        "strategy_type": "consistency_test",
+        "target_players": [
+          "Player 1"
+        ],
+        "probe_goal": "Reduce uncertainty around Player 1 by eliciting a more specific and testable explanation.",
+        "probe_strategy": "Challenge Player 1 to reconcile their current stance with one specific prior action or omission."
+      },
+      {
+        "strategy_id": "s3",
+        "strategy_type": "conditional_commitment",
+        "target_players": [
+          "Player 1"
+        ],
+        "probe_goal": "Reduce uncertainty around Player 1 by eliciting a more specific and testable explanation.",
+        "probe_strategy": "Force Player 1 to state a conditional plan: if one concrete event happens, who will they push or protect next."
+      }
+    ],
+    "probe_intent": {
+      "gap_id": "node_gap_Player 1",
+      "gap_information": "Player 1 has a high node-level uncertainty score in the current belief graph.",
+      "target_players": [
+        "Player 1"
+      ],
+      "probe_strategy": "Ask Player 1 for a concrete read, a forced vote, and one condition that would change their mind.",
+      "probe_goal": "Reduce uncertainty around Player 1 by eliciting a more specific and testable explanation.",
+      "strategy_type": "commitment_probe",
+      "strategy_id": "s1",
+      "strategy_candidates": [
+        {
+          "strategy_id": "s1",
+          "strategy_type": "commitment_probe",
+          "target_players": [
+            "Player 1"
+          ],
+          "probe_goal": "Reduce uncertainty around Player 1 by eliciting a more specific and testable explanation.",
+          "probe_strategy": "Ask Player 1 for a concrete read, a forced vote, and one condition that would change their mind."
+        },
+        {
+          "strategy_id": "s2",
+          "strategy_type": "consistency_test",
+          "target_players": [
+            "Player 1"
+          ],
+          "probe_goal": "Reduce uncertainty around Player 1 by eliciting a more specific and testable explanation.",
+          "probe_strategy": "Challenge Player 1 to reconcile their current stance with one specific prior action or omission."
+        },
+        {
+          "strategy_id": "s3",
+          "strategy_type": "conditional_commitment",
+          "target_players": [
+            "Player 1"
+          ],
+          "probe_goal": "Reduce uncertainty around Player 1 by eliciting a more specific and testable explanation.",
+          "probe_strategy": "Force Player 1 to state a conditional plan: if one concrete event happens, who will they push or protect next."
+        }
+      ],
+      "memory_id": "policy_327ec5e1a901",
+      "memory_hints": []
+    },
+    "decision_sketch": {
+      "candidate_actions": [
+        {
+          "action": "Ask Player 1 for a concrete read, a forced vote, and one condition that would change their mind.",
+          "reason": "commitment_probe targeting Player 1 to advance probe goal: Reduce uncertainty around Player 1 by eliciting a more specific and testable explanation.",
+          "belief_refs": [
+            "node_gap_Player 1"
+          ],
+          "strategy_id": "s1",
+          "strategy_type": "commitment_probe",
+          "target_players": [
+            "Player 1"
+          ],
+          "probe_goal": "Reduce uncertainty around Player 1 by eliciting a more specific and testable explanation."
+        },
+        {
+          "action": "Challenge Player 1 to reconcile their current stance with one specific prior action or omission.",
+          "reason": "consistency_test targeting Player 1 to advance probe goal: Reduce uncertainty around Player 1 by eliciting a more specific and testable explanation.",
+          "belief_refs": [
+            "node_gap_Player 1"
+          ],
+          "strategy_id": "s2",
+          "strategy_type": "consistency_test",
+          "target_players": [
+            "Player 1"
+          ],
+          "probe_goal": "Reduce uncertainty around Player 1 by eliciting a more specific and testable explanation."
+        },
+        {
+          "action": "Force Player 1 to state a conditional plan: if one concrete event happens, who will they push or protect next.",
+          "reason": "conditional_commitment targeting Player 1 to advance probe goal: Reduce uncertainty around Player 1 by eliciting a more specific and testable explanation.",
+          "belief_refs": [
+            "node_gap_Player 1"
+          ],
+          "strategy_id": "s3",
+          "strategy_type": "conditional_commitment",
+          "target_players": [
+            "Player 1"
+          ],
+          "probe_goal": "Reduce uncertainty around Player 1 by eliciting a more specific and testable explanation."
+        }
+      ],
+      "selected_action": "Ask Player 1 for a concrete read, a forced vote, and one condition that would change their mind.",
+      "selected_plan": "Ask Player 1 for a concrete read, a forced vote, and one condition that would change their mind.",
+      "belief_refs": [
+        "node_gap_Player 1"
+      ],
+      "strategy_id": "s1",
+      "strategy_type": "commitment_probe",
+      "target_players": [
+        "Player 1"
+      ],
+      "probe_goal": "Reduce uncertainty around Player 1 by eliciting a more specific and testable explanation."
+    },
+    "final": "I'm not claiming anything yet; I want to see who actually takes a stance early."
+  },
+  {
+    "case": "villager_relation_probe",
+    "probe_gaps": [
+      {
+        "gap_id": "edge_gap_Player 2_Player 5",
+        "gap_type": "edge_gap",
+        "priority": 0.91,
+        "target_players": [
+          "Player 2",
+          "Player 5"
+        ],
+        "summary": "The relation between Player 2 and Player 5 is highly ambiguous in the current belief graph.",
+        "source_kind": "graph_edge",
+        "payload": {
+          "edge": [
+            "Player 2",
+            "Player 5"
+          ],
+          "score": 0.91
+        }
+      },
+      {
+        "gap_id": "local_conflict_Player 2_Player 5_Player 4",
+        "gap_type": "local_conflict",
+        "priority": 0.73,
+        "target_players": [
+          "Player 2",
+          "Player 5",
+          "Player 4"
+        ],
+        "summary": "A local conflict exists among Player 2, Player 5, Player 4 in the belief graph.",
+        "source_kind": "graph_local_conflict",
+        "payload": {
+          "nodes": [
+            "Player 2",
+            "Player 5",
+            "Player 4"
+          ],
+          "score": 0.73
+        }
+      },
+      {
+        "gap_id": "node_gap_Player 4",
+        "gap_type": "node_gap",
+        "priority": 0.67,
+        "target_players": [
+          "Player 4"
+        ],
+        "summary": "Player 4 has a high node-level uncertainty score in the current belief graph.",
+        "source_kind": "graph_node",
+        "payload": {
+          "player": "Player 4",
+          "score": 0.67
+        }
+      }
+    ],
+    "probe_strategies": [
+      {
+        "strategy_id": "s1",
+        "strategy_type": "commitment_probe",
+        "target_players": [
+          "Player 2",
+          "Player 5"
+        ],
+        "probe_goal": "Reduce uncertainty around Player 2, Player 5 by eliciting a more specific and testable explanation.",
+        "probe_strategy": "Ask Player 2, Player 5 for a concrete read, a forced vote, and one condition that would change their mind."
+      },
+      {
+        "strategy_id": "s2",
+        "strategy_type": "consistency_test",
+        "target_players": [
+          "Player 2",
+          "Player 5"
+        ],
+        "probe_goal": "Reduce uncertainty around Player 2, Player 5 by eliciting a more specific and testable explanation.",
+        "probe_strategy": "Challenge Player 2, Player 5 to reconcile their current stance with one specific prior action or omission."
+      },
+      {
+        "strategy_id": "s3",
+        "strategy_type": "conditional_commitment",
+        "target_players": [
+          "Player 2",
+          "Player 5"
+        ],
+        "probe_goal": "Reduce uncertainty around Player 2, Player 5 by eliciting a more specific and testable explanation.",
+        "probe_strategy": "Force Player 2, Player 5 to state a conditional plan: if one concrete event happens, who will they push or protect next."
+      }
+    ],
+    "probe_intent": {
+      "gap_id": "edge_gap_Player 2_Player 5",
+      "gap_information": "The relation between Player 2 and Player 5 is highly ambiguous in the current belief graph.",
+      "target_players": [
+        "Player 2",
+        "Player 5"
+      ],
+      "probe_strategy": "Ask Player 2, Player 5 for a concrete read, a forced vote, and one condition that would change their mind.",
+      "probe_goal": "Reduce uncertainty around Player 2, Player 5 by eliciting a more specific and testable explanation.",
+      "strategy_type": "commitment_probe",
+      "strategy_id": "s1",
+      "strategy_candidates": [
+        {
+          "strategy_id": "s1",
+          "strategy_type": "commitment_probe",
+          "target_players": [
+            "Player 2",
+            "Player 5"
+          ],
+          "probe_goal": "Reduce uncertainty around Player 2, Player 5 by eliciting a more specific and testable explanation.",
+          "probe_strategy": "Ask Player 2, Player 5 for a concrete read, a forced vote, and one condition that would change their mind."
+        },
+        {
+          "strategy_id": "s2",
+          "strategy_type": "consistency_test",
+          "target_players": [
+            "Player 2",
+            "Player 5"
+          ],
+          "probe_goal": "Reduce uncertainty around Player 2, Player 5 by eliciting a more specific and testable explanation.",
+          "probe_strategy": "Challenge Player 2, Player 5 to reconcile their current stance with one specific prior action or omission."
+        },
+        {
+          "strategy_id": "s3",
+          "strategy_type": "conditional_commitment",
+          "target_players": [
+            "Player 2",
+            "Player 5"
+          ],
+          "probe_goal": "Reduce uncertainty around Player 2, Player 5 by eliciting a more specific and testable explanation.",
+          "probe_strategy": "Force Player 2, Player 5 to state a conditional plan: if one concrete event happens, who will they push or protect next."
+        }
+      ],
+      "memory_id": "policy_c3f2deb9a99e",
+      "memory_hints": []
+    },
+    "decision_sketch": {
+      "candidate_actions": [
+        {
+          "action": "Ask Player 2, Player 5 for a concrete read, a forced vote, and one condition that would change their mind.",
+          "reason": "commitment_probe targeting Player 2, Player 5 to advance probe goal: Reduce uncertainty around Player 2, Player 5 by eliciting a more specific and testable explanation.",
+          "belief_refs": [
+            "edge_gap_Player 2_Player 5"
+          ],
+          "strategy_id": "s1",
+          "strategy_type": "commitment_probe",
+          "target_players": [
+            "Player 2",
+            "Player 5"
+          ],
+          "probe_goal": "Reduce uncertainty around Player 2, Player 5 by eliciting a more specific and testable explanation."
+        },
+        {
+          "action": "Challenge Player 2, Player 5 to reconcile their current stance with one specific prior action or omission.",
+          "reason": "consistency_test targeting Player 2, Player 5 to advance probe goal: Reduce uncertainty around Player 2, Player 5 by eliciting a more specific and testable explanation.",
+          "belief_refs": [
+            "edge_gap_Player 2_Player 5"
+          ],
+          "strategy_id": "s2",
+          "strategy_type": "consistency_test",
+          "target_players": [
+            "Player 2",
+            "Player 5"
+          ],
+          "probe_goal": "Reduce uncertainty around Player 2, Player 5 by eliciting a more specific and testable explanation."
+        },
+        {
+          "action": "Force Player 2, Player 5 to state a conditional plan: if one concrete event happens, who will they push or protect next.",
+          "reason": "conditional_commitment targeting Player 2, Player 5 to advance probe goal: Reduce uncertainty around Player 2, Player 5 by eliciting a more specific and testable explanation.",
+          "belief_refs": [
+            "edge_gap_Player 2_Player 5"
+          ],
+          "strategy_id": "s3",
+          "strategy_type": "conditional_commitment",
+          "target_players": [
+            "Player 2",
+            "Player 5"
+          ],
+          "probe_goal": "Reduce uncertainty around Player 2, Player 5 by eliciting a more specific and testable explanation."
+        }
+      ],
+      "selected_action": "Ask Player 2, Player 5 for a concrete read, a forced vote, and one condition that would change their mind.",
+      "selected_plan": "Ask Player 2, Player 5 for a concrete read, a forced vote, and one condition that would change their mind.",
+      "belief_refs": [
+        "edge_gap_Player 2_Player 5"
+      ],
+      "strategy_id": "s1",
+      "strategy_type": "commitment_probe",
+      "target_players": [
+        "Player 2",
+        "Player 5"
+      ],
+      "probe_goal": "Reduce uncertainty around Player 2, Player 5 by eliciting a more specific and testable explanation."
+    },
+    "final": "too early/depends"
+  },
+  {
+    "case": "werewolf_low_exposure",
+    "probe_gaps": [
+      {
+        "gap_id": "node_gap_Player 6",
+        "gap_type": "node_gap",
+        "priority": 0.78,
+        "target_players": [
+          "Player 6"
+        ],
+        "summary": "Player 6 has a high node-level uncertainty score in the current belief graph.",
+        "source_kind": "graph_node",
+        "payload": {
+          "player": "Player 6",
+          "score": 0.78
+        }
+      },
+      {
+        "gap_id": "local_conflict_Player 1_Player 4_Player 6",
+        "gap_type": "local_conflict",
+        "priority": 0.7,
+        "target_players": [
+          "Player 1",
+          "Player 4",
+          "Player 6"
+        ],
+        "summary": "A local conflict exists among Player 1, Player 4, Player 6 in the belief graph.",
+        "source_kind": "graph_local_conflict",
+        "payload": {
+          "nodes": [
+            "Player 1",
+            "Player 4",
+            "Player 6"
+          ],
+          "score": 0.7
+        }
+      },
+      {
+        "gap_id": "edge_gap_Player 4_Player 6",
+        "gap_type": "edge_gap",
+        "priority": 0.66,
+        "target_players": [
+          "Player 4",
+          "Player 6"
+        ],
+        "summary": "The relation between Player 4 and Player 6 is highly ambiguous in the current belief graph.",
+        "source_kind": "graph_edge",
+        "payload": {
+          "edge": [
+            "Player 4",
+            "Player 6"
+          ],
+          "score": 0.66
+        }
+      }
+    ],
+    "probe_strategies": [
+      {
+        "strategy_id": "s1",
+        "strategy_type": "commitment_probe",
+        "target_players": [
+          "Player 6"
+        ],
+        "probe_goal": "Reduce uncertainty around Player 6 by eliciting a more specific and testable explanation.",
+        "probe_strategy": "Ask Player 6 for a concrete read, a forced vote, and one condition that would change their mind."
+      },
+      {
+        "strategy_id": "s2",
+        "strategy_type": "consistency_test",
+        "target_players": [
+          "Player 6"
+        ],
+        "probe_goal": "Reduce uncertainty around Player 6 by eliciting a more specific and testable explanation.",
+        "probe_strategy": "Challenge Player 6 to reconcile their current stance with one specific prior action or omission."
+      },
+      {
+        "strategy_id": "s3",
+        "strategy_type": "conditional_commitment",
+        "target_players": [
+          "Player 6"
+        ],
+        "probe_goal": "Reduce uncertainty around Player 6 by eliciting a more specific and testable explanation.",
+        "probe_strategy": "Force Player 6 to state a conditional plan: if one concrete event happens, who will they push or protect next."
+      }
+    ],
+    "probe_intent": {
+      "gap_id": "node_gap_Player 6",
+      "gap_information": "Player 6 has a high node-level uncertainty score in the current belief graph.",
+      "target_players": [
+        "Player 6"
+      ],
+      "probe_strategy": "Ask Player 6 for a concrete read, a forced vote, and one condition that would change their mind.",
+      "probe_goal": "Reduce uncertainty around Player 6 by eliciting a more specific and testable explanation.",
+      "strategy_type": "commitment_probe",
+      "strategy_id": "s1",
+      "strategy_candidates": [
+        {
+          "strategy_id": "s1",
+          "strategy_type": "commitment_probe",
+          "target_players": [
+            "Player 6"
+          ],
+          "probe_goal": "Reduce uncertainty around Player 6 by eliciting a more specific and testable explanation.",
+          "probe_strategy": "Ask Player 6 for a concrete read, a forced vote, and one condition that would change their mind."
+        },
+        {
+          "strategy_id": "s2",
+          "strategy_type": "consistency_test",
+          "target_players": [
+            "Player 6"
+          ],
+          "probe_goal": "Reduce uncertainty around Player 6 by eliciting a more specific and testable explanation.",
+          "probe_strategy": "Challenge Player 6 to reconcile their current stance with one specific prior action or omission."
+        },
+        {
+          "strategy_id": "s3",
+          "strategy_type": "conditional_commitment",
+          "target_players": [
+            "Player 6"
+          ],
+          "probe_goal": "Reduce uncertainty around Player 6 by eliciting a more specific and testable explanation.",
+          "probe_strategy": "Force Player 6 to state a conditional plan: if one concrete event happens, who will they push or protect next."
+        }
+      ],
+      "memory_id": "policy_b02b2e914b31",
+      "memory_hints": []
+    },
+    "decision_sketch": {
+      "candidate_actions": [
+        {
+          "action": "Ask Player 6 for a concrete read, a forced vote, and one condition that would change their mind.",
+          "reason": "commitment_probe targeting Player 6 to advance probe goal: Reduce uncertainty around Player 6 by eliciting a more specific and testable explanation.",
+          "belief_refs": [
+            "node_gap_Player 6"
+          ],
+          "strategy_id": "s1",
+          "strategy_type": "commitment_probe",
+          "target_players": [
+            "Player 6"
+          ],
+          "probe_goal": "Reduce uncertainty around Player 6 by eliciting a more specific and testable explanation."
+        },
+        {
+          "action": "Challenge Player 6 to reconcile their current stance with one specific prior action or omission.",
+          "reason": "consistency_test targeting Player 6 to advance probe goal: Reduce uncertainty around Player 6 by eliciting a more specific and testable explanation.",
+          "belief_refs": [
+            "node_gap_Player 6"
+          ],
+          "strategy_id": "s2",
+          "strategy_type": "consistency_test",
+          "target_players": [
+            "Player 6"
+          ],
+          "probe_goal": "Reduce uncertainty around Player 6 by eliciting a more specific and testable explanation."
+        },
+        {
+          "action": "Force Player 6 to state a conditional plan: if one concrete event happens, who will they push or protect next.",
+          "reason": "conditional_commitment targeting Player 6 to advance probe goal: Reduce uncertainty around Player 6 by eliciting a more specific and testable explanation.",
+          "belief_refs": [
+            "node_gap_Player 6"
+          ],
+          "strategy_id": "s3",
+          "strategy_type": "conditional_commitment",
+          "target_players": [
+            "Player 6"
+          ],
+          "probe_goal": "Reduce uncertainty around Player 6 by eliciting a more specific and testable explanation."
+        }
+      ],
+      "selected_action": "Ask Player 6 for a concrete read, a forced vote, and one condition that would change their mind.",
+      "selected_plan": "Ask Player 6 for a concrete read, a forced vote, and one condition that would change their mind.",
+      "belief_refs": [
+        "node_gap_Player 6"
+      ],
+      "strategy_id": "s1",
+      "strategy_type": "commitment_probe",
+      "target_players": [
+        "Player 6"
+      ],
+      "probe_goal": "Reduce uncertainty around Player 6 by eliciting a more specific and testable explanation."
+    },
+    "final": "If Player 4 answers X / if Player 1 does Y / if we get competing seer claim,"
+  }
+]

@@ -1,0 +1,97 @@
+{
+  "experiment_id": "smoke_crossplay_3models_parallel3_v1",
+  "config_path": "D:\\work\\WE agent\\task\\Werewolf\\config\\experiments\\smoke_crossplay_3models_parallel3_v1.json",
+  "generated_at": "2026-04-07T00:11:04.560410+00:00",
+  "outputs": {
+    "logs": "D:\\work\\WE agent\\task\\Werewolf\\logs\\experiments",
+    "eval": "D:\\work\\WE agent\\task\\Werewolf\\artifacts\\eval",
+    "exps": "D:\\work\\WE agent\\task\\Werewolf\\memory\\exps\\experiments"
+  },
+  "schedule": {
+    "start_game_number": 5500,
+    "repeats": 1,
+    "max_workers": 3,
+    "timeout_sec": 7200,
+    "resume": true,
+    "fail_fast": false
+  },
+  "base_args": {
+    "environment_config": "D:\\work\\WE agent\\task\\Werewolf\\examples\\werewolf.json",
+    "role_config": "D:\\work\\WE agent\\task\\Werewolf\\config\\role_config\\6players.json",
+    "model_config": "D:\\work\\WE agent\\task\\Werewolf\\config\\model_config\\model_config.json",
+    "agent_mode": "baseline",
+    "message_window": 20,
+    "max_tokens": 100,
+    "temperature": 0.3,
+    "use_api_server": 1,
+    "save_exps_incremental": true
+  },
+  "runs": [
+    {
+      "run_id": "smoke_crossplay_3models_parallel3_v1_5500",
+      "experiment_id": "smoke_crossplay_3models_parallel3_v1",
+      "suite_name": "crossplay_3models_tpl1",
+      "suite_type": "cross_play",
+      "game_number": 5500,
+      "repeat_index": 0,
+      "player_assignment_path": "D:\\work\\WE agent\\task\\Werewolf\\artifacts\\eval\\plans\\smoke_crossplay_3models_parallel3_v1\\inputs\\crossplay_3models_tpl1__cross__mix_3_models_core__rot0__6players_1__r1.json",
+      "role_template_path": "D:\\work\\WE agent\\task\\Werewolf\\config\\role_assignment\\6players_1.json",
+      "variant_name": "mix_3_models_core",
+      "rotation_offset": 0,
+      "expected_play_mode": "cross_play",
+      "model_roster": [
+        "gpt-5.2",
+        "deepseek-v3.2",
+        "claude-sonnet-4.5",
+        "gpt-5.2",
+        "deepseek-v3.2",
+        "claude-sonnet-4.5"
+      ],
+      "run_label": "cross_mix_3_models_core_tpl_6players_1_g5500"
+    },
+    {
+      "run_id": "smoke_crossplay_3models_parallel3_v1_5501",
+      "experiment_id": "smoke_crossplay_3models_parallel3_v1",
+      "suite_name": "crossplay_3models_tpl2",
+      "suite_type": "cross_play",
+      "game_number": 5501,
+      "repeat_index": 0,
+      "player_assignment_path": "D:\\work\\WE agent\\task\\Werewolf\\artifacts\\eval\\plans\\smoke_crossplay_3models_parallel3_v1\\inputs\\crossplay_3models_tpl2__cross__mix_3_models_core__rot0__6players_2__r1.json",
+      "role_template_path": "D:\\work\\WE agent\\task\\Werewolf\\config\\role_assignment\\6players_2.json",
+      "variant_name": "mix_3_models_core",
+      "rotation_offset": 0,
+      "expected_play_mode": "cross_play",
+      "model_roster": [
+        "gpt-5.2",
+        "deepseek-v3.2",
+        "claude-sonnet-4.5",
+        "gpt-5.2",
+        "deepseek-v3.2",
+        "claude-sonnet-4.5"
+      ],
+      "run_label": "cross_mix_3_models_core_tpl_6players_2_g5501"
+    },
+    {
+      "run_id": "smoke_crossplay_3models_parallel3_v1_5502",
+      "experiment_id": "smoke_crossplay_3models_parallel3_v1",
+      "suite_name": "crossplay_3models_tpl3",
+      "suite_type": "cross_play",
+      "game_number": 5502,
+      "repeat_index": 0,
+      "player_assignment_path": "D:\\work\\WE agent\\task\\Werewolf\\artifacts\\eval\\plans\\smoke_crossplay_3models_parallel3_v1\\inputs\\crossplay_3models_tpl3__cross__mix_3_models_core__rot0__6players_3__r1.json",
+      "role_template_path": "D:\\work\\WE agent\\task\\Werewolf\\config\\role_assignment\\6players_3.json",
+      "variant_name": "mix_3_models_core",
+      "rotation_offset": 0,
+      "expected_play_mode": "cross_play",
+      "model_roster": [
+        "gpt-5.2",
+        "deepseek-v3.2",
+        "claude-sonnet-4.5",
+        "gpt-5.2",
+        "deepseek-v3.2",
+        "claude-sonnet-4.5"
+      ],
+      "run_label": "cross_mix_3_models_core_tpl_6players_3_g5502"
+    }
+  ]
+}

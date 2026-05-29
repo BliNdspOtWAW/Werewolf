@@ -1,0 +1,29 @@
+{
+  "mode": "manual",
+  "players": {
+    "Player 1": {
+      "role": "werewolf",
+      "model_preset": "gpt-5.1"
+    },
+    "Player 2": {
+      "role": "villager",
+      "model_preset": "gemini-3-pro"
+    },
+    "Player 3": {
+      "role": "villager",
+      "model": "gpt-5.1-mini"
+    },
+    "Player 4": {
+      "role": "seer",
+      "model_preset": "claude-sonnet-4.5"
+    },
+    "Player 5": {
+      "role": "witch",
+      "model_preset": "gpt-5.2"
+    },
+    "Player 6": {
+      "role": "werewolf",
+      "model_preset": "deepseek-v3.2"
+    }
+  }
+}
