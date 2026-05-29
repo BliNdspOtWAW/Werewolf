@@ -1,6 +1,7 @@
 __pycache__/
 *.pyc
 *.egg-info/
+.env
 logs/
 .vscode/
 tmp/
